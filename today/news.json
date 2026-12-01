@@ -1,25 +1,25 @@
 {
-"updated": 1796091407,
+"updated": 1796153645,
 "markets": [
 {
 "name": "台股加權",
-"price": 41697.69,
-"change": 1.41
+"price": 41540.04,
+"change": 1.02
 },
 {
 "name": "道瓊",
-"price": 50823.73,
-"change": 0.1
+"price": 50957.3,
+"change": 0.26
 },
 {
 "name": "那斯達克",
-"price": 24479.207,
-"change": 1.45
+"price": 24799.62,
+"change": 1.31
 },
 {
 "name": "台積電",
-"price": 2295.0,
-"change": 0.66
+"price": 2280.0,
+"change": 0.0
 }
 ],
 "sections": [
@@ -29,116 +29,124 @@
 "images": true,
 "items": [
 {
-"title": "里長無給職年輕人為何搶著選？ 網友列優點：能賺2份錢",
-"url": "https://www.ettoday.net/news/20261201/3281242.htm",
+"title": "12月初冬「看不到強冷空氣」風向變了！全台高溫飆33度",
+"url": "https://www.ettoday.net/news/20261202/3281797.htm",
 "source": "ETtoday 生活新聞",
-"summary": "2026九合一選舉落幕，有網友提問，看到不少年輕人投入參選里長，雖然村（里）長事務補助費每個月為5萬4000元，但依照規定這並非薪水，所以很好奇為什麼會有這麼多人參選？其他網友分析，里長是無給職，不受《公務員服務法》不得",
-"image": "https://cdn2.ettoday.net/images/9037/c9037271.jpg",
-"time": 1796086020
+"summary": "好天氣來了，中央氣象署表示，未來一周天氣較穩定，今天（2日）全台仍大多是晴到多雲的天氣，且因風場轉偏東、東南風，西半部高溫可來到30度，各地低溫則約17度，日夜溫差大。氣象專家分析，12月上旬幾乎看不到強冷空氣南下的訊號",
+"image": "https://cdn2.ettoday.net/images/9041/c9041220.gif",
+"time": 1796141340
 },
 {
-"title": "避孕藥為何不再是女性的首選",
-"url": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss",
+"title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
+"url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
 "source": "BBC Chinese",
-"summary": "過去十年間，服用避孕藥的英國年輕女性比例有所下降。但專家表示，原因很複雜。",
-"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca2e/live/d1477ea0-ec92-11f1-99b6-a35a62fa4264.jpg",
-"time": 1796083668
+"summary": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
+"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c404/live/3290e400-ed7c-11f1-99a1-253766e7ad8b.jpg",
+"time": 1796125883
 },
 {
-"title": "暖如春！ 將飆破32℃",
-"url": "https://www.ettoday.net/news/20261201/3281217.htm",
-"source": "ETtoday 生活新聞",
-"summary": "暖如春！氣象專家吳德榮表示，周四至下周一持續晴朗穩定，氣溫更升，高溫將升至32度以上。 《詳全文...》",
-"image": "https://cdn2.ettoday.net/images/7717/c7717141.jpg",
-"time": 1796077500
-},
-{
-"title": "今晨10.5℃！ 周四雨擴大",
-"url": "https://www.ettoday.net/news/20261201/3281216.htm",
-"source": "ETtoday 生活新聞",
-"summary": "中央氣象署觀測，今天清晨全台最低溫出現在新竹縣關西的10.5度。氣象署說，周四、周五迎風面水氣增多，基隆北海岸、東半部及恆春半島有局部短暫陣雨。 《詳全文...》",
-"image": "https://cdn2.ettoday.net/images/7140/c7140099.jpg",
-"time": 1796076960
-},
-{
-"title": "12月新制懶人包！健康幣今起開放兌換 機上抽加熱菸最重關5年",
-"url": "https://www.ettoday.net/news/20261201/3281170.htm",
-"source": "ETtoday 生活新聞",
-"summary": "邁入12月，有多項新制上路。衛福部「健康幣」開放兌換，有1.5萬個通路，包括食品、保健類以及健檢服務等，還有國旅「平日住宿補助」延長到年底。另外，機上禁使用加熱菸、電子煙，違者最高可處5年以下有期徒刑。《ETtoday新",
-"image": "https://cdn2.ettoday.net/images/8951/c8951961.jpg",
-"time": 1796076120
-},
-{
-"title": "陽明交大學生上課突「暴走砸教室」 校方、學生會回應了",
-"url": "https://www.ettoday.net/news/20261201/3281204.htm",
-"source": "ETtoday 生活新聞",
-"summary": "陽明交大新竹光復校區11月30日有一名學生突然在課堂上情緒失控暴走，更一度在破壞教學設備。對此，新竹警方指稱，未收到相關人員報案；校方則表示，確實有學生發生突發狀況，不過校安人員、心理老師迅速到場處理，現場師生均安全無恙",
-"image": "https://cdn2.ettoday.net/images/7974/c7974897.jpg",
-"time": 1796062920
-},
-{
-"title": "攔阻逾3000件詐騙守7億元 「龍頭金控」連8年入選百大永續",
-"url": "https://tw.news.yahoo.com/%E6%94%94%E9%98%BB%E9%80%BE3000%E4%BB%B6%E8%A9%90%E9%A8%99%E5%AE%887%E5%84%84%E5%85%83-%E9%BE%8D%E9%A0%AD%E9%87%91%E6%8E%A7-%E9%80%A38%E5%B9%B4%E5%85%A5%E9%81%B8%E7%99%BE%E5%A4%A7%E6%B0%B8%E7%BA%8C-020600040.html",
+"title": "股市震盪好害怕？巴菲特點破散戶「1大投資盲點」",
+"url": "https://tw.news.yahoo.com/%E8%82%A1%E5%B8%82%E9%9C%87%E7%9B%AA%E5%A5%BD%E5%AE%B3%E6%80%95-%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%BB%9E%E7%A0%B4%E6%95%A3%E6%88%B6-1%E5%A4%A7%E6%8A%95%E8%B3%87%E7%9B%B2%E9%BB%9E-191500703.html",
 "source": "財經新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/setn.com.tw/0555b96f4f455cd7f12092ac2dab1a85.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/d43689ff2f1cefa6b99e54b8ab7592b2a1341ac5f010153e20b4133fc7e259ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F0555b96f4f455cd7f12092ac2dab1a85.jpg",
-"time": 1796061960
+"summary": "https://media.zenfs.com/ko/setn.com.tw/65cc0fde108db6e9a20199dea2a76279.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/4e3686e9f8ffbeea70a48aeddffcda7ba6eafa5b192d2ca3ee145fbf2f041e58/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F65cc0fde108db6e9a20199dea2a76279.jpg",
+"time": 1796123700
 },
 {
-"title": "4族群最好發！他乾癬「病況惡化如燒燙傷」醫：嚴重恐併發心肌梗塞",
-"url": "https://tw.news.yahoo.com/4%E6%97%8F%E7%BE%A4%E6%9C%80%E5%A5%BD%E7%99%BC-%E4%BB%96%E4%B9%BE%E7%99%AC-%E7%97%85%E6%B3%81%E6%83%A1%E5%8C%96%E5%A6%82%E7%87%92%E7%87%99%E5%82%B7-%E9%86%AB-%E5%9A%B4%E9%87%8D%E6%81%90%E4%BD%B5%E7%99%BC%E5%BF%83%E8%82%8C%E6%A2%97%E5%A1%9E-020300312.html",
-"source": "健康新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/setn.com.tw/320020080b0ffae184588f62cd6fd5e6.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/976ab6335e72e66b0102d84fe5d532b5003250b6ac06edbd9d918be693491e0c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F320020080b0ffae184588f62cd6fd5e6.jpg_up.jpg",
-"time": 1796061780
-},
-{
-"title": "記憶體還在漲！「這檔」連4漲33.6%攜青雲漲停 華邦電、群聯都衝9%",
-"url": "https://tw.stock.yahoo.com/news/%E8%A8%98%E6%86%B6%E9%AB%94%E9%82%84%E5%9C%A8%E6%BC%B2-%E9%80%99%E6%AA%94-%E9%80%A34%E6%BC%B233-6-%E6%94%9C%E9%9D%92%E9%9B%B2%E6%BC%B2%E5%81%9C-020100059.html",
+"title": "退休金拿去買股慘遇股災 蒸發300萬！日本老夫妻為「這1堅持」吵到翻臉",
+"url": "https://tw.news.yahoo.com/%E9%80%80%E4%BC%91%E9%87%91%E6%8B%BF%E5%8E%BB%E8%B2%B7%E8%82%A1%E6%85%98%E9%81%87%E8%82%A1%E7%81%BD-%E8%92%B8%E7%99%BC300%E8%90%AC-%E6%97%A5%E6%9C%AC%E8%80%81%E5%A4%AB%E5%A6%BB%E7%82%BA-%E9%80%991%E5%A0%85%E6%8C%81-%E5%90%B5%E5%88%B0%E7%BF%BB%E8%87%89-190800260.html",
 "source": "財經新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/ftnn_com_tw_939/7d0142103a477d0e66e8e8198f5f6f25.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/1629663077fc44a3f20e333856309a47e91d2099a0dfb9e2b55e715e2280f58e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fftnn_com_tw_939%2F7d0142103a477d0e66e8e8198f5f6f25.jpg_up.jpg",
-"time": 1796061660
+"summary": "https://media.zenfs.com/ko/setn.com.tw/a0a102713095526771b5f034201c88e7.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/35a3f4b7565396a99102843c43ee50ad53ec7368f604f6dc7bfdf61c64dfab73/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2Fa0a102713095526771b5f034201c88e7.jpg_up.jpg",
+"time": 1796123280
 },
 {
-"title": "免疫治療開啟癌症新局 健保給付持續擴大 病團籲新藥預算同步成長",
-"url": "https://tw.news.yahoo.com/%E5%85%8D%E7%96%AB%E6%B2%BB%E7%99%82%E9%96%8B%E5%95%9F%E7%99%8C%E7%97%87%E6%96%B0%E5%B1%80-%E5%81%A5%E4%BF%9D%E7%B5%A6%E4%BB%98%E6%8C%81%E7%BA%8C%E6%93%B4%E5%A4%A7-%E7%97%85%E5%9C%98%E7%B1%B2%E6%96%B0%E8%97%A5%E9%A0%90%E7%AE%97%E5%90%8C%E6%AD%A5%E6%88%90%E9%95%B7-020000172.html",
-"source": "健康新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/healthnews.tw/cd050c6c3fb4e5fd8d4abbf119111b66.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/ec4682fa1ac7e03a80ed90bbfad64a7b50ce78a8f70db5108c32bbc1f56d3920/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fhealthnews.tw%2Fcd050c6c3fb4e5fd8d4abbf119111b66.jpg_up.jpg",
-"time": 1796061600
-},
-{
-"title": "00918預估配息1.55元！年化配息率高達20% 上車的40萬人都賺到",
-"url": "https://tw.news.yahoo.com/00918%E9%A0%90%E4%BC%B0%E9%85%8D%E6%81%AF1-55%E5%85%83-%E5%B9%B4%E5%8C%96%E9%85%8D%E6%81%AF%E7%8E%87%E9%AB%98%E9%81%9420-%E4%B8%8A%E8%BB%8A%E7%9A%8440%E8%90%AC%E4%BA%BA%E9%83%BD%E8%B3%BA%E5%88%B0-015900359.html",
+"title": "指數看42K 佈局投信籌碼停駐20檔",
+"url": "https://tw.news.yahoo.com/%E6%8C%87%E6%95%B8%E7%9C%8B42k-%E4%BD%88%E5%B1%80%E6%8A%95%E4%BF%A1%E7%B1%8C%E7%A2%BC%E5%81%9C%E9%A7%9020%E6%AA%94-190500928.html",
 "source": "財經新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/zh-tw/setn.com.tw/6638dd0889471e799b2f471103a44e7d.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/efb984bbce0dbce44d6c25a45729f796c3bf6eb620b61573ec215cd5a4245163/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fsetn.com.tw%2F6638dd0889471e799b2f471103a44e7d.jpg_up.jpg",
-"time": 1796061540
+"summary": "https://media.zenfs.com/zh-tw/setn.com.tw/a44dcf9c5eef16235b3029c75e7e7cfb.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/0ce8f094990f92cc3e8d09407a3b29fa82c637ae12cd97922f20a7b7e76ea90c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fsetn.com.tw%2Fa44dcf9c5eef16235b3029c75e7e7cfb.jpg",
+"time": 1796123100
 },
 {
-"title": "切輝達DSX POD供應鏈！AI股「這檔」連3紅後再漲1.34% 欣興連拉2根、創意也衝漲停",
-"url": "https://tw.stock.yahoo.com/news/%E5%88%87%E8%BC%9D%E9%81%94dsx-pod%E4%BE%9B%E6%87%89%E9%8F%88-ai%E8%82%A1-%E9%80%99%E6%AA%94-%E9%80%A33%E7%B4%85%E5%BE%8C%E5%86%8D%E6%BC%B21-015500717.html",
+"title": "台股完成V型反轉！郭哲榮喊話「台積電3000元」這檔880元以下是老天禮物",
+"url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%AE%8C%E6%88%90v%E5%9E%8B%E5%8F%8D%E8%BD%89-%E9%83%AD%E5%93%B2%E6%A6%AE%E5%96%8A%E8%A9%B1-%E5%8F%B0%E7%A9%8D%E9%9B%BB3000%E5%85%83-%E9%80%99%E6%AA%94880%E5%85%83%E4%BB%A5%E4%B8%8B%E6%98%AF%E8%80%81%E5%A4%A9%E7%A6%AE%E7%89%A9-190500727.html",
 "source": "財經新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/zh-tw/ftnn_com_tw_939/99e2742e1feb95a6623f264e1558b5c6.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/34eb1bbd5225e6b7382edc4be66bdd283adee62c370ce1dc0256d08f999d4d76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fftnn_com_tw_939%2F99e2742e1feb95a6623f264e1558b5c6.jpg_up.jpg",
-"time": 1796061300
+"summary": "https://media.zenfs.com/ko/setn.com.tw/3e33e2b16e37928094fb5d8774872e72.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/03f34b2436ccbc464028a4f08c356a5090c381bc7ad31b6ebd114ff1386d3034/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F3e33e2b16e37928094fb5d8774872e72.jpg_up.jpg",
+"time": 1796123100
 },
 {
-"title": "快訊／「陳水扁御醫」陳順勝癌逝享壽82歲！院方回應了",
-"url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%99%B3%E6%B0%B4%E6%89%81%E5%BE%A1%E9%86%AB-%E9%99%B3%E9%A0%86%E5%8B%9D%E7%99%8C%E9%80%9D%E4%BA%AB%E5%A3%BD82%E6%AD%B2-%E9%99%A2%E6%96%B9%E5%9B%9E%E6%87%89%E4%BA%86-014400157.html",
-"source": "健康新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/setn.com.tw/a311d6c9b6e6998d769cac2bdc6b5674.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/2033475c15855868ddd0219c166c025bdd021b7a174e10077def58537be3e86c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2Fa311d6c9b6e6998d769cac2bdc6b5674.jpg_up.jpg",
-"time": 1796060640
+"title": "LINE「19款免費貼圖」限時下載！變種吉娃娃、一坨麻糬兔兔",
+"url": "https://www.ettoday.net/news/20261201/3281651.htm",
+"source": "ETtoday 生活新聞",
+"summary": "貼圖小舖今（1）日上架4組免費貼圖「佳格40創造狀態很好的自己」、「Pandora × TomBonia」、「台新銀行×變種吉娃娃 貼圖」、「梵克雅寶節日貼圖」，只要將官方帳號加入好友，即可擁有貼圖；另外，還有一共15組",
+"image": "https://cdn2.ettoday.net/images/6718/c6718078.jpg",
+"time": 1796122980
 },
 {
-"title": "小六男童愛喝含糖飲料！睡醒下體痛到無法走路…驚見「攝護腺長水泡」",
-"url": "https://tw.news.yahoo.com/%E5%B0%8F%E5%85%AD%E7%94%B7%E7%AB%A5%E6%84%9B%E5%96%9D%E5%90%AB%E7%B3%96%E9%A3%B2%E6%96%99-%E7%9D%A1%E9%86%92%E4%B8%8B%E9%AB%94%E7%97%9B%E5%88%B0%E7%84%A1%E6%B3%95%E8%B5%B0%E8%B7%AF-%E9%A9%9A%E8%A6%8B-%E6%94%9D%E8%AD%B7%E8%85%BA%E9%95%B7%E6%B0%B4%E6%B3%A1-014200950.html",
-"source": "健康新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/setn.com.tw/8f38dcb83fc913412146b63351a73576.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/2668684dafefc1fb382460977604bc77bd5b305d89d38b5cd737b43e9a0a964a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F8f38dcb83fc913412146b63351a73576.jpg",
-"time": 1796060520
+"title": "天冷進補別天天薑母鴨！營養師提醒飲食均衡 留意心血管健康",
+"url": "https://www.ettoday.net/news/20261201/3281546.htm",
+"source": "ETtoday 生活新聞",
+"summary": "天氣轉冷，不少人出現手腳冰冷、疲倦等情況，秋冬飲食與心血管保養也受到關注，營養師陳薇亦表示，民眾除了注意保暖，也應檢視飲食、作息及健康資料，冬令進補常見的薑母鴨、麻油雞，烹調時可能加入較多米酒與麻油，不宜天天食用。 《詳",
+"image": "https://cdn2.ettoday.net/images/9040/c9040438.jpg",
+"time": 1796121780
+},
+{
+"title": "知名訂位平台inline驚爆個資外洩！官方急發公告",
+"url": "https://www.ettoday.net/news/20261201/3281700.htm",
+"source": "ETtoday 生活新聞",
+"summary": "知名餐廳訂位平台inline驚爆個資外洩事件！官方證實，系統自11月25日起陸續遭到外部惡意網路攻擊，部分顧客的姓名、電話、電子郵件及訂位紀錄遭未經授權存取，甚至涉及信用卡卡號後4碼，目前已著手通知受影響顧客。 《詳全文",
+"image": "https://cdn2.ettoday.net/images/7316/c7316875.jpg",
+"time": 1796121060
+},
+{
+"title": "明年EPS衝118.8元！「這大廠」受惠高階測試需求 法人目標價6500元",
+"url": "https://tw.news.yahoo.com/%E6%98%8E%E5%B9%B4eps%E8%A1%9D118-8%E5%85%83-%E9%80%99%E5%A4%A7%E5%BB%A0-%E5%8F%97%E6%83%A0%E9%AB%98%E9%9A%8E%E6%B8%AC%E8%A9%A6%E9%9C%80%E6%B1%82-%E6%B3%95%E4%BA%BA%E7%9B%AE%E6%A8%99%E5%83%B96500%E5%85%83-182500744.html",
+"source": "財經新聞 - Yahoo奇摩新聞",
+"summary": "https://media.zenfs.com/ko/setn.com.tw/a37017820f75f7e8ce21b613bf8ec51a.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/62241d0ac6a4907bcc6967d1b49921032e1845c6c565b573f40d9776bd03923f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2Fa37017820f75f7e8ce21b613bf8ec51a.jpg_up.jpg",
+"time": 1796120700
+},
+{
+"title": "「言情小說龍頭」禾馬文化年底熄燈！紙本、電子書都退場",
+"url": "https://www.ettoday.net/news/20261201/3281693.htm",
+"source": "ETtoday 生活新聞",
+"summary": "看言情小說長大的讀者要跟禾馬說再見了，禾馬文化近日公告，因出版大環境不景氣，預計12月31日正式停止營業，除了中止紙本書籍出版，也將陸續退出各電子書平台。 《詳全文...》",
+"image": "https://cdn2.ettoday.net/images/9040/c9040852.jpg",
+"time": 1796120340
+},
+{
+"title": "美股今年漲幅全回吐！崩盤警示燈亮起？",
+"url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85%E5%85%A8%E5%9B%9E%E5%90%90-%E5%B4%A9%E7%9B%A4%E8%AD%A6%E7%A4%BA%E7%87%88%E4%BA%AE%E8%B5%B7-181500945.html",
+"source": "財經新聞 - Yahoo奇摩新聞",
+"summary": "https://media.zenfs.com/ko/setn.com.tw/dd3756d6d537453208555c5d9c2c187c.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/095d63609d84141c783edcff0dcd726d569ace7ab394112f65b001eff9c2b2ba/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2Fdd3756d6d537453208555c5d9c2c187c.jpg",
+"time": 1796120100
+},
+{
+"title": "八方雲集「紙盒新用法」 網封他生活智慧王：原來可以這樣嗎",
+"url": "https://www.ettoday.net/news/20261201/3281639.htm",
+"source": "ETtoday 生活新聞",
+"summary": "每次拆開醬料包，如果沒有一次用完，就怕醬料流出來弄髒桌子。近日有網友貼出一張照片，示範醬包怎麼收。而他的點子，吸引345.6萬次瀏覽，網友也紛紛表示，「有時候上網上一上會突然覺得自己智商很低」、「這個已經榮登今年最冷冷知",
+"image": "https://cdn2.ettoday.net/images/9040/c9040719.jpg",
+"time": 1796118720
+},
+{
+"title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
+"url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+"source": "BBC Chinese",
+"summary": "黃仁勳將面對民主、共和兩黨議員的嚴厲質詢。這場風波也使美國總統特朗普面臨政治上的棘手局面。他此前曾親自介入，推動黃仁勳重返輝達領導層。",
+"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+"time": 1796118098
+},
+{
+"title": "討論牆 | 北市開新冠疫苗特別診 11家醫院受理急出國第2劑、持不良反應證明混打",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLVUlJQUZwT2ZPS1RYWTYzcUxNSS1FUHBDR0p6MkEwN0xFQjRGelczT0lFZmR0M1ZtZmNTdmFSTHBGUDVjQmJRVDlMQ3l3R0tpZXBmQjhoU1hPVU9aZVVhckI5VkNqNzQ2cm03NV91TGFSQTlROVlzSQ?oc=5",
+"source": "LINE TODAY",
+"summary": "",
+"image": "",
+"time": 1795782640
 },
 {
 "title": "2026帶狀疱疹疫苗免費？19縣市費用、時間和副作用懶人包",
@@ -163,14 +171,6 @@
 "summary": "",
 "image": "",
 "time": 1794902400
-},
-{
-"title": "男生HPV疫苗要打嗎？九價接種年齡、保護力與副作用一次看",
-"url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPaldvalJWbWcwUW1ON0hObE54aTRpUUdWbXBMUXpLREV4Z0NMYXBPN3FZSFVJRmx3T3lHZHQxaU5GQm5rU2JoTGRBNkNNc0N3UUloaWNhZ1FHMXUtOXQ4Ymd4b2JVVVgwYTdFUGRidlNoLUlxWW1aYWpjTmNnSXhScHpDM0dJR1BXa293TEdxc014T05UaDE1cGhZVk9DZjN6TG03VVNkOEZFMHRPM3ktMFNJUF92MUpFSXhHMkJRaXRKWUJOd2gyYVU1eTZKTmJhbVBKUTVQQ3NzM2NIbGU3RUdnandMWHhtUTZCLW01UXE3ektsNVpnajJ6Wllra1R4bnMta25ZQ0k5SFNJN1o0UEhXbFNkWXNCVUtwV3E3cE04RmhYWGh4YWRlMHM0S25aX2puWlhMeGVmelBiazF6cEJMSGtKN0xJNXNQdDNwWHZtdE9YNmF0QnVpdnlfaWhSdDI0WGZoN0p6TnRPTDRPaDA3Z1J1eXptMlFpb0k5WGQtaWc?oc=5",
-"source": "Yahoo新聞",
-"summary": "",
-"image": "",
-"time": 1794902400
 }
 ]
 },
@@ -180,148 +180,148 @@
 "images": true,
 "items": [
 {
-"title": "A Harley Road King, a turbine wheel, and one very sculpted rear end",
-"url": "https://www.yankodesign.com/2026/11/30/a-harley-road-king-a-turbine-wheel-and-one-very-sculpted-rear-end/?utm_source=rss&utm_medium=rss&utm_campaign=a-harley-road-king-a-turbine-wheel-and-one-very-sculpted-rear-end",
+"title": "IKEA made a Bauhaus chair into a Bluetooth speaker, and it fits in a KALLAX cube",
+"url": "https://www.yankodesign.com/2026/12/01/ikea-made-a-bauhaus-chair-into-a-bluetooth-speaker-and-it-fits-in-a-kallax-cube/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-made-a-bauhaus-chair-into-a-bluetooth-speaker-and-it-fits-in-a-kallax-cube",
 "source": "Yanko Design",
-"summary": "The best seat in the house for this Harley is directly behind it. Santi is a digital Road King custom with a t",
-"image": "https://www.yankodesign.com/images/design_news/2026/11/662565/harley_davidson_santi_1.jpeg",
-"time": 1796088613
+"summary": "Somewhere in your life there has been a KALLAX. Maybe it held your records, maybe your college textbooks, mayb",
+"image": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/ikea_kulturell_speaker_1.jpg",
+"time": 1796152835
 },
 {
-"title": "5 Best 90s Tech Gadgets Making A Comeback In 2026",
-"url": "https://www.yankodesign.com/2026/11/30/5-best-90s-tech-gadgets-making-a-comeback-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-90s-tech-gadgets-making-a-comeback-in-2026",
-"source": "Yanko Design",
-"summary": "The two circles on Samsung Display’s cassette look like the reels you’d wind with a pencil. Look closer, and t",
-"image": "https://www.yankodesign.com/images/design_news/2026/10/retro-inspired-gadgets-that-bring-back-the-rituals-smartphones-replaced/8_best_retro_yanko_design_hero.jpg",
-"time": 1796085026
-},
-{
-"title": "This Tiny House Fits Two Bedrooms on One Level by Putting Them at Opposite Ends",
-"url": "https://www.yankodesign.com/2026/11/30/this-tiny-house-fits-two-bedrooms-on-one-level-by-putting-them-at-opposite-ends/?utm_source=rss&utm_medium=rss&utm_campaign=this-tiny-house-fits-two-bedrooms-on-one-level-by-putting-them-at-opposite-ends",
-"source": "Yanko Design",
-"summary": "One bedroom in the Coda opens off the kitchen and living area. To reach the other, you follow a short hall pas",
-"image": "https://www.yankodesign.com/images/design_news/2026/11/coda/coda_yanko_design_01.jpg",
-"time": 1796081410
-},
-{
-"title": "Olio Bookends Light Up Book Spines Without a Separate Lamp",
-"url": "https://www.yankodesign.com/2026/11/30/olio-bookends-light-up-book-spines-without-a-separate-lamp/?utm_source=rss&utm_medium=rss&utm_campaign=olio-bookends-light-up-book-spines-without-a-separate-lamp",
-"source": "Yanko Design",
-"summary": "In one of the Olio project photos, a red copy of George Orwell’s 1984 sits in a dark bookcase cubby. You can r",
-"image": "https://www.yankodesign.com/images/design_news/2026/11/olio-bookends-light-up-book-spines-without-a-separate-lamp/olio-01.jpg",
-"time": 1796077803
-},
-{
-"title": "Yema’s latest dive watch has an octopus for a seconds hand",
-"url": "https://www.yankodesign.com/2026/11/30/yemas-latest-dive-watch-has-an-octopus-for-a-seconds-hand/?utm_source=rss&utm_medium=rss&utm_campaign=yemas-latest-dive-watch-has-an-octopus-for-a-seconds-hand",
-"source": "Yanko Design",
-"summary": "An octopus has three hearts, blue blood, and enough brainpower to sneak out of its aquarium tank at night, whi",
-"image": "https://www.yankodesign.com/images/design_news/2026/11/662583/yema_alain_silberstein_watch_1.jpg",
-"time": 1796074209
-},
-{
-"title": "13 must-see design installations during Miami art week 2026",
-"url": "https://www.dezeen.com/2026/11/30/13-design-installations-miami-art-week-2026/",
+"title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
+"url": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom/",
 "source": "Dezeen",
-"summary": "Brands including Lego and Play-Doh, established and emerging designers such as SOM and Office of Tangible Spac",
-"image": "https://static-2026.dezeen.com/uploads/2026/11/design-miami-2026-preview_dezeen_2364_sq-2-1024x1024.jpg",
-"time": 1796073423
+"summary": "A Scandi-style sofa bed put into production after the original piece went viral is among 11 new products publi",
+"image": "https://static-2026.dezeen.com/uploads/2026/12/ak-sleeper-another-kind-dezeen-showroom_dezeen_2364_col_0-1024x1024.jpg",
+"time": 1796151600
 },
 {
-"title": "“A lit landmark can become a meeting point, backdrop, destination or symbol” says Signify’s Sameer Sodhi",
-"url": "https://www.dezeen.com/2026/11/30/landmark-backdrop-destination-symbol-signifys-sameer-sodhi/",
+"title": "HCA introduces \"urban logic\" to curved house on North Carolina mountainside",
+"url": "https://www.dezeen.com/2026/12/01/hca-tangent-house-north-carolina/",
 "source": "Dezeen",
-"summary": "The right lighting design can transform a building’s identity into one that responds to events or celebrations",
-"image": "https://static-2026.dezeen.com/uploads/2026/11/Signify-_dezeen_2364_col_0-1024x1024.jpg",
-"time": 1796072400
+"summary": "US studio HCA has a raised house with vernacular elements on stilts and curved its form above a mountainside i",
+"image": "https://static-2026.dezeen.com/uploads/2026/11/tangent-house-hca_dezeen_2364_sq-1024x1024.jpg",
+"time": 1796148000
 },
 {
-"title": "If Teenage Engineering made a Dictaphone: Meet the XIR-O AI Field Recorder",
-"url": "https://www.yankodesign.com/2026/11/30/if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder/?utm_source=rss&utm_medium=rss&utm_campaign=if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder",
+"title": "Xiaomi Ear Clip Review: Open Earbuds I’d Wear for the Sound Alone",
+"url": "https://www.yankodesign.com/2026/12/01/xiaomi-ear-clip-review-open-earbuds-id-wear-for-the-sound-alone/?utm_source=rss&utm_medium=rss&utm_campaign=xiaomi-ear-clip-review-open-earbuds-id-wear-for-the-sound-alone",
 "source": "Yanko Design",
-"summary": "Back in the 1880s, Alexander Graham Bell’s Volta Lab pitched its wax-cylinder Graphophone as a mechanical sten",
-"image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/xiro_ai_field_recorder_1.jpeg",
-"time": 1796070058
+"summary": "PROS: Great overall sound quality Comfortable fit Compact and stylish case Recording capability CONS: No custo",
+"image": "https://www.yankodesign.com/images/design_news/2026/12/xiaomi-ear-clip-review-open-earbuds-id-wear-for-the-sound-alone/xiaomi-clip-open-earbuds-review-03.jpg",
+"time": 1796142001
 },
 {
-"title": "petrol-blue boxes and champagne metal spiral stair reorganize prague duplex",
-"url": "https://www.designboom.com/architecture/petrol-blue-boxes-champagne-metal-spiral-stair-prague-brevnov-duplex-este-architekti/",
+"title": "Journey’s LOC8 URBAN Is a MagSafe Wallet With Its Own Tracker",
+"url": "https://www.yankodesign.com/2026/12/01/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/?utm_source=rss&utm_medium=rss&utm_campaign=journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker",
+"source": "Yanko Design",
+"summary": "A tracker card in your wallet can save you from turning the house upside down, but it takes up space you might",
+"image": "https://www.yankodesign.com/images/design_news/2026/12/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/journey-loc8-urban-slim-wallet-05.jpg",
+"time": 1796138443
+},
+{
+"title": "MSCHF fits the iconic monobloc chair with swivel wheels at design miami",
+"url": "https://www.designboom.com/design/mschf-iconic-monobloc-chair-swivel-wheels-design-miami/",
 "source": "designboom | architecture & de",
-"summary": "ESTÉ ARCHITEKTI OPENS PRAGUE DUPLEX WITH GLAZING AND SPIRAL STAIR Located on the edge of the Tejnka urban cons",
-"image": "https://www.designboom.com/wp-content/uploads/2026/11/este-architekti-apartment-prague-brevnov-petrol-blue-boxes-champagne-spiral-stair-designboom-700-500x400-22b08q85r820.jpg",
-"time": 1796065807
+"summary": "the monobloc chair in motion: mschf on wheels With its latest collection of furniture, On Wheels, MSCHF sets o",
+"image": "https://www.designboom.com/wp-content/uploads/2026/12/mschf-on-wheels-monobloc-chair-design-miami-art-week-designboom-700-500x400-22b08q85r840.jpg",
+"time": 1796136570
 },
 {
-"title": "Preñada House / FORarquitectura / FORarquitectura",
-"url": "https://www.archdaily.com/1189491/prenada-house-forarquitectura-forarquitectura",
+"title": "7,000 flickering mirrors set a giant disco ball in motion on miami beach",
+"url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
+"source": "designboom | architecture & de",
+"summary": "a giant disco ball sets miami beach in motion It seems fitting that Miami Art Week 2026 should begin beneath a",
+"image": "https://www.designboom.com/wp-content/uploads/2026/12/a-lore-supreme-christopher-joshua-benton-faena-miami-art-week-disco-ball-designboom-700-500x400-22b08q85r200.jpg",
+"time": 1796136525
+},
+{
+"title": "ASUS’s White ROG NUC 16 Is a Gaming PC You Don’t Have to Hide",
+"url": "https://www.yankodesign.com/2026/12/01/asuss-white-rog-nuc-16-is-a-gaming-pc-you-dont-have-to-hide/?utm_source=rss&utm_medium=rss&utm_campaign=asuss-white-rog-nuc-16-is-a-gaming-pc-you-dont-have-to-hide",
+"source": "Yanko Design",
+"summary": "A gaming tower can disappear under a desk, but the whole point of a mini PC is that it doesn’t have to go ther",
+"image": "https://www.yankodesign.com/images/design_news/2026/12/asuss-white-rog-nuc-16-is-a-gaming-pc-you-dont-have-to-hide/asus-rog-nuc-16-white-01.jpg",
+"time": 1796134835
+},
+{
+"title": "Casa Papaia Restaurant / Ana Sawaia Arquitetura",
+"url": "https://www.archdaily.com/1189447/casa-papaia-restaurant-ana-sawaia-arquitetura",
 "source": "ArchDaily Global",
 "summary": "",
-"image": "https://images.adsttc.com/media/images/6afd/b93a/eabd/2a00/0193/1d4f/newsletter/JL250613FORARQ-CASAPREN_ADA-31.jpg?1795012939",
-"time": 1796065200
+"image": "https://images.adsttc.com/media/images/6b0d/8a22/3a16/4b00/0109/37cc/newsletter/_I3A6246.jpg?1796049605",
+"time": 1796130000
 },
 {
-"title": "Invernada House / Roberto Brotero Arquitetura / Roberto Brotero Arquitetura",
-"url": "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura-roberto-brotero-arquitetura",
+"title": "The 5 Best Tech Gadgets of December 2026",
+"url": "https://www.yankodesign.com/2026/12/01/the-5-best-tech-gadgets-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-5-best-tech-gadgets-of-december-2026",
+"source": "Yanko Design",
+"summary": "A travel mouse usually saves room by giving your hand less mouse to hold. Horace Lam’s OrigamiSwift takes a di",
+"image": "https://www.yankodesign.com/images/design_news/2026/04/the-nasa-artemis-2-0-smartwatch-runs-python-and-lets-kids-code-their-own-wearable/circuitmess_nasa_artemis_2_watch_1.jpeg",
+"time": 1796128830
+},
+{
+"title": "Chambord les Érables House / L. McComber",
+"url": "https://www.archdaily.com/1189438/chambord-les-erables-house-l-mccomber",
 "source": "ArchDaily Global",
 "summary": "",
-"image": "https://images.adsttc.com/media/images/6b0d/746a/3a16/4b00/0109/3691/newsletter/CA_Roberto_Brotero_Cunha02_WEB-30.jpg?1796043906",
-"time": 1796058000
+"image": "https://images.adsttc.com/media/images/6b0d/7f45/3a16/4b00/0109/3765/newsletter/1_chambord-les-_rables-insertion-triplex-rosemont-petite-patrie-copropri_t_-m_lange-brique-blend-orange-rouge-escalier-dansant-aluminium-montr_al_A05_LMcComber-architecture.jpg?1796046775",
+"time": 1796126400
 },
 {
-"title": "Ciprés de Agua House / Joaquín Soffia Vega Arquitectura / Joaquín Soffia Vega Arquitectura",
-"url": "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura-joaquin-soffia-vega-arquitectura",
-"source": "ArchDaily Global",
-"summary": "",
-"image": "https://images.adsttc.com/media/images/6b0d/a7cf/098c/a801/8ad3/49c9/newsletter/casa-cipres-de-agua-joaquin-soffia-vega-arquitectura_12.jpg?1796057073",
-"time": 1796050800
-},
-{
-"title": "meet ardan, the colorful little robot giving workplace automation a friendlier look",
-"url": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/",
+"title": "designboom readers mark 2026: meet 36 nominees in architecture, art, design & technology",
+"url": "https://www.designboom.com/design/designboom-readers-mark-2026-meet-36-nominees-in-architecture-art-design-technology/",
 "source": "designboom | architecture & de",
-"summary": "Ardan is Heirloom’s vibrant robot for everyday workplaces Design consultancy Heirloom collaborates with physic",
-"image": "https://www.designboom.com/wp-content/uploads/2026/11/ardan-robot-humanoid-looks-soft-shapes-human-automation-heirloom-verne-robotics-designboom-700-500x400-22b08q85r708.jpg",
-"time": 1796049057
+"summary": "designboom readers mark 2026 public voting The inaugural designboom readers mark 2026 celebrates the standout ",
+"image": "https://www.designboom.com/wp-content/uploads/2026/12/shortlists-thumb-700x560-1-500x400-22b08q85r810.jpg",
+"time": 1796126017
 },
 {
-"title": "studio Mc+G uncovers the forgotten architecture of miami beach’s iconic delano hotel",
-"url": "https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/",
+"title": "Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop",
+"url": "https://www.dezeen.com/2026/12/01/baillie-baillie-anordain-workshop/",
+"source": "Dezeen",
+"summary": "Scottish architecture studio Baillie Baillie Architects has transformed a former warehouse in Glasgow into a w",
+"image": "https://static-2026.dezeen.com/uploads/2026/12/anordain-baillie-baillie-architects-workshops-architecture-glasgow-scotland_dezeen_2364_sq-1024x1024.jpg",
+"time": 1796124600
+},
+{
+"title": "thibault drutel on staying still in a place built for movement",
+"url": "https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/",
 "source": "designboom | architecture & de",
-"summary": "rediscovering the original delano in miami beach Nearly eighty years after the Delano first opened along Colli",
-"image": "https://www.designboom.com/wp-content/uploads/2026/11/delano-miami-restoration-miami-studio-mcg-architects-designboom-700-500x400-22b08q85r028.jpg",
-"time": 1796047638
+"summary": "thibault drutel finds symmetry in underground stations I can spend thirty or forty-five minutes on a metro pla",
+"image": "https://www.designboom.com/wp-content/uploads/2026/11/thibault-drutel-place-movement-photography-guest-essay-designboom-700-500x400-22b08q85r081.jpg",
+"time": 1796123726
 },
 {
-"title": "derrick adams invites miami art week visitors to build a giant LEGO unicorn pool float",
-"url": "https://www.designboom.com/art/derrick-adams-miami-week-build-giant-lego-unicorn-pool-float-party-avant-gallery/",
+"title": "Dezeen’s top five houses of November 2026",
+"url": "https://www.dezeen.com/2026/12/01/dezeens-top-five-houses-of-november-2026/",
+"source": "Dezeen",
+"summary": "Dezeen’s houses of the month for November include a Chinese residence crafted from stainless-steel offcuts and",
+"image": "https://static-2026.dezeen.com/uploads/2026/12/house-tropicalia-can-architecture-london-residential-houses-extensions-england-uk_dezeen_2364_sq-1024x1024.jpg",
+"time": 1796123700
+},
+{
+"title": "Apple Unveils Five (RED) Special Editions for World AIDS Day",
+"url": "https://www.yankodesign.com/2026/12/01/apple-unveils-five-red-special-editions-for-world-aids-day/?utm_source=rss&utm_medium=rss&utm_campaign=apple-unveils-five-red-special-editions-for-world-aids-day",
+"source": "Yanko Design",
+"summary": "There was a time when I would associate the Apple brand with the color red because of their partnership with (",
+"image": "https://www.yankodesign.com/images/design_news/2026/11/apple-unveils-five-red-special-editions-for-world-aids-day/apple-red-0.jpg",
+"time": 1796123230
+},
+{
+"title": "Pantone Colour of the Year 2027 announced as \"motivating and sharpening\" Aqua Splash",
+"url": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+"source": "Dezeen",
+"summary": "Colour specialist Pantone has named Aqua Splash, a blue and green blend intended as an antidote to \"screen-bas",
+"image": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq-1024x1024.jpg",
+"time": 1796122880
+},
+{
+"title": "pantone reveals aqua splash as its 2027 color of the year",
+"url": "https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/",
 "source": "designboom | architecture & de",
-"summary": "pool party: an interactive installation in miami During Miami Art Week this December, artist Derrick Adams and",
-"image": "https://www.designboom.com/wp-content/uploads/2026/11/LEGO-derrick-adams-unicorn-floater-interactive-miami-art-week-designboom-700-500x400-22b08q85r496.jpg",
-"time": 1796043697
-},
-{
-"title": "Occupational Centre for Disabled People CACI 5.3.8 / Salto Studio",
-"url": "https://www.archdaily.com/1189434/occupational-centre-for-disabled-people-caci-8-salto-studio",
-"source": "ArchDaily Global",
-"summary": "",
-"image": "https://images.adsttc.com/media/images/6b0d/7a97/3a16/4b00/0109/3747/newsletter/CACI_Alexander_Bogorodskiy-30.jpg?1796045604",
-"time": 1796043600
-},
-{
-"title": "Twin House / Leckie Studio Architecture + Design",
-"url": "https://www.archdaily.com/1188948/twin-house-leckie-studio-architecture-plus-design",
-"source": "ArchDaily Global",
-"summary": "",
-"image": "https://images.adsttc.com/media/images/6aff/086e/eabd/2a00/0193/252b/newsletter/12-LeckieStudio_OHN_1786-Pano.jpg?1795098876",
-"time": 1796040000
-},
-{
-"title": "some cars are built for the road, others have much stranger plans",
-"url": "https://www.designboom.com/design/cars-road-stranger-plans-experimental-unusual-concept/",
-"source": "designboom | architecture & de",
-"summary": "strange experiments reshaping automotive design Cars come in all shapes and sizes, but most are designed aroun",
-"image": "https://www.designboom.com/wp-content/uploads/2026/11/cars-road-stranger-plans-experimental-unusual-concept-designboom-500-500x400-22b08q85r608.jpg",
-"time": 1796039407
+"summary": "Aqua Splash is the Pantone color of the year for 2027 Pantone picks PANTONE 14-4812 Aqua Splash as its Color o",
+"image": "https://www.designboom.com/wp-content/uploads/2026/12/pantone-aqua-splash-2027-color-year-designboom-700-500x400-22b08q85r788.jpg",
+"time": 1796122831
 }
 ]
 },
@@ -331,147 +331,147 @@
 "images": true,
 "items": [
 {
-"title": "航海家 1 號成為首個距地球一光日的人造物體，卻在此時停止回傳資料",
-"url": "https://technews.tw/2026/12/01/voyager-1-first-human-made-object-one-light-day-from-earth-stops-transmitting-data/",
-"source": "TechNews 科技新報",
-"summary": "NASA 的航海家 1 號探測器近日寫下新紀錄，成為第一個距離地球達到一個光日的人造物體，距離約為 161 億 […]",
-"image": "https://img.technews.tw/wp-content/uploads/2026/12/01095434/voyager-1-light-day-horizontal.jpg",
-"time": 1796091320
-},
-{
-"title": "新加坡加速打造亞洲 AI 樞紐，2026 年數十家 AI 公司進駐或擴點",
-"url": "https://technews.tw/2026/12/01/openai-to-open-its-first-applied-ai-lab-outside-of-us-in-singapore/",
-"source": "TechNews 科技新報",
-"summary": "新加坡正快速鞏固其做為亞洲人工智慧中心的地位。根據彙整資訊，2026 年已有數十家 AI 公司在當地開設或擴大 […]",
-"image": "https://img.technews.tw/wp-content/uploads/2026/12/01093529/vacationtravelinsider-com-8QBA9JFdA9I-unsplash.jpg",
-"time": 1796091034
-},
-{
-"title": "馬斯克也喊真香？昔日嫌燃料電池太蠢，SpaceX 擬導入 BE 產品供電",
-"url": "https://technews.tw/2026/12/01/elon-musk-spacex-adopts-battery-energy-despite-past-fuel-cell-criticism/",
-"source": "TechNews 科技新報",
-"summary": "繼甲骨文之後，馬斯克旗下 SpaceX 也看上燃料電池供電方案。根據路透社援引彭博社報導，SpaceX 計劃於 […]",
-"image": "https://img.technews.tw/wp-content/uploads/2026/08/13120918/Bloom-Energy_fuel-cells.jpg",
-"time": 1796090773
-},
-{
-"title": "三大法人狂掃 537 億引爆 169 檔漲停，台股聚焦 AI 載板、ASIC 與太空 AI",
-"url": "https://technews.tw/2026/12/01/institutional-investors-buy-53-7-billion-169-stocks-limit-taiwan-focus-ai-substrate-asic-space-ai/",
-"source": "TechNews 科技新報",
-"summary": "台股於 11 月 30 日迎來選後首個完整交易日，市場壓抑許久的多頭買氣全面爆發，加權指數單日狂飆 4.61% […]",
-"image": "https://img.technews.tw/wp-content/uploads/2022/01/04154823/shutterstock_1917266012.jpg",
-"time": 1796090435
-},
-{
-"title": "日本擬修法擴大車輛召回範圍，自駕軟體開發商也要負責",
-"url": "https://technews.tw/2026/12/01/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers/",
-"source": "TechNews 科技新報",
-"summary": "日本正準備調整車輛召回制度，將責任範圍從傳統的整車與零件製造商，進一步擴大到自動駕駛軟體的開發者。根據日本國土 […]",
-"image": "https://img.technews.tw/wp-content/uploads/2026/12/01094413/zion-c-YJehxCM_60k-unsplash.jpg",
-"time": 1796090153
-},
-{
-"title": "蘋果結盟 BBC、CNN 等逾 20 家權威媒體，全面升級 Siri AI 即時新聞回應與來源導流",
-"url": "https://technews.tw/2026/12/01/apple-siri-ai-partners-news-media/",
-"source": "TechNews 科技新報",
-"summary": "蘋果（Apple）於美東時間 11 月 30 日宣布，已與多家新聞出版商達成商業合作，將新聞內容導入 Siri […]",
-"image": "https://img.technews.tw/wp-content/uploads/2025/12/12121947/omid-armin-AGRtDoZlpYw-unsplash.jpg",
-"time": 1796089813
-},
-{
-"title": "AI 訓練不再免費！15 億美元和解之後，台灣的機會在哪？｜萬國法律事務所資深合夥律師 林發立【塞掐 Side Chat】E434",
-"url": "https://www.inside.com.tw/feature/side-chat/43047-ai-copyright-licensing-taiwan-publishing-side-chat",
+"title": "AWS 與 OpenAI 擴大合作！引進 GPT-6 Cyber、提供 2,500 萬美元雲端額度",
+"url": "https://www.inside.com.tw/article/43060-aws-reinvent26-openai",
 "source": "INSIDE",
-"summary": "「不是說呼籲誰不配合，這件事情就當然不會發生。更重要的是，你到底有沒有辦法去參與這個所謂的新的一個價值鏈。」 說這句話的，是萬國法律事務所資深合夥律師林發立。兩年前，他第一次上《塞掐 Side Chat》談 AI 著作權",
-"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/94c5173c-123b-4a06-8ef1-8da38ef5f4b7.webp",
-"time": 1796040120
+"summary": "AWS 在年度大會 re:Invent 2026 宣布擴大與 OpenAI 的合作，除了透過 Amazon Bedrock 提供 OpenAI 最新資安模型 GPT-6 Cyber，OpenAI 也將提供總計 2,500",
+"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/1428d4f1-f202-4c75-8fdb-039679cff897.webp",
+"time": 1796142660
 },
 {
-"title": "Gemini Notebook 開放 API 與官方 MCP，個人帳號預覽期間免費使用",
-"url": "https://www.inside.com.tw/article/43041-gemini-notebook-api-official-mcp-notebooklm-personal-accounts-free-preview",
+"title": "AWS 揭前沿工程 10 大工作習慣，全面更新 Agentic Coding 工具鏈",
+"url": "https://www.inside.com.tw/article/43059-aws-reinvent-2026-developer-keynote",
 "source": "INSIDE",
-"summary": "Google 把原本叫 NotebookLM、今年 7 月改名為 Gemini Notebook 的研究筆記工具，接上了官方 API 與遠端 MCP 伺服器。目前仍是搶先體驗的公開預覽，個人 Google 帳號就能呼叫，",
-"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/f6fe54cb-f1f2-4bb1-9440-c56bbd14f649.webp",
-"time": 1796038200
+"summary": "當 AI Agent 能夠自主開發一項完整功能，甚至在無人介入的情況下持續工作數小時，軟體工程師的工作方式又該如何改變？ AWS re:Invent 2026 首日 Developer Keynote 聚焦「前沿工程」（",
+"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/88381925-3f30-4d57-a3c8-2c8b780cfd42.webp",
+"time": 1796133900
 },
 {
-"title": "加拿大開放中國電動車進口，Tesla 傳囊括九成已使用配額，成最大受益者",
-"url": "https://www.inside.com.tw/article/43046-tesla-china-ev-import-canada",
+"title": "傳黃仁勳擬撤換財務長、限期清空辦公室？經外媒查核：真實性存疑",
+"url": "https://finance.technews.tw/2026/12/01/jensen-huang-colette-kress/",
+"source": "TechNews 科技新報",
+"summary": "根據外媒報導，輝達執行長黃仁勳已著手解除財務長 Colette Kress 的職務，甚至要求她在下週三前搬離辦 […]",
+"image": "https://img.technews.tw/wp-content/uploads/2025/05/20081620/nvidia-ceo-jensen-huang-delivers-gtc-keynote.jpg",
+"time": 1796129647
+},
+{
+"title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+"url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+"source": "TechNews 科技新報",
+"summary": "隨著全球 AI 算力需求持續攀升，AI 資料中心的建置效率也成為產業發展的重要課題。Nvidia 在美國華盛頓 […]",
+"image": "https://img.technews.tw/wp-content/uploads/2026/12/01184725/Foxconn-Nvidia.jpeg",
+"time": 1796122077
+},
+{
+"title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
+"url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+"source": "TechNews 科技新報",
+"summary": "繼推出 VIVE Eagle AI 智慧眼鏡後，宏達電（HTC）持續拓展實體 AI 產品布局，今日宣布旗下全新 […]",
+"image": "https://img.technews.tw/wp-content/uploads/2026/12/01183557/HTC-VIVEE.jpeg",
+"time": 1796121385
+},
+{
+"title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
+"url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+"source": "TechNews 科技新報",
+"summary": "年度盛會 AWS re:Invent 2026 即將當場，AWS（Amazon Web Services，亞馬 […]",
+"image": "https://img.technews.tw/wp-content/uploads/2026/12/01181951/AWS-Quick-new-AI-native-productivity-tools-transform-how-work-gets-done.jpg",
+"time": 1796120365
+},
+{
+"title": "智慧汽車資安要求升級，康舒取得國際車用資安驗證",
+"url": "https://technews.tw/2026/12/01/smart-vehicle-cybersecurity-requirements-upgrade-kangshu-obtains-international-automotive-security-certification/",
+"source": "TechNews 科技新報",
+"summary": "康舒科技今（1 日）宣布，通過德國 TÜV NORD 台灣分公司的 ISO/SAE 21434 道路車輛網路安 […]",
+"image": "https://img.technews.tw/wp-content/uploads/2026/12/01172409/6282.jpg",
+"time": 1796118147
+},
+{
+"title": "白宮全息投影聖誕樹當著孩童面前熄滅，只剩金屬骨架",
+"url": "https://ccc.technews.tw/2026/12/01/watch-the-white-house-hologram-christmas-tree-go-dark/",
+"source": "TechNews 科技新報",
+"summary": "美國第一夫人梅蘭妮亞（Melania Trump）日前揭曉今年白宮節慶布置，以「美國綻放」（America i […]",
+"image": "https://img.technews.tw/wp-content/uploads/2026/12/01172551/HYZ5cFIXkAAgMDA.jpg",
+"time": 1796117414
+},
+{
+"title": "Amazon Leo 低軌衛星架構曝光，遠傳為台灣授權經銷商",
+"url": "https://www.inside.com.tw/article/43049-amazon-leo-leo-satellite-architecture-aws-gateways-fet-taiwan-authorized-reseller",
 "source": "INSIDE",
-"summary": "加拿大今年 3 月正式實施中國電動車進口配額制度，允許一定數量的中國製造電動車以較低關稅進入加拿大市場，為比亞迪（BYD）、吉利（Geely）、小米（Xiaomi）等中國車廠拓展北美市場創造機會。 然而，政策上路至今，最",
-"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/01/539a3e38-7308-46f0-86a7-7c6b10b32a55.jpg",
-"time": 1796024880
+"summary": "Amazon Leo 是亞馬遜自 2018 年啟動的 低軌衛星 網路計畫，前期投入已超過 100 億美元。最新一波技術細節揭露後，它與 AWS 雲端的整合方式，以及台灣的合作夥伴 遠傳 電信，再度受到注意。 精選文章直送",
+"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2025/11/6ae65084-1599-4d0e-9e0f-694f5647b604.png",
+"time": 1796112060
 },
 {
-"title": "Volvo 比利時工廠導入 AEON 人形機器人，目標 2027 年中投入實際生產",
-"url": "https://www.inside.com.tw/article/43044-volvo-trains-aeon-humanoid-robots-at-ghent-factory",
+"title": "傳 SpaceX 與 Tesla 合併談判逼近，全股票交易可能成史上最大企業合併",
+"url": "https://www.inside.com.tw/article/43050-spacex-tesla-merger-talks-advance-all-stock-record-deal-musk-special-committees",
 "source": "INSIDE",
-"summary": "瑞典汽車製造商 Volvo Cars 於 11 月 26 日 宣布 ，已在位於比利時根特（Ghent）的汽車製造工廠引進由瑞典科技集團 Hexagon 旗下機器人事業部門 Hexagon Robotics 開發的 AEO",
-"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/9dee834a-8722-4958-9572-f3f20edbdf3e.webp",
-"time": 1796023080
+"summary": "據 彭博報導 ，Elon Musk 旗下的 SpaceX 與 Tesla 正朝合併協議推進，若談成，將是史上規模最大的企業 併購 案。兩家公司目前都未公開證實談判內容，價格與換股比例也還沒有定案。 精選文章直送， 點擊立",
+"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/08/1c559b99-39a5-47a1-9a4a-f39d39bce08e.webp",
+"time": 1796111640
 },
 {
-"title": "晶翔機電 AgileMaster 被列入 NVIDIA Isaac Capture 的可支援裝置",
-"url": "https://www.inside.com.tw/article/43045-AgileMaster",
+"title": "矽谷的快速試錯哲學，在 Physical AI 世界行不通？AWS re:Invent 揭實體 AI 商轉挑戰",
+"url": "https://www.inside.com.tw/article/43052-aws-reinvent-2026-physical-ai-safety-and-scaling",
 "source": "INSIDE",
-"summary": "晶翔機電股份有限公司宣佈，其全身動作捕捉與機器人遙控作業解決方案 AgileMaster ，現已被列入 NVIDIA Isaac Capture 的可支援裝置設備名單中。 透過 AgileMaster 外掛程式，開發者能",
-"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/04edb5da-596e-4008-8cf5-4a8a8196a8f7.webp",
-"time": 1796018400
+"summary": "從高速公路上的無人卡車，到工地裡自主作業的挖土機，實體 AI（Physical AI）正陸續進入商業營運。隨著推理模型、大規模模擬與 AI 輔助研發技術的發展，業界看好未來一至兩年將迎來規模化部署的轉折點。然而，如何在移",
+"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/69aa7e5f-3e90-4c88-abe1-ce329be3195a.webp",
+"time": 1796111400
 },
 {
-"title": "三星人形機器人原型機主攻雙手操作，傳明年 1 月 CES 首度公開",
-"url": "https://www.inside.com.tw/article/43040-samsung-humanoid-robot-ces-2027-prototype-board",
+"title": "Claude Dispatch 行動指揮功能停用，12 月 7 日起分階段由新版 Projects 接手",
+"url": "https://www.inside.com.tw/article/43058-anthropic-retiring-claude-dispatch-december-7-projects-beta-copy-download-data",
 "source": "INSIDE",
-"summary": "路透 11 月 29 日引述知情人士報導，三星電子首款人形機器人原型機上週已向董事會展示，計畫明年 1 月在美國拉斯維加斯消費性電子展（CES）對外公開。三星正在記憶體與手機之外尋找新的成長動能。消息人士因原型機尚未公開",
-"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/11/1ee99c69-b9b0-44f2-a410-5d0b1e3a982f.webp",
-"time": 1796017800
+"summary": "Anthropic 寄信通知 Claude 使用者，Dispatch 功能即將退場，12 月 7 日起分階段關閉。帳號被關閉前 7 天，使用者會在 Dispatch 裡看到提醒橫幅，Anthropic 也建議趕在這之前把",
+"image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/06/9699f1a6-bef3-42ab-bc27-695f45335ef6.webp",
+"time": 1796109120
 },
 {
-"title": "AWS跨足辦公軟體市場，推出AI原生文件、試算表及簡報工具",
-"url": "https://www.ithome.com.tw/news/180909",
+"title": "樹莓派不再預載瀏覽器，Raspberry Pi OS安裝映像檔改為每日更新",
+"url": "https://www.ithome.com.tw/news/180934",
 "source": "iThome 新聞",
-"summary": "Amazon Web Services（AWS）周一（11/30）宣布推出AI原生辦公軟體Quick Docs、Quick Sheets及Quick Slides，將企業AI工作平臺AWS Quick的功能延伸至文件、試",
-"image": "https://www.ithome.com.tw/sites/default/files/field/image/1201-aws_quick-960.jpg",
+"summary": "樹莓派調整以Debian為基礎的Linux作業系統Raspberry Pi OS發布方式，將官方下載的安裝映像檔從過去每隔數月更新一次，改為每日更新，讓使用者安裝系統時就能取得最近幾天發布的修補程式與錯誤修正。此外，官方",
+"image": "https://www.ithome.com.tw/sites/default/files/field/image/raspberry-pi-os-daily-install-image-banner-1440x630-v2.png",
 "time": 0
 },
 {
-"title": "Nvidia強化出口管制，將追蹤海外AI晶片部署位置",
-"url": "https://www.ithome.com.tw/news/180908",
+"title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+"url": "https://www.ithome.com.tw/news/180936",
 "source": "iThome 新聞",
-"summary": "Nvidia周一（11/30）宣布，將擴大國家安全及出口管制法遵計畫，把原本由客戶自願採用的GPU管理工具Fleet Intelligence，改為強制美國境外的新興AI雲端服務供應商（Neocloud Provider",
-"image": "https://www.ithome.com.tw/sites/default/files/field/image/1118-nvidia-960_0.jpg",
+"summary": "Anthropic周一（11/30）公布4篇利用尚未發布的Claude模型所取得的格基密碼學（Lattice Cryptography）研究成果，其中一篇揭露了兩項主流後量子密碼學標準ML-KEM及ML-DSA的潛在理論",
+"image": "https://www.ithome.com.tw/sites/default/files/field/image/1201-anthropic-960.jpg",
 "time": 0
 },
 {
-"title": "21名國際密碼學專家成立獨立審查小組CIRG，協助因應密碼學機制遭破解的風險",
-"url": "https://www.ithome.com.tw/news/180897",
+"title": "60場機關資安稽核揭露四大面向六大缺失，物聯網安全設定問題最普遍",
+"url": "https://www.ithome.com.tw/news/180935",
 "source": "iThome 新聞",
-"summary": "來自學術界及產業界的21名密碼學研究人員近日成立獨立的密碼學事件審查小組（Cryptography Incident Review Group，CIRG），旨在協助評估密碼分析研究進展。若有密碼學機制遭到破解，該小組將就",
-"image": "https://www.ithome.com.tw/sites/default/files/field/image/1201-mi_ma_xue_-cyber-security-rsa-960.jpg",
+"summary": "數位發展部資通安全署2026年完成60場《資通安全管理法》納管機關資安稽核，涵蓋公務機關及特定非公務機關總計60個。資安署從稽核結果整理出策略面、管理面、技術面及工控面四大面向，共六項常見缺失。 其中，物聯網設備未落實安",
+"image": "https://www.ithome.com.tw/sites/default/files/field/image/2026nian_60chang_ji_guan_zi_an_ji_he_si_da_mian_xiang_liu_da_que_shi_.png",
 "time": 0
 },
 {
-"title": "工具整合不易、資安事件偵測不彰成為企業運用威脅情資的主要挑戰",
-"url": "https://www.ithome.com.tw/news/180892",
+"title": "IBM開源三款Granite文件處理模型，免OCR直接讀取頁面支援視覺檢索",
+"url": "https://www.ithome.com.tw/news/180931",
 "source": "iThome 新聞",
-"summary": "威脅情資業者Recorded Future近期調查企業如何運用威脅情資，發現企業對現有威脅情資供應商最不滿的地方，包括產品難以與既有資安工具及工作流程整合、原本應能藉由情資偵測到的資安事件卻未能發現或是發現得太晚，以及情",
-"image": "https://www.ithome.com.tw/sites/default/files/field/image/1201-recorded_future-960.jpg",
+"summary": "IBM推出三組採Apache 2.0授權的Granite開放模型，分別負責文件結構化轉換、圖表與表格資料擷取，以及視覺文件檢索。新模型可直接處理文件頁面影像，減少企業建置檢索增強生成（RAG）應用時，串接光學字元辨識（O",
+"image": "https://www.ithome.com.tw/sites/default/files/field/image/_250_-_new_granite_models_help_agents_pu_-_research.ibm_.com_.jpg",
 "time": 0
 },
 {
-"title": "柏克萊研究揭AI降低網路犯罪門檻，助長身分冒用與大規模詐騙",
-"url": "https://www.ithome.com.tw/news/180867",
+"title": "奈及利亞耗時9月打造國家級永續申報平臺，整合企業揭露及推動監管數位化",
+"url": "https://www.ithome.com.tw/news/180933",
 "source": "iThome 新聞",
-"summary": "美國加州大學柏克萊分校長期網路安全中心（CLTC）11月發布研究報告指出，現階段AI對網路犯罪的主要影響，並非催生全新的攻擊手法，而是讓既有的詐騙及身分冒用手法更容易執行、成本更低，偽造的訊息及影音也更具說服力。犯罪者可",
-"image": "https://www.ithome.com.tw/sites/default/files/field/image/1201-ai_attack-960.jpg",
+"summary": "奈及利亞財務報告委員會（Financial Reporting Council of Nigeria，FRC）周一推出國家級數位永續申報平臺，讓企業透過統一系統進行永續報告準備度評估、提交佐證文件及遞交永續報告，並支援主",
+"image": "https://www.ithome.com.tw/sites/default/files/field/image/jie_tu_2026-12-01_xia_wu_5.58.54.png",
 "time": 0
 },
 {
-"title": "Vercel Workflow SDK 5.8重建工作流程引擎，步驟間延遲縮短至7毫秒",
-"url": "https://www.ithome.com.tw/news/180903",
+"title": "React2Shell漏洞被用於AI協助的自動化攻擊，駭客竊得逾5萬組憑證",
+"url": "https://www.ithome.com.tw/news/180932",
 "source": "iThome 新聞",
-"summary": "Vercel發布持久化工作流程開發工具Workflow SDK 5.8，新版採用重新設計的工作流程執行引擎，導入推測執行（Speculative Execution）機制，減少等待步驟執行紀錄寫入的時間。Vercel測試",
-"image": "https://www.ithome.com.tw/sites/default/files/field/image/_248_-_workflow_is_10x_faster_again_-_v_-_vercel.com_.jpg",
+"summary": "一年前揭露的React Server Components（RSC）CVSS滿分的重大漏洞React2Shell（CVE-2025-55182），近期成為AI自動化攻擊利用的標的。",
+"image": "https://www.ithome.com.tw/sites/default/files/field/image/6b0c66e970087ef582d70700_d7de88d1-156.jpg",
 "time": 0
 }
 ]
@@ -482,148 +482,148 @@
 "images": false,
 "items": [
 {
-"title": "美股全線收漲，科技股集體回暖；Anthropic漲近16%，GoogleA漲超7%；金價、油價下跌",
-"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5ZUJvT0l0Z21ZazI1TWZWLXJGZm94b0dDMXlhRmNXQ3NkaVdpbzNVcUNZNTc5RTRxbDBBWngxZExaV0x4X09hOQ?oc=5",
-"source": "鉅亨號",
+"title": "台股慘跌重擊11月房市 移轉棟數月減幅達8.8%",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsVFc4QURmbXJCOGd2R196d3BsWWkzMC1aOG9La0V0YmVuNHBtdFBuNFFqcldPbXRUc253MWRhVll6QVVBaFJjb2tjb3ZscW1RTk1vaFpQNmZiQQ?oc=5",
+"source": "卡優新聞網",
 "summary": "",
 "image": "",
-"time": 1796091183
+"time": 1796153176
 },
 {
-"title": "台股盤中／飆近千點、飛越42K！台積電翻紅漲40元 南亞科、欣興漲停",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xNmZMQi1kLURwazNCZnRWbUZOQXUwUWxVTVRVYjFqaHFtR2tnYjEyY1ZpMURkNlZDejAyRlZNdi1zYzQ5UVN4R3U4SGpWblk?oc=5",
-"source": "TVBS新聞",
-"summary": "",
-"image": "",
-"time": 1796091180
-},
-{
-"title": "155萬投資人嗨翻！00919配息1.25元創高 連續15季殖利率突破10%",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PdWFMRFpYRnlua1hDUFRIUjlSWHAxYVN6V1lfaHZ5T09LdXlEVm9GMEo1Q25mYXAzdzJ6SUtlVktqVFk5bzBEbUM5Yw?oc=5",
-"source": "鉅亨網",
-"summary": "",
-"image": "",
-"time": 1796091131
-},
-{
-"title": "AI概念股迎反彈契機？高盛估2850億美元量化賣壓12月初告終",
-"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yUlo0QTZUT1M4cE9DZjY1MklxYkZLcHptaVQ5VzNMeEVUT3pGLVNxMVFBMFloUjJSOVk3azU1cHgzUjZjYkdiRnF0SQ?oc=5",
-"source": "鉅亨網",
-"summary": "",
-"image": "",
-"time": 1796091041
-},
-{
-"title": "切輝達DSX POD供應鏈！AI股「這檔」連3紅後再漲1.34% 欣興連拉2根、創意也衝漲停",
-"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcEdkQWROUzd4SEZVd1F6RTdWRmtVd251MVMwNWF5MlNReC1CRjFtMVd1YncxV2kyV0JyNDdUY2VUblM1Vm5vVk1xVURwMkpkWjN4NXkzNXJhR1FKTGUtLXdFMXVuWEFDeFllTDc0MHR4NTBPaWh6NWo1bG9xUmVjbFRyMHZsRU1ZT0xfWHdQVkpDLXkwOENici1idENOXzl0aG5PWFBiRGxnSFdTdDhfaUsyT2VrekY2UWxxWDZRb29oTTVpcTY4cXp3WVlwTnNUV0tTc0hCSDExX1V5dmJxdlkwcDZqVEJQck5WREVmX0JTbEdjNTlSd2FIc0FMU281VVBDa0t1TkJSUVB5U1FiVGhyMV9OUQ?oc=5",
-"source": "Yahoo股市",
-"summary": "",
-"image": "",
-"time": 1796090881
-},
-{
-"title": "聯準會，重大宣佈！",
-"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCQ0dRenVZb1p5ODRKWHhvdlBablcwcFRNZF9nUFJIVDlXbFJ3SWJubEp4UTJsdl9JbHRqN1ZnX1NZQmR2aTNlXw?oc=5",
-"source": "鉅亨號",
-"summary": "",
-"image": "",
-"time": 1796090594
-},
-{
-"title": "台股漲逾800點！股王信驊連飆2根 11檔千金股漲停亮燈",
-"url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOY3lUVzdaZUxnR3pKbTFpUDdHWXdYYVdHdV9LRzIwM3d4Z2ppaEN0OXRhN2tib1ZqaWZaVlYxOUFTb0dDX0psczNUeHJ6dEt4YVVoaGVXa0dONFFpeE4wY1BvZjJiQkNQaDZQS1pWUVBhNHdXeGdBUjZ3ekp0MnJCWC1HWjFqcER0aU9EUDhLVVRvb0hGSmdtVEZUWmJia0ZNc2ltdGs3OW9VSkNMaGZwRHk3ZThuYktIaU8zTGlKb2dmcWhCY0JaU29tbzczcWp6cGZweFhDR21PMDE5ejM4Y0tMUkREc25LOF9fYlVZSTdLcExJaEpwdXVLRFR6TmFYcGJldEYwWG9DcVRlTmJUTVNaUTNlMlM3UUdkbmU1ZTViVkl4LXpvYmNoTWVweEhLRlFBUjFHak1EOUlfU1pOZFlwVnk4MUtoTi1rek9VWnhRZURYM2NrTEdjSmhqWExX?oc=5",
-"source": "Yahoo股市",
-"summary": "",
-"image": "",
-"time": 1796090495
-},
-{
-"title": "AI熄火台股1日開平震盪走高 華邦電領漲記憶體族群全面走揚",
-"url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQTnFYVXptWXFfZ19BWTlXaTVsdDhPNUJSb01WOVRkNmdQVk5DQ1JhNklXdzN2X3cwTWJPQXkyZHc4SktPZVQ0NEo5a01BNlhQUmlDMmRINEZ0RG1ybFplNG9jRHdmV3dySUNfOHphTDdvaDhjeHA3VHQ0cVFmSXF0RDlHMC0wMVdTTjZwTmIzd0NWVWhTUTBlby1WR1o4V1NNd2F1eDB5MXdNMk5pcXB2a1JvcGhOYWk5a2t0OUxvYVdkZU9reUlZUU9VNTgydy1QZTREdjVQOWZPY3ZDVmw1U2pRWjVwUFNod05sSGowZW1maVdabXpaSVNsWXJZVVAxTnRQT1FweHRUaHdJRkhGdDBOOGpwU2I2WFpKYVNxektuWnEzS2JodnFxcGk2RVc3Z3ZCQWZ2MUU4eVpETGJMVmZ0Z195ejM5UEgtTGY1Qjl3elVYUVlFaHFPcWRVU3FDXzdLLXF6bXZ1TkdDbWlfd1JyUzJlU2NCd2FNZEUtMmlYWlE?oc=5",
-"source": "台灣好新聞",
-"summary": "",
-"image": "",
-"time": 1796090466
-},
-{
-"title": "台股平盤開出「由黑翻紅」！飆逾500點 台積電跌10元開出",
-"url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPYUpjM3h1X1RrS09TOV9JcG5fQnFaT09RYUZHaXVmckRDVjZHU0RsZmJoa0RTVHNLXzk5MC00MV9nZjgzRk05Vzl6UzNlaTdLSnV0elFmUk1kbzVxZm11QXU4TUhVUm8zSUlJRnY1cEJtbFNpVHlFeDc2UDhXeEZzNTZhR25hSTRHWE83OWZsOVdCb0c5T3YtVVZkRkMyaFl5ay1HYnNCOVh0eUthMFZNX3BRMzdPeFBMN0tmemdmTnp0ZXlSUGNqLU9iWHNuanpjSDBzd1loWHN4V1RIektqcXBoVTdabk1lM1hyTDV1d1VqY0hKbk9FWER1bVRfemVlWmlFV0l3bUpTdVBxcnhFSTJjNWF6UDBlRkY1Q1otQkppVnl2TEhNVWZRVXpFVnpwVnl4MmZaMEczZUkwSWt0VEp4Q19CSW1ST3I1WXhR?oc=5",
+"title": "台股完成V型反轉！郭哲榮喊話「台積電3000元」這檔880元以下是老天禮物",
+"url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxObVpvbGJ1R0xpRWxqcFJSU2p5cUJoQVFSbGtnUVdHTXBHRnBxVFBJU2ZtRk1VNGZHaWo4SlJpeDdGLVNqY1RSMVh6MVFfUUYtdnQ4R0gzYzZyS2FCMDRYX041ZFlOMXhtaHBtYUNQa2hiYnBCdkxjTjFpTVRmYk1ESWlTUjVxZlA1Y2h5UWNfZWJ2WE5PZV9PVWwwN3R2eUxvTTBQX0Z3MkVyU3VCdGJEdHRvYkdZTWxkV0FiTmdtWFRWREs0OWtDWkxwWGtxeUt4YWN2dDhvUU8ya0ZYekg1Wk1qLW5uRXY5RngyRW5JYmkwMHhjeXhiVVpIczJhUFBoa3FGSDF1QVRfRkliOV9xT0hSaUFtX0czNlN4akp1THZMYWh2RHdCQmdQTjFaYlR1TVAwaVIxeV94YjN4LTVsTl9jcUJUUnpiYnEtaEZ3aVZDVXlyVVZTWlo5N2dVbXBzbUh3U0Q5Y2RieXNSdkNleEgwYjIzdTdDVy14aDAxWmQ4bTJ3OGRGRTg5ZzJDUGF2Z0lkT1c4YUlCZw?oc=5",
 "source": "Yahoo新聞",
 "summary": "",
 "image": "",
-"time": 1796090373
+"time": 1796151900
 },
 {
-"title": "哪些 ETF 要分割？台灣掛牌 ETF 分割時程、倍數與恢復交易日總整理",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zdWhyUFByZmtyeTR0NzA5YUNoeFVrYTM2NktQM2hWTllZckVZRHFKbXNybjg1RWpScW4zRkNCRzQ1X3gxdXVSWTBDZlFOT3BZS2MtaUlCZUJkeHJTal9zNWV0Sy00dw?oc=5",
-"source": "口袋證券",
+"title": "台股ETF規模增正2、主動旺- 日報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqYmhnS00yWGkwTnZaa2FiQUM3cEktbzVBM3k3S2Fyc0RqSzU3cW1WYmFqclJTaUNOUjFKZzV1MEFFRHB6U3JScTU4LTYzUklvU01qd2paVmQ0dGN5ZG9j?oc=5",
+"source": "工商時報",
 "summary": "",
 "image": "",
-"time": 1796090368
+"time": 1796151600
 },
 {
-"title": "台股PCB「11匹脫疆馬」直衝漲停！欣興連2根秒轟112億、景碩狂炸136億 南電也硬起來了",
-"url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOVjNmV1lRbDNqczJVajI0NzJjVkdDUWxKZWRocjRTNHdlZ1RYSldrRzRDY2JIX1VSRXdEY09CcFlLa2NRbmFSTzNDaGc1ekRnOGxmM1JaV2l3T3dSbld3eHA0ZnR1SVo4YUNJbHdOTm9vcGNXbmRWdnRpcm1pV1VrT2NFeUZiREIzaHVLMXBkMGhxcTd4aHF3UnlzSjJkajU5MGFtREZoS1NUM3VMY2FCc1FaT0N0SGdZQWlFLTZfVXVnNWthWWI2N2hHZFU3QlZYSmNSTzA4WTBfQVVldjFtZjRuVHlFYW1lcDk3Q3NpWWhzWXBienRNR1JEU0R6bldQWGl0ZTZDRlMzZEgtRFIwd3ZHdFV6VkJMNlFqUC1kMzI3MFUxR2Z6MDF0S3IyQjBlTzJsWkVlYnBsX08yV2hIb0dGbmFfUmZLNzZaM1pXVjZjbGh2aHZ6N2lvZGtLbl9wZXFqTzNzZ0lBOUx6c0FjUjE4RGNOel9F?oc=5",
-"source": "Yahoo股市",
+"title": "台股12月開門紅 年底戰46,000點",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYWlvQ0dKeHliNC03a3BNZnBnRW41VXFWV1JkZl9fYVhWQTNULTl5aUs2aG9KNmU4aFVlNjFhZmFyRjJzN3pRWjlpNkt0dzVLTjBuY0lHWE1qaGlpNUJv?oc=5",
+"source": "工商時報",
 "summary": "",
 "image": "",
-"time": 1796090160
+"time": 1796151600
 },
 {
-"title": "快訊／台股翻紅上漲近300點 台積電小漲5元",
-"url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQcVJXMWxsdVFjQVlBb3VHLWFFOHVHUGg5WjFYcXR1TTVWcnRGaUlXYXVDb1ppNV9xTjl6QnpxQXBMZGQweXA2Q0xSVVp5YVZReTg3SUNVS25uTVJHdUUyWjA1SUJmMGZjd2t2cUMzNWRFeUNLRGwzTVNLZXBZQW9GazUzRnZRRUFYU3FuRVloSUZJMHJZNGdwVHU3aHJ3WE91OUNrRWpha3dUYXBKYlJ1dmttNmt0Y216dVh5Vy1WblZOanJPc2liSUtCVVVfUVpsTDNVcFdGWUpfMkduVDBTb242RkVIRkFYMGlCSlhNNUVBWExMd2dwbmJmanZEamwwME1sbm9hOWlTWGgwa05DVGpoTHRDTk82bHlv?oc=5",
+"title": "回歸基本面 台股科技ETF俏",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PRWZtd1p3M3c5MzBfaUxIZVlCR3Raa1R0ZUxjZ3JMcDFjTHYwd3ZuUF85UE9TNHE4cTFiV0lzcV9wUnJPVUJRb1dpa0ZGUzNFNHRpQW5raWZJdlRyWHVj?oc=5",
+"source": "工商時報",
+"summary": "",
+"image": "",
+"time": 1796151600
+},
+{
+"title": "選後變數消弭台股反彈有望延續- 日報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UMlNkTFR1YzVnXzBUS0pPQ0ZxckZzbUcybXZYWV9QY0dwQVkyazRIUE1KQXJTNEVBYnFGQ2N1a1pxYk5tM0dsSkRCRHNhQ1I0NWcwLWw3ZXBfUUw5RWgw?oc=5",
+"source": "工商時報",
+"summary": "",
+"image": "",
+"time": 1796151600
+},
+{
+"title": "7檔台股基金衝 周漲逾2成",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVkkzWGt3YktraVdmTTV1SXdlNm41SHg1LVliTDlsMi1tbnhaNVhXckdKcGJ5QXVpeTZfcmNnbFJLSkhDZGtEdGVLb3NLTFh3UXNDUlJmNlRLU1NPV1hJ?oc=5",
+"source": "工商時報",
+"summary": "",
+"image": "",
+"time": 1796151600
+},
+{
+"title": "主動式台股ETF 全贏大盤- 日報",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SY2ZVaXFpb3R4TjVnMjJmMk5mR0N1MjRZbkM3OVJNZUhRcjBwVExWelJxU1NfQm5qSzI1S0p4LUVlQjI4U1lMYlZfN3F2V3R5UGlKaE1uUlZfQU45MEd3?oc=5",
+"source": "工商時報",
+"summary": "",
+"image": "",
+"time": 1796151600
+},
+{
+"title": "台股V型反轉！哲哲：這檔880元以下是禮物",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1laldZejBoTlBwQmdCSjZNVWdtbEZ3MWw5amJZYTF3LVp0QWkyaUpzNko4NnZ5cXBmaGQ3LVUyN3hQckVuR1JWZ2d0NndGc0V3MjBvTjlMQmhuN0pn?oc=5",
+"source": "鏡週刊Mirror Media",
+"summary": "",
+"image": "",
+"time": 1796151600
+},
+{
+"title": "【台股盤後】上市櫃逾百檔漲停！台股上漲420點 收41540點",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TNXVRX3ByMGVpV3Z2UkZsQTJYQXRpSUVRZENqb2JlMmhTbm9KRk12VDFPc1dySUladHdrMnJfb21TSkp5RjZoc3F0T0k4UVlTTzNlYlJPaDFsNERvSVZFOQ?oc=5",
+"source": "非凡新聞台",
+"summary": "",
+"image": "",
+"time": 1796149971
+},
+{
+"title": "今日漲停股｜玻纖布與PCB族群強攻，台玻、富喬、華通亮燈領軍1201｜豐雲學堂2026 年 12 月",
+"url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOWkpGOThkZHUxaFlLSU55SGhlQVV6aWZsVm9lWURJcUtTSjNIRXVCeG9odzI5TGcwWVBNcUdSZEFWQVpGQVFSNHdrS1FXSkNrcXlPT2o5WGl4eE1ROF9EbnlKNFlFYVljeEJZQzlsN0pVSTZIeENoTmY0dGM4UHB2bjJoakt2dkc2UDU0Tm83MXlaczIzSTJiTVV0MzRZREtFYjhOa1hXRWhqNGFfbExkMFp1V0lMN3VJVGtLaXJZS25wUVNGU1FJYkpCQWo3cTREQjUyR3VIekJHYXpCZDNGSVgtTVRES2t3Y0hsMllyZXd2TUhjRGdpSXVOWXZFeEZQc3pnay0tM0RuMjVWVzZJMHd6MjdNWWNKR3dLT3E2djA3Tjl5aXhNQ1BJRTJsSGpMdndwY3FUZGdhLWxrb2c5Y3loNTJyaEFndklqRmthLWNZbFdVQXRocDBJV1Z4WEYtRW1wWVJhYXZ6b0M4MEFfTl8wXzBsbDRUamUyMk1nTjRnZHJWRzdMOGJETjlWd3ZXN2N4Q0t3NFhkY1Q3dGdaU0phRzAtZw?oc=5",
+"source": "永豐金證券",
+"summary": "",
+"image": "",
+"time": 1796149832
+},
+{
+"title": "台股反彈！161檔主動型基金 彈跳力驚人",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oX0dpR3M3c0UxYW9ycGJqc2REejRRWWZLQkh1Nmt4dTduZ3Bqcll6TFNIOWJmNlgzMGx6eTlRdzhfRkxKSVc2TlpiSlpxOFcxeXfSAVdBVV95cUxPTDNMdUtreTF0dk1KV1ptTU8yV0pYamJuTDBuT2Nwamxkci1zWUNrSThYLTlUY3RtT082WXJkX1JZYmZZNkR0Vk0zOE5ISmhpc3p6bXFTbGM?oc=5",
+"source": "UDN",
+"summary": "",
+"image": "",
+"time": 1796148770
+},
+{
+"title": "台股要回神了？主動式ETF自低點反彈跑給大盤追| 存股族愛ETF | 股市",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zWFRCUWRURllqak5fWTlrbGdHUzBZUmIyLUNUeVNlUUFUemNpaUE3SF9CdmwzdVpyTUdCRVJiV1o4M3ZfajN6bXN3ejhVb3NIQTRURlZtV0RuV2RqeDN0c0l3SlFRSHhxeEtWVnNraGkzbDZLYUxR?oc=5",
+"source": "UDN",
+"summary": "",
+"image": "",
+"time": 1796148762
+},
+{
+"title": "00919連15季配息率逾10%",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rX0dQN0VYWWp2RGpkSGRVLVNkVlJ3RkVIeFh6N3dzZjhhbFZNaWVmcFphZjBxZ2R1XzVFdFpDN0JMdktReExVNGFwem9DM08wZGM00gFYQVVfeXFMTjYtQWlLUjRVanFGT0g0blgtN1lQVkdLNWY2MXctSGI4eU5oS3U3eG52X0plNGVCRXlKR0FnVU9penlWSXozR1dmRFF0dmNJNk51T2Q3M2Jpcg?oc=5",
+"source": "UDN",
+"summary": "",
+"image": "",
+"time": 1796148762
+},
+{
+"title": "股匯雙殺、選戰攪局…房市買賣面臨27萬棟保衛戰| 產業綜合| 產經",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mTEFfV19vY2tUeHhmU0xzRGYyMXlQSFp6cFFNa2c1S2pEV0tRbU9RRDAwQ3VuQjQtVFV3Rkk2c01NeXFlazlKanNlMFFpZUtGVjQ3Z2JR?oc=5",
+"source": "UDN",
+"summary": "",
+"image": "",
+"time": 1796147982
+},
+{
+"title": "歐元區通膨放緩、製造業數據亮眼 歐股收盤揚升",
+"url": "https://www.cna.com.tw/news/afe/202612020003.aspx",
+"source": "中央社即時新聞 財經新聞",
+"summary": "（中央社倫敦1日綜合外電報導）歐元區11月通膨放緩幅度超出預期，加上製造業數據表現強勁，使歐洲股市3大指數今天收盤走高。",
+"image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"time": 1796145800
+},
+{
+"title": "外資還在狙擊台股？專家驚見「空單突破11萬口」：跌的時候空、反彈了也空",
+"url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOaDhJXy1XaG1pbUFReWlDTXdLV25SblRvNUw0ZFdJd2Z6R3FtTUtackhodURwN0ZwMGdTQUM3elpQZDNCRGFSUFFwRXdHdHp5S0xkcy1ld3dCZktIdmhudkpDZExrUFNXRVF2V0g5MzZLcE52SFFFNTVEZGpyZkQ5aHNONmJRRmJXcUtLYmhnX2Z6bkRGeFVjUy1HWEtpX0xtVFNwSWE5S1hiYllwYmM1cHBTTjVCS1l6ZktvcFFJN015eFN4cC1qeXBOMnR1TndZQlZSVEktVVQzM0JydktxUVRfM1owZ2R4QjR0VFFlWjlXaHVKdmRwd0t4WGpSam96M3lPc1h6TmtWSS1BM0lzelZ1X1lPdi1qcEczVDQtb1dPdDdxUzR3UWc4VzlreG1wWG11ak95Rk5vd3RwNzdxRF9yRHVDZVFEaGxfOHRuVE9qbndDUG4yNmdrV1pmZnNKVEhxbmpJZlVqSC1LdjBxVzlMd1JvaU9Ca1AwSHljUW1HRzYyeGpOVHlxbXdqRlRRV3UxYVloLXMwdnNQRWoydl9qbC1GZGdmbk9F?oc=5",
 "source": "Yahoo新聞",
 "summary": "",
 "image": "",
-"time": 1796089950
+"time": 1796143863
 },
 {
-"title": "台股一路向北衝！晶圓雙雄點火 指數漲逾800點",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TVnpJT0VGVmswc0lhUmwzZUxveTluZ0hsR0dkTi1xYk0xSTUzZWZTRDFXYS1helFUY3JPdGNiRHNHVnUzQVgzMm1hNG5FclRFZldtd2E2djM?oc=5",
-"source": "自由時報",
-"summary": "",
-"image": "",
-"time": 1796089920
-},
-{
-"title": "專家看盤》台股12月開門紅 量縮高檔震盪 買盤回流一次看",
-"url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQd2stbkhCSlBWN1dJaDdaSndzZDF3SE5wMnJNZG1hMXN0Y1MzR1NXbmJUZHJxX3Q2bEdybFRaRkFpMC1HbTNicmQxSkxONXhiUWJaTW8wek1MNjFTWVk2aW0wcnV6RjRwT1kyS0tEUWhHbmhBVm5xQkdGMmwycjdQQ0ZhMVBtT3RRZG9ONkJ3ajZYeFlMZGRVVnJWd1RoQjJIeFNEQ0x1N2ltY21yV3lhcGU5ZUtCbFFNeVk5SHZoMnpnbV9ndVJhN2NqR0dyc2lPcHRkSzdySTdfazAzVHAwdmJhT1QzVklkSGNWSnBtenJ1a1hJeElTZDl4cFpqS216bWh1c2REN1ptUUoxUDRiNHVWbktWMElPb1JoNnZzRW9uVUJiM2l5R0Rpbmlpck9SeWluMU9icHB4aklabVk5VVp4dmdvNzJYN0JicTVpTTU5Um9EQ2x4QUh6b2pjdmttMm9r?oc=5",
-"source": "Yahoo新聞",
-"summary": "",
-"image": "",
-"time": 1796089912
-},
-{
-"title": "台股11月底開戶數1486.4萬人續創高 月增3.6萬人| 證券",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TOXEydG1CZkEwbFJUU0M3eHhYNGc4X1RoLVl2dTMtMFk5YU9MekR5dzRDbkhXY0pZLUtjNmY5SUx0eWxnMk1iQUcwUlM2c3VpSTRDa05iUUVCM1FMdnc?oc=5",
-"source": "中央社 CNA",
-"summary": "",
-"image": "",
-"time": 1796089800
-},
-{
-"title": "外資狂砍台積電「任務已結束」？ 謝金河揭絕佳好買點",
-"url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNcEdMcDh5SjJOdFY1cVZTR2VTMmdMNWdKZzZxU0IyME5WejBFNkN0eXQ3SUNQdjdWVXdVZmhCcUNma3h3cWxVN2NQY1NzbjV2VW9PTkV2dTFpZlRkTzNHc3BteVI0dkNuY3R0V2YyVnZ2SkhzaVlwMlF4Y2UwYno4MEtsYVdHc2hGTTYzM1ZhTTJlY3RxVjU5cWJPaFNTQmpQbzlZQ1UtWmJLQUJrOWpMcUFFWlJtWDFtSE9GczdmMHRDeUFud2pxOURSSzhiX0o1dDBjaTdYSlE4RVpZd3ExZHE0NzR4Q3h6bjFKQVpYdUppWEhMRWtMWDhGc29pVVl2eTM4aUpvQmJYR09BVXd1akE2T1BhR2czcTdEclI0LU8tZW12Vm5BQmxIQjhzLWZzb3hBVTdSZEM5eDRnOWNtaHROZVJjZFBqeHFNTFlhdy0wT0Vfb2xjcmNn?oc=5",
+"title": "科技股便宜本益比藏警訊！華爾街獲利預估恐太樂觀 超微、美光、SanDisk入列",
+"url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPOUM0S3Y1azFsTGNwU3hXNnVXNnZBOFl1Vzd0Y1U0czVuS3Z3UUhBWmhMMnZHb00xbkJsdThfLWZmemdQenl5SjVtbndLMWl2WnpBLUwxN0FQQVA3b1JHeXBfYVRYa0ZGT3d6cEpxNTA1MUxuQnVDMlc1Y0VkbzR1WGdqOWd3YnZ3ZFdOY1pBUkhVWk55WlNZeWwyZ3llTEQ4SzRMRlduMWFGdUFDdHBsUTlFMFFiT2l1a0NGdkRnQkZUTlo3ZWlUTlBfY0tIdDlXYWhRbGt2VzZKeDVZQWx4bmNmelJJZUN6ek9ickZoNnA1SmFIZFQ0dmJOM1JiNzRoLU5uRk5raE9TZkpZb2o3Nm5xcFBQQ3JVV0J1X2pIS1ZrQS1QcWpwV0NaZE1SeFFNdnNQNFI3aWFxQmxPTkppX1RmQVRwTmFQZHAtNXBmY3dCQWJtbFVaM04xSEM0dXg3bFV1YVlmTnBPSmpHUFlNMk9SbGdoUzE1cWk3cHJHZzRyX09ZcW9pWjhsTnlKMXNFb3MyeThRcTZ5eW84Ry1pdTdmazJvcU5jM3ZjWFFsX0xQRG1pQUFGT05R?oc=5",
 "source": "Yahoo股市",
 "summary": "",
 "image": "",
-"time": 1796089756
-},
-{
-"title": "南港交易量暴增116％稱霸台北房市！",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhX2tSalNyVHFVbFlMaUJzUTVfMW1FZWlJSHNncWYzNU5DSWUyREdmSEVzNzFVZjBlbzE0OWNvZEdOVC1tUFJ5a1E3c3lFdWRYbGVyR3AzYkViWGFIajFmRWdLR3M?oc=5",
-"source": "台灣房屋",
-"summary": "",
-"image": "",
-"time": 1796089495
-},
-{
-"title": "【Yahoo早盤】台股續漲逾500點站穩4萬1 分析師丁彥鈞揭4大反彈關鍵：別急著追高",
-"url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxQNTJ2cGZlTkI5b1NLMmdWZTZwdTI1MzZZb0Q5dDlET182T2gwdE1ydEdKdXhxT0NSM1QtelJBS0RwX1NXRkw0dkVXREtjWHQyM3FoNHBzNnZMNm8yUGUxOE5DNTFBZ2F5REp0NURLbVB5RUdLTE1JWnRsNUVORFBaNFVKWVl4YV9sbFZWN0ZERDlSbTV1TVRBVm9BNlIydU1teTNrYXlnQ2pWM181dENMM3R2dm5kV29hNENNbU5iaUROYmdVSTh5aGJqVmxHbzlNV1UwR1FLUWRVSy0xbUROLXZuT1dJQ3FrQWZ5MHFqell3a3VKa1V4UTE2SnloVFBIaGJoSnNFcndQR3lfWWVBY3NGMTJrYUNTSVhLMjJaSkFPR2hyYU9mS3FlcVd3blBWbDZQbGFramgzZ29KcU8xc09yTVAwYTNpdDF1WUR0VWZWTlAzUlJTMjdmSHJhSG1qS3pGLXlRY1hsZWZfSnFIZ3V0SkljbVQwbkdTd0twVTdQOXk5SVdqVHo2RW1wTDV3eXlMQ0t5S0ljLWNNazFzWWx4UUxmamF4WTVFaDYwQU1NZzF0cVdzYm5WSHBHX1JqNXZVRDdONTR4cXhpWVdkRnFULS1JeF9rd1V1Q19XNA?oc=5",
-"source": "Yahoo股市",
-"summary": "",
-"image": "",
-"time": 1796089455
+"time": 1796142604
 }
 ]
 },
@@ -633,148 +633,148 @@
 "images": false,
 "items": [
 {
-"title": "巴黎藝術市場的繁華與動盪！十方藝術空間重返 Asia NOW，觀察亞洲藝術的國際新局勢",
-"url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByUU5IWmRKaG9UTmk0NWFTc3BxR1ZIRmJ0ZHA3aTlmcmpRRUs3YkZWcWdBdWdHWmhGR01wckQyTEJIejJ3OXRR?oc=5",
-"source": "非池中藝術網",
-"summary": "",
-"image": "",
-"time": 1796090427
-},
-{
-"title": "東北亞局勢正在醖釀「巨變」，小日本可就更「難受」了",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UOHhTQ3lEWjAwbXdteWN2MmNpUTkyNnhSeUREZ3N0QkxGZ1Y3amtTMENaa0NuOUNRelVBYXhHZWpyZnJIU2FYV1hsVGV4MzhQX3hzRQ?oc=5",
-"source": "《超越新聞網》",
-"summary": "",
-"image": "",
-"time": 1796085900
-},
-{
-"title": "避孕藥為何不再是女性的首選",
-"url": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss",
-"source": "BBC Chinese",
-"summary": "過去十年間，服用避孕藥的英國年輕女性比例有所下降。但專家表示，原因很複雜。",
-"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ca2e/live/d1477ea0-ec92-11f1-99b6-a35a62fa4264.jpg",
-"time": 1796083668
-},
-{
-"title": "關切美出口管制法案 歐盟促透過對等協商達共識",
-"url": "https://www.cna.com.tw/news/aopl/202612010010.aspx",
+"title": "路透：中國10月測試新型太空武器 能攻擊其他衛星",
+"url": "https://www.cna.com.tw/news/aopl/202612020006.aspx",
 "source": "中央社即時新聞 國際焦點",
-"summary": "（中央社記者吳柏緯布魯塞爾30日專電）歐盟貿易執委塞夫柯維奇今天說，歐盟致力恢復跨大西洋經貿關係的穩定與可預測性，但對美國正在討論的「MATCH法案」深感關切，強調盟友間的出口管制應透過協商達成共識，而非單方面強加。",
-"image": "",
-"time": 1796082616
-},
-{
-"title": "美國警告中國風險上升，新規瞄準供應鏈",
-"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYjl1OEhmMmhnZUotcG56ZFl3amhjUXNpOFAwTVFpYlJDSDRRNnJ3OFZiZm5aS1c0SlU3UjdkUlhCNjBUVGRQdS1yeHdJRklWSURZYmlrYnl2ZUJYTXhISld1SWE4MmdJTlZSRTVDN3h2RDcwRGtiaWdoem9ucm9HY3k1Q3V5YzhiZDBZT0MtRlhIcjl2dTdTWmxNeDR5dzJnY2RKeXVBZDkwSm5PaVhFZnNibEN0RkxyVk41VkdSUjA?oc=5",
-"source": "FXStreet",
-"summary": "",
-"image": "",
-"time": 1796082355
-},
-{
-"title": "COP31創史上最長氣候大會，為何仍空手而歸？協議草案「化石燃料」隻字未提，歐盟批「不合情理」 | BBC News 中文 | 新聞",
-"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9talJxZmRYUEFiNEE1Rlo1Tm15MjJHcUZKVDNIbEx1a0xUbV93bXp5NUUwYldfZV9aTU5fTXF4S2dsT1cyR1kwaFg2QVdXUQ?oc=5",
-"source": "Storm.mg",
-"summary": "",
-"image": "",
-"time": 1796081400
-},
-{
-"title": "輝達華府GTC大會 皮衣造型黃仁勳將缺席",
-"url": "https://www.cna.com.tw/news/aopl/202612010009.aspx",
-"source": "中央社即時新聞 國際焦點",
-"summary": "（中央社記者廖漢原華盛頓30日專電）輝達年度華府GTC大會今天起跑，復職的執行長黃仁勳因國會約談及舉行聽證會，勢將缺席原定的公開演講活動。",
-"image": "",
-"time": 1796081173
-},
-{
-"title": "金正恩專列已入境中國！今天或可抵達北京 | NOWNEWS今日新聞",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUmNuV0FZSV92M0RVTUNpMW5tMmtzczVMbkthamh0M0tRa2pjYURMandPVHQwNndRZ2Zrdk1wejdJZ21TSUdScFdweHJ1QXhBTHMyVTh3?oc=5",
-"source": "LINE TODAY",
-"summary": "",
-"image": "",
-"time": 1796080720
-},
-{
-"title": "伊朗局勢｜德黑蘭指繳獲「星鏈」終端機為合法戰利品 有權決定如何使用",
-"url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOZS1Rb0p0S1lWSS03bWhGNjA4N3BlblVkYWFwNTJKaWxRRHhrVmFfblZlSUNaa2pETkhyc1ZPNTVISWRVT3B6MFp2Ym5nZ1RRdmc0U0l2OVdIOGJ1SHNsVkFMS29hNVpIVGJrTGdOb3cwdkFXdDV1SV9wVFpCQm9tLVhTN0JIckY4NG4tX2dDX2pLWlV2Y3AxbEkzZDR1czhUMi1UQVFJU1EwdjB3YklBc3pwdFFUSzE0NlhLY0c1ZlNuOEVSaGMtR0pvcVA0ZE51N3R2SmhZYk1DZzVlUUdoRmVmVW5hRDZhTHBseDgtWmdOQmkzSHprc3dCczczWDlUZVlPcDlNdUhmTUV5WlNWTXJCT3dUdzNOZ3VhdTVnTThMR2xBcGZFS280ZWFEU2lKQU14dHM5cXA1cDMxTFdNempobjRkZkRuMmRPSkExNU9oSDNsYVliWFYtLXRYSTY0eUpPcllnX1pvZG9wcnBobTNFLU5udGU5WHZIYUptR3hlVkZjS2xaZnpnSllaMmdFTmVQSndLS3ZBcTl4N3hGS2p6aw?oc=5",
-"source": "TVB",
-"summary": "",
-"image": "",
-"time": 1796079360
-},
-{
-"title": "新加坡總理批評美國不合理調高關稅至兩成",
-"url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNajhGYlEzNTlMSWwtNlJxSlJDUVZ0bHZpRERFZjJMcmF5MlpjbU54Wmp5Q3lsYkZlS3UtR0J0SEs4aVdmci1ER1FpdmgwSDlmV2N5eFR6VjV1MFU1ZVRqR0tPd2gyUnBnM0dORVN2YUd1UFllbVZLNGVES2czbU1uaGhOVU41b1l6SGlNT0g5UC1BRzF1Q1lhcXNJaGd0Y0JXMms0dHJTa1lvMUdvdUdVaXVEUDlDTTFrdTFFdGxUTTVxU1hrZm5xQVZXNWtIblRSQ0lVQk11S09CUk56ZmhwRG90RTVDajd6dGtDT1F5QUp5eTJWVVNQVVdBTEFVdmotTVFfXzRSWU1SUVhoWjBjYTF5RXZ5UXBnb2xyalhlQmFCd2hGX296Z2o1Qnl5R1Zvci1zNnZ2TkpOTVFNWVlxanRB?oc=5",
-"source": "metrohk.com.hk",
-"summary": "",
-"image": "",
-"time": 1796077732
-},
-{
-"title": "專家之眼／一個台灣兩個世界",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FOFpBTHRBUzBFNmMwaW4wOVRnaVBfMTVNU0ttUE5CdEN2dlBFY0g3bU15c1FnN0R6T2dlWmVkWmJvczNHWVFHM0gybkIyUVQzNWkxNnhyQWFBYTBsY2hIQzhfZnBjMlHSAWdBVV95cUxPRThaQUx0QVMwRTZjMGluMDlUZ2lQXzE1TVNLbVBOQnRDdnZQRWNIN21NeXNRZzdEek9nZVplZFpib3MzR1lRRzNIMm5CMlFUMzVpMTZ4ckFhQWEwbGNoSEM4X2ZwYzJR?oc=5",
-"source": "世界新聞網",
-"summary": "",
-"image": "",
-"time": 1796076859
-},
-{
-"title": "美國政府向企業示警 中國經商環境顯著惡化",
-"url": "https://www.cna.com.tw/news/aopl/202612010006.aspx",
-"source": "中央社即時新聞 國際焦點",
-"summary": "（中央社華盛頓30日綜合外電報導）美國政府今天向企業發出警告，北京當局今年頒布一系列新規定，擴大針對外國企業活動的權限，使得在中國經商風險更高。",
-"image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1502_wmky_34793444907218_202602150046000000.jpg",
-"time": 1796075523
-},
-{
-"title": "愛沙尼亞封鎖接壤俄羅斯邊境口岸至少半年 俄方指延長不友善政策",
-"url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNeWpjcEJURjM5VkUtTVU0d2lzU1dxTlJTdGp1MUYtSXViV0g1OHd3ZGR6NlJ4dVJweE9oN1NCV1kzOVhkTFpFeUR5YklvdTNiUmZBX3g3RzRCbFZwY19vWTZFRWRCa2ZRSk1ISnBPZTRPNld3OENIamcwX3pwdDVmcVdiWlBHcHVIZnVCR0ZUTkk4cC1xcmJQaUVFaEJ6T3RLaC1iNnBOSDNkc2Y1b1lVb1lRVktIbHpzRndvMk1xc1JZbXZZakstVjJ1MHpFd2J0UWtqMWhjdGttQWtMOUwzMG41UXFnUTR6NXB3aWFpb0thSUsyenVUYmNqaHktU1BMX0UzdHpQVE8xQjVfM19mQWw4OXBJUl9yRW5zN1d4ZzdCczJDRzFJNThIQ0hka01UZUlaX0JBcTNaVVNnclZIMzA2ejhRN18ySHNWUVdnYnNJM0pRUjkxSGpncDd0RURZZ3RLNmFYWThzYnFiOEVIWVRjWjNFOEt3Y09LUEp3Tkg3YlZUaE9QN1RYS0MzSTlpenVmRXYxNFBEMHZJRzc5aDVXWQ?oc=5",
-"source": "TVB",
-"summary": "",
-"image": "",
-"time": 1796074260
-},
-{
-"title": "中英對照讀新聞》US Targets China, EU With New Tariffs Citing Overcapacity 美國以產能過剩為由，鎖定中國、歐盟祭出新關稅",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRVkF4SGMydTJwdnFZTVYxSDFpNWtiYjJGb2tHT3N4b0ZGUkpVSTRiejFMUFA2TlE4VVlkNjd0OE90RUx3aUNCTmd6NGpJYnRTQ3hlZWxGWnhPNEli0gFiQVVfeXFMTmVMRnFWQk1wS3lqaUJWcUZCM3JsSDlfdDZOek9VWGdzSjY1VVg1X1hYaUdfZGlkc3Y5ODg0bWFwbUhQNlp0WEhqZHhTbEhMaGI3M1ZlaGNhSlk0Z2Q3ajlIQnc?oc=5",
-"source": "自由時報",
-"summary": "",
-"image": "",
-"time": 1796074200
-},
-{
-"title": "黃仁勳將赴國會聯席約談 眾院情報委員會臨時退出",
-"url": "https://www.cna.com.tw/news/aopl/202612010005.aspx",
-"source": "中央社即時新聞 國際焦點",
-"summary": "（中央社記者廖漢原華盛頓30日專電）輝達執行長黃仁勳明天將赴美國聯邦眾議院3個委員的聯席約談。美國網路媒體Politico今天報導，原定共同參與說明會的情報委員會決定退出，約談將由外交委員會主導。",
-"image": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261201/1777x1333_775346862397.jpg",
-"time": 1796073480
-},
-{
-"title": "輝達大規模布局以色列AI設施 計劃配置逾20萬顆GPU",
-"url": "https://www.cna.com.tw/news/aopl/202612010004.aspx",
-"source": "中央社即時新聞 國際焦點",
-"summary": "（中央社耶路撒冷30日綜合外電報導）人工智慧（AI）晶片大廠輝達今天表示，公司正與相關合作夥伴在以色列大規模興建AI基礎設施，這些AI設施將配置超過20萬顆輝達圖形處理器（GPU），2030年前陸續投入營運。",
-"image": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261201/1499x1123_38478263004.jpg",
-"time": 1796071077
-},
-{
-"title": "貿促會：中美達成多項共識降關稅對經貿摩擦影響- 內地",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sdEt3X0hqdmloTXNIWTE4b3B4ZHBjZl93eS1JUmxTVnBIY2N6RkVXdm85QlpUZGRZOVRUVzVja3IwbnljQnRQRGxPN0s0NUtoN3Fsbm50T3FTZzVHVzNUaXpwRjlSRjZWMHFRbTRoRU40amUzWmVv?oc=5",
-"source": "香港文匯報",
-"summary": "",
-"image": "",
-"time": 1796070553
-},
-{
-"title": "華府若重啟戰端 伊朗國安首長：美國將迎來經濟危機",
-"url": "https://www.cna.com.tw/news/aopl/202612010003.aspx",
-"source": "中央社即時新聞 國際焦點",
-"summary": "（中央社德黑蘭30日綜合外電報導）伊朗最高國家安全委員會秘書長雷札伊接受CNN專訪，他向華府及其全球盟友發出警告，聲稱美國總統川普（Donald Trump）若重啟對伊朗的戰事，將會迎來嚴重經濟危機。",
+"summary": "（中央社華盛頓1日綜合外電報導）路透社引述4位匿名知情人士的說法指出，中國近幾週在地球軌道測試一款太空武器，引起美國政府官員警覺。",
 "image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-"time": 1796065074
+"time": 1796150847
+},
+{
+"title": "擊敗黨內左派挑戰 舒默連任美參院民主黨領袖",
+"url": "https://www.cna.com.tw/news/aopl/202612020004.aspx",
+"source": "中央社即時新聞 國際焦點",
+"summary": "（中央社華盛頓1日綜合外電報導）資深美國聯邦參議員舒默（Chuck Schumer）今天成功連任民主黨參議院領袖，擊敗左派的范霍倫（Chris Van Hollen）挑戰。民主黨正思考如何運用新取得的權力對抗總統川普。",
+"image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"time": 1796145922
+},
+{
+"title": "黃仁勳聲明：輝達遵守美出口管制 不認為黃樂是中國間諜",
+"url": "https://www.cna.com.tw/news/aopl/202612020002.aspx",
+"source": "中央社即時新聞 國際焦點",
+"summary": "（中央社記者侯姿瑩華盛頓1日專電）輝達執行長黃仁勳因婚外情風波請辭11天後火速回鍋，今天赴美國會閉門約談。黃仁勳在預備的聲明中表示，輝達未曾將管制晶片出售給其認為會把晶片轉運至中國的客戶；自己未向黃樂提供輝達敏感資訊，也",
+"image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"time": 1796140932
+},
+{
+"title": "俄攻擊基輔波及英國大使官邸 首相：支持烏克蘭決心不變",
+"url": "https://www.cna.com.tw/news/aopl/202612010360.aspx",
+"source": "中央社即時新聞 國際焦點",
+"summary": "（中央社記者陳韻聿倫敦1日專電）俄羅斯今天早上以數百架無人機和數十枚飛彈攻擊烏克蘭，位於烏克蘭首都基輔（Kyiv）的英國大使官邸遭無人機碎片擊中。英國首相柏南下午發布聲明強調，英國外交官不會因此退縮，將繼續執行支援烏克蘭",
+"image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"time": 1796139669
+},
+{
+"title": "歐盟油電混合車進口配額上路 保護境內車廠降低中國衝擊",
+"url": "https://www.cna.com.tw/news/aopl/202612010356.aspx",
+"source": "中央社即時新聞 國際焦點",
+"summary": "（中央社記者吳柏緯布魯塞爾1日專電）歐盟的油電混合動力汽車臨時進口配額限制，1日正式生效。這項新制是為了保護歐盟境內的汽車工業，避免受到來自中國等國的進口車帶來的衝擊。",
+"image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"time": 1796137080
+},
+{
+"title": "德國汽車製造業再受打擊 福特結束當地近1世紀業務",
+"url": "https://www.cna.com.tw/news/aopl/202612010354.aspx",
+"source": "中央社即時新聞 國際焦點",
+"summary": "（中央社柏林1日綜合外電報導）美國車廠福特（Ford）今天宣布，計劃2028年6月底前關閉在德國的最後1座汽車製造廠，結束在當地近1世紀的相關業務。這項消息令已陷入困境的德國汽車製造業再受打擊。",
+"image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+"time": 1796136173
+},
+{
+"title": "美國關稅重塑貿易流 歐洲擴大採購中國家具逾12億美元",
+"url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQUUFCcVdmUlFiUUlVdjJvWE9pOXpRNzFiMElQVjB0TzNIM3NPSjJac0lzWDhEaFNLUjRmZnFOV2drWUpicjk0ZEIyb1FCb2VJOTFWNi1ya2kxZlozemo3a21YRl9UY0dOWmVjcnJUdjZadE5Ua1FobXJBUXRwREJZMHJtNm1neGQtRFhza1NjRkJnc0otczNpMjdibUV5U21lUVlSdnA3NW13NjZsMng1d3VtXzRtdl9wMS1hOHpwbDJNWHVMaGpheThyT0FmMVRoSDNYanBoaGtwZFhpb3AxR3NuTWR2d3R3Q2N5RGN1SlFBRUMtQjFMYWxhRUNyMllYYVNOY3I1T1NYRlRzWVFGLW9IMHlOU2J5UDJrWFo3VVRwQjF1TXltZjVKZ3BNZ0VYZW56SnM4THRKcm5RRVNQcTVidVFtV1N1Tkw3RlBzU0ZZdjNCaUdNMkxsU0FsZi0yQUtXR2gyVUt3RThDd0diVWF3Z2NVYkhsaG0tdURmbTZYMmttb1h2SHRGYw?oc=5",
+"source": "商傳媒",
+"summary": "",
+"image": "",
+"time": 1796133328
+},
+{
+"title": "〈社論〉美國關稅攻勢不斷，台灣能保自主性？",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXbk43cDF5X1ZETmZTN0hHdUFGMlFCQld4R1ZuclVsSmFFRVV1a0lSdlVvMk52TU1ITmdHcktVWnZCT3FXbld6RllZSnZlX2U0V3c?oc=5",
+"source": "中華新聞雲／中華日報",
+"summary": "",
+"image": "",
+"time": 1796131391
+},
+{
+"title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
+"url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+"source": "BBC Chinese",
+"summary": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
+"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c404/live/3290e400-ed7c-11f1-99a1-253766e7ad8b.jpg",
+"time": 1796125883
+},
+{
+"title": "歐盟就碳關稅擴大417項達成協議！ 中國商務部發公告徵詢意見",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwQklOekQ4VGZQSmFNMnptVzl2V2dBNHVHYVppbmlhZEhnZGRFR3BVd1c5RDNqNFV3ekg0dGczRFVoN1J0MDVBdmpIOFJKOTNIQVhhSXZNTmstVDVQTTUzekhpUGdoT05jRmZhaFlfTzhzOTdFd0gw?oc=5",
+"source": "VOCO News",
+"summary": "",
+"image": "",
+"time": 1796118101
+},
+{
+"title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
+"url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+"source": "BBC Chinese",
+"summary": "黃仁勳將面對民主、共和兩黨議員的嚴厲質詢。這場風波也使美國總統特朗普面臨政治上的棘手局面。他此前曾親自介入，推動黃仁勳重返輝達領導層。",
+"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+"time": 1796118098
+},
+{
+"title": "中東局勢緊張！中油吸收159億 12月桶裝瓦斯續凍漲",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GY254cnQ5a3BpSFllTUJEYnN4WXNGaHpKVEdfSVFZMk8zcHNZRUdMUnFULVFmY0dodHVkbFd3RVM4NlNwVy1pUnNma20tNm1QNDVn?oc=5",
+"source": "中天新聞網",
+"summary": "",
+"image": "",
+"time": 1796117903
+},
+{
+"title": "關稅戰｜銅流大逆轉 美國庫存銅正流入中國？",
+"url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQOExONGJhV1VnLVZCZllkRGxRS3B4cko0U1diV0pOc0FoVUlzUko3ek5hdnh2czlZMnNNbDU0Wl9EOHpjUXNMZzdTcjVfNDRWazN5eWotd0luSi1kMXFqcGRvTTRUM1NXVy1fMzQtWW5qMEUwUUkwdENqdV9yNjc0U2tfcnMzWVZlWmZRS0lqeUtXdGM2WF9uVmZZUG03RXctSkFneno1d25KZWVjakdHVWsxNTcwNnhhclFlUDJmSzV2MHN0U1hIUmFwSXJiWlVERlYyNGVXVEI4TGtKbG9zeG1hVFBBaURvcGdubDdsSElhVTNQNlEyV0pPcDVvd3JnWDc3Z3hKLU1xOVN4NVM4czkwMFd4VDNCb3NJc014ZW8zMkEzMnlSX1JhenpaRTliX3dGS0pWSFhTMURRaVpBSUpFSy1kbEVLU1FXZks0R24tdw?oc=5",
+"source": "香港經濟日報HKET",
+"summary": "",
+"image": "",
+"time": 1796115800
+},
+{
+"title": "第三次世界大戰不遠了？專家示警：川普執政下全球衝突可能擴大成三戰",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zVHFiczF2Y01WTklGbHBETjRGWl9PY0xQbXk5V2ZUeFVzRzRvOG9RVzYzVGFaM3Z6NkJaV3FGR2VCNFE1aVFmN2l6Yw?oc=5",
+"source": "鉅亨網",
+"summary": "",
+"image": "",
+"time": 1796114678
+},
+{
+"title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
+"url": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
+"source": "BBC Chinese",
+"summary": "短短幾年內，Nvidia這家晶片製造商已發展成為全球最重要的科技公司之一。 BBC 對其驚人的崛起歷程進行了深入剖析。",
+"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png",
+"time": 1796109086
+},
+{
+"title": "「我還是個孩子，他們強迫我和男人睡覺」：印尼島女孩被迫生育並淪為「奴隸」",
+"url": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad?at_medium=RSS&at_campaign=rss",
+"source": "BBC Chinese",
+"summary": "印尼松巴島上的許多居民由於古老的信仰體係而遭受可怕的虐待，這種信仰體系意味著有些人被當作富人的財產。",
+"image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e10/live/d12b7410-c854-11f1-8965-5da449ed1a42.jpg",
+"time": 1796108112
+},
+{
+"title": "應國際情勢穩國內物價 中油：12月份國內天然氣價格凍漲",
+"url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOMjdpdUU0MmMyMVFCQnN1eDVMREtfR1YtdG1Ta2w3OXQxMFN4Q2NCRGc1Y2ZYcGFpTTEtNHhYbVdQUmhIR1NibnVuVmdKVGtZWmZZVHdEQlU2MkJCOHBmczhnWE5DMGRncUhWaHlKTTFaQld5QzE0eF9SVXhmZjBxdVdTUlhrRldfYWNiN3U2d1hBQS04OFVpdFRQSEV5ZHdXQThUdlhHU3dxT3U4ODFhaVREN3BDaTRXTVl0N3lFVVFBdkN4d2lqMzZFQUFTN3NvTjkzOHlGaUxpZVM1bzAzbm50VjZFYWFvcUlWMU9TU3lGTnlZOGlsWWpqT1F2dUpDTUhsWHFXVW5lTlQ4SHBVYzZOblhRaTlYNVUzcndyVWR4MFMzZXJHN1FLRkdfaXU3MTBGQnhpRjJJckxaWTJ6MTQwUUdydEtTckFWZDZsUTVRckdfU25uT0NNaFhZWDRVUTJOdy1SR2ZWVG12QllEYldtdmV3TjdPVUtxU1UxWUpLZHNCLWU2WEF1MmVhV0RKRGpqbDRLNnNFa0xaSUlSa05OUTlYWWlMMzVmRmVnMHJCUQ?oc=5",
+"source": "台灣好新聞",
+"summary": "",
+"image": "",
+"time": 1796107500
+},
+{
+"title": "美國國會要禁中國車，但美國消費者並不買帳| 汽車",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43ZlVVSE1YbHhpUDZJZmtJV1lMbW9PVHYwd0JPME1TbEpMcmtobWRHMGJRYUF5QkRuSVBteTQ0TUNHdHdEbWZOdw?oc=5",
+"source": "鉅亨號",
+"summary": "",
+"image": "",
+"time": 1796099753
 }
 ]
 },
@@ -784,148 +784,148 @@
 "images": false,
 "items": [
 {
-"title": "普發2萬？卓榮泰：不舉債、合法合憲等3條件下審慎檢視",
-"url": "https://tw.news.yahoo.com/%E6%99%AE%E7%99%BC2%E8%90%AC%EF%BC%9F%E5%8D%93%E6%A6%AE%E6%B3%B0%EF%BC%9A%E4%B8%8D%E8%88%89%E5%82%B5%E3%80%81%E5%90%88%E6%B3%95%E5%90%88%E6%86%B2%E7%AD%893%E6%A2%9D%E4%BB%B6%E4%B8%8B%E5%AF%A9%E6%85%8E%E6%AA%A2%E8%A6%96-021441886.html",
+"title": "11月六都會區買賣移轉量月減8.8%",
+"url": "https://tw.news.yahoo.com/11%E6%9C%88%E5%85%AD%E9%83%BD%E6%9C%83%E5%8D%80%E8%B2%B7%E8%B3%A3%E7%A7%BB%E8%BD%89%E9%87%8F%E6%9C%88%E6%B8%9B8-8-192735131.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/cna.com.tw/0a1dc09e29b947f1f667bd6574cf63ee.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/926b4c4b14b45b0c8796db5149fd48fc5c277f92596cde73ba4bb1b66a9a0a51/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fcna.com.tw%2F0a1dc09e29b947f1f667bd6574cf63ee.jpg_up.jpg",
-"time": 1796091281
+"summary": "【記者柯安聰台北報導】六都會區公布2026年11月「建物買賣移轉棟數」，整體交易量合計為1萬6027棟，月減8.8%。永慶房屋研展中心副理陳金萍說明，其中台北市月減6.6%，新北市月減12.6%，桃園...",
+"image": "https://s.yimg.com/lo/mysterio/api/04c50661d434d10ed42bbfad13946493f86da444996c918d2bf3415ac979d6ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fidn.com.tw%2Fab1ecbc771294e8eac2bfc69c2c988cf.jpg_up.jpg",
+"time": 1796153255
 },
 {
-"title": "富喬一喊漲價...今飆漲停逾3萬張排隊搶買！台玻也爆逾20萬張巨量",
-"url": "https://tw.stock.yahoo.com/news/%E5%AF%8C%E5%96%AC%E4%B8%80%E5%96%8A%E6%BC%B2%E5%83%B9%E4%BB%8A%E9%A3%86%E6%BC%B2%E5%81%9C%E9%80%BE3%E8%90%AC%E5%BC%B5%E6%8E%92%E9%9A%8A%E6%90%B6%E8%B2%B7%EF%BC%81%E5%8F%B0%E7%8E%BB%E4%B9%9F%E7%88%86%E9%80%BE20%E8%90%AC%E5%BC%B5%E5%B7%A8%E9%87%8F-021331410.html",
+"title": "前3季觀光逆差破6500億 國人赴日是日客來台5.85倍",
+"url": "https://tw.news.yahoo.com/%E5%89%8D3%E5%AD%A3%E8%A7%80%E5%85%89%E9%80%86%E5%B7%AE%E7%A0%B46500%E5%84%84-%E5%9C%8B%E4%BA%BA%E8%B5%B4%E6%97%A5%E6%98%AF%E6%97%A5%E5%AE%A2%E4%BE%86%E5%8F%B05-85%E5%80%8D-192214600.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://d29szjachogqwa.cloudfront.net/images/2026-12/5c689785-f7b1-4481-a4e6-cf41ae28f22a",
-"image": "https://s.yimg.com/lo/mysterio/api/8756e9d29bfc5fa411c3d829082fb100bd826685b119643916ded4c299f4f81d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5c689785-f7b1-4481-a4e6-cf41ae28f22a",
-"time": 1796091211
+"summary": "【記者柯安聰台北報導】全國觀光旅館公會整理「今年前3季7大旅遊市場出入境人次比較」，台灣對主要客源國家皆呈大幅「淨流出」。其中以日本雙向差距最為懸殊，今年前3季國人赴日達592.5萬人次，比去年同期增...",
+"image": "",
+"time": 1796152934
 },
 {
-"title": "勞動基金10月大虧2297億元！勞工平均分紅一個月縮水1.2萬元",
-"url": "https://tw.stock.yahoo.com/news/%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%9110%E6%9C%88%E5%A4%A7%E8%99%A72297%E5%84%84%E5%85%83%EF%BC%81%E5%8B%9E%E5%B7%A5%E5%B9%B3%E5%9D%87%E5%88%86%E7%B4%85%E4%B8%80%E5%80%8B%E6%9C%88%E7%B8%AE%E6%B0%B412%E8%90%AC%E5%85%83-021218226.html",
+"title": "酸民退散 00929配息率近20%",
+"url": "https://tw.news.yahoo.com/%E9%85%B8%E6%B0%91%E9%80%80%E6%95%A3-00929%E9%85%8D%E6%81%AF%E7%8E%87%E8%BF%9120-191733766.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/img-6195_6441.jpeg",
-"image": "https://s.yimg.com/lo/mysterio/api/b377fff8c1d96edddae67ba02f43102034a8da2a45c8a0058e9ff750fdc53fca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fimg-6195_6441.jpeg",
-"time": 1796091138
+"summary": "【記者柯安聰台北報導】復華台灣科技優息ETF（00929）最新宣布每受益權單位繼續配發0.38元，延續近期高配息水準。以2026年12月1日收盤價估算，單次配息換算的年化配息率已逼近20%，在高股息E...",
+"image": "",
+"time": 1796152653
 },
 {
-"title": "年息率飆破23%！00406A明日配息0.138元 一小時炸39萬張巨量登成交王",
-"url": "https://tw.stock.yahoo.com/news/%E5%B9%B4%E6%81%AF%E7%8E%87%E9%A3%86%E7%A0%B423%EF%BC%8100406a%E6%98%8E%E6%97%A5%E9%85%8D%E6%81%AF0138%E5%85%83-%E4%B8%80%E5%B0%8F%E6%99%82%E7%82%B839%E8%90%AC%E5%BC%B5%E5%B7%A8%E9%87%8F%E7%99%BB%E6%88%90%E4%BA%A4%E7%8E%8B-021120647.html",
+"title": "股市震盪好害怕？巴菲特點破散戶「1大投資盲點」",
+"url": "https://tw.news.yahoo.com/%E8%82%A1%E5%B8%82%E9%9C%87%E7%9B%AA%E5%A5%BD%E5%AE%B3%E6%80%95-%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%BB%9E%E7%A0%B4%E6%95%A3%E6%88%B6-1%E5%A4%A7%E6%8A%95%E8%B3%87%E7%9B%B2%E9%BB%9E-191500703.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/cna.com.tw/c1b07c2c999ab2d723b56454e96c81e7.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/c67108eba4435a868fae60c651d3e453a879d2a5eb05de0cf43d17022bd78026/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fcna.com.tw%2Fc1b07c2c999ab2d723b56454e96c81e7.jpg_up.jpg",
-"time": 1796091080
+"summary": "https://media.zenfs.com/ko/setn.com.tw/65cc0fde108db6e9a20199dea2a76279.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/4e3686e9f8ffbeea70a48aeddffcda7ba6eafa5b192d2ca3ee145fbf2f041e58/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fsetn.com.tw%2F65cc0fde108db6e9a20199dea2a76279.jpg",
+"time": 1796152500
 },
 {
-"title": "AI搶走買房族的錢！「央行沒升息房貸卻破3%」明年交屋潮恐爆貸不到危機｜買房財之道",
-"url": "https://tw.stock.yahoo.com/news/ai%E6%90%B6%E8%B5%B0%E8%B2%B7%E6%88%BF%E6%97%8F%E7%9A%84%E9%8C%A2%EF%BC%81%E3%80%8C%E5%A4%AE%E8%A1%8C%E6%B2%92%E5%8D%87%E6%81%AF%E6%88%BF%E8%B2%B8%E5%8D%BB%E7%A0%B43%E3%80%8D%E6%98%8E%E5%B9%B4%E4%BA%A4%E5%B1%8B%E6%BD%AE%E6%81%90%E7%88%86%E8%B2%B8%E4%B8%8D%E5%88%B0%E5%8D%B1%E6%A9%9F%EF%BD%9C%E8%B2%B7%E6%88%BF%E8%B2%A1%E4%B9%8B%E9%81%93-021100689.html",
+"title": "麗升收購維特克80%股權 躋身全台前10大售電公司",
+"url": "https://tw.news.yahoo.com/%E9%BA%97%E5%8D%87%E6%94%B6%E8%B3%BC%E7%B6%AD%E7%89%B9%E5%85%8B80-%E8%82%A1%E6%AC%8A-%E8%BA%8B%E8%BA%AB%E5%85%A8%E5%8F%B0%E5%89%8D10%E5%A4%A7%E5%94%AE%E9%9B%BB%E5%85%AC%E5%8F%B8-191457637.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://d29szjachogqwa.cloudfront.net/images/2026-11/b610ea63-1b85-48db-ab68-2199a9586729",
-"image": "https://s.yimg.com/lo/mysterio/api/147be0370a73e87d0c0c1da0b7cdcae8ba84e14da00222b3c7c866d32b26ff3e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fb610ea63-1b85-48db-ab68-2199a9586729",
-"time": 1796091060
+"summary": "https://media.zenfs.com/ko/idn.com.tw/4f4fa37d39d151dbb9565ba0f332724b.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/2bc986c91b512e1b4dfa378aea6f2d950bed492c974dfa9ccb64cf79641bf567/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fidn.com.tw%2F4f4fa37d39d151dbb9565ba0f332724b.jpg_up.jpg",
+"time": 1796152497
 },
 {
-"title": "睽違6年復飛印度！長榮航空今首航德里 每周5班",
-"url": "https://tw.stock.yahoo.com/news/%E7%9D%BD%E9%81%956%E5%B9%B4%E5%BE%A9%E9%A3%9B%E5%8D%B0%E5%BA%A6%EF%BC%81%E9%95%B7%E6%A6%AE%E8%88%AA%E7%A9%BA%E4%BB%8A%E9%A6%96%E8%88%AA%E5%BE%B7%E9%87%8C-%E6%AF%8F%E5%91%A85%E7%8F%AD-021012479.html",
+"title": "日本機器人零組件商機俏 指數周漲逾10%",
+"url": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E6%A9%9F%E5%99%A8%E4%BA%BA%E9%9B%B6%E7%B5%84%E4%BB%B6%E5%95%86%E6%A9%9F%E4%BF%8F-%E6%8C%87%E6%95%B8%E5%91%A8%E6%BC%B2%E9%80%BE10-191028275.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/3_3160.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/5abb12e560af820acf34032d2432af511667519f6bf3be60e4529f20eb087120/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F3_3160.jpg",
-"time": 1796091012
+"summary": "https://media.zenfs.com/ko/idn.com.tw/e417ddba0c98f64b96f5cd85130ea2d3.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/52501b9e8dde067bb932e552fab9d6396f1ea6fa55b98f7f7da9201f52e679e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fidn.com.tw%2Fe417ddba0c98f64b96f5cd85130ea2d3.jpg_up.jpg",
+"time": 1796152228
 },
 {
-"title": "《亂世無雙：倖存者》確定於 2027 年 2 月 3 日發售，參加 Steam Bullet Heaven Festival 4.0",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdTV5MmpWWUprZXlob01vSGVEekp4Qk5qTFBYcmtjU3QwQVJ6bzB4ZmUyY094cjk0dXFIOEFzV2hDNmlQWkw1M2J1dElCLTJLRVdGdVYtcEZucDRmS0x2d1FnVElhY0NIak1jaTU4MnRkYTJiaDJJaGU3YTBhVGlfZFBWLVJrc2ctWVRJ?oc=5",
-"source": "Paradaily",
+"title": "更新檔 37.2 現已推出：英雄戰場第 15 賽季、新活動，還有更多內容！ — 《爐石戰記》 — 暴雪消息",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sZF94YmFaaUNsUkRRZ0JLMmY3dzNuME1IYVhaX1RMWVFIckRfbnk3VUdnVnZvNzhVUzZIMGRxVnpDZlk2T2lzVldPYTdEQ1lqdk94T3llS01DbXJURWxlQXh2RVVkNFU?oc=5",
+"source": "Blizzard News",
 "summary": "",
 "image": "",
-"time": 1796089730
+"time": 1796147700
 },
 {
-"title": "49歲楊謹華遭傳懷孕！赴美國過節「小腹明顯凸起」 經紀人回應了",
-"url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQR2t0dVZNQUNsaExTVkotYktUWlhpbk9iOVZwYmp0WDVibHNUTW9OSmNCV01iRHdyVWNSeG5FV0V6dUdRUTFWdS0zRFcwczJmdnZfU2szSWR0OTN6QXpMTXpZTGdaZjJubEJReHZsSlZEYWZaYV9Wa2M4R2o4b0xuQy03TlZvVzFLalFsU1I0Mi01djNQRklWaFlXQm9JUnpLWll5UzB6NG84RzItdlhFTl9wbkZKNlJGYXprSmFKOVhpdmRGNDQ0NEE0Z0lpNVhncUlhOFowS1RLZE5MRFd2TGFyTEdlLS1TY25WOXR4cmtOZGdSSVd2MmRVN2dRT3pUdGZlRjgtemFtamdodDNPY0ZORWk0RjlyeWZzVS1oUkpiQzFDNlpyM0VuQVE4dWU0UlNuR2diNWpTOU9YNUVONVpPeG1haWI3SjhjNXhPYzZVazM3ajk3b1BhYTgxbWtPbF8xZ2NtWWJrRFBZTzh0ajJDWGQyTHNsR1g3WmJuVnE2YmlSVWc?oc=5",
-"source": "Yahoo新聞",
-"summary": "",
-"image": "",
-"time": 1796089590
-},
-{
-"title": "輕巧機身也能拍 Netflix 4K 原創！Sony FX5 正式通過官方認證並公布拍攝指南",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00UFJGREI4MG44QXRCUjhjSjBJRnI4ODByLVdRVDlEMC05cHQyVExhbEtHMDdOaGp3dF9hb0xZNl82RGdqZ1RsNWNNd3dqTzBncDBhRg?oc=5",
-"source": "T客邦",
-"summary": "",
-"image": "",
-"time": 1796088917
-},
-{
-"title": "孩子半年暴瘦10公斤！竟確診第1型糖尿病？醫提醒家長留意4大警訊",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SLU0zdElDNktNN09PRHU2ZlhSWlJLWXJMemZBUG9UUmZpRGZPSV9aYzEzNTNDS2dNLWRMdE82d29nM3ctd0FWQzVUZFEzVFBFb2FfcGxn?oc=5",
-"source": "Mombaby 媽媽寶寶懷孕生活網",
-"summary": "",
-"image": "",
-"time": 1796088638
-},
-{
-"title": "40 項研究統合分析：第二型糖尿病患者罹患阿茲海默症的相對風險高 53%",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTRXczBlZE40ZHNrdkFHSE5VcHJsOXRDVlV3ZElUemwyZTd6NW15WkhpRTdzbFdCM25IbE9zaUtGSzBYQnR2WXFmRFJuVzAxZjBKLXFVTzJzRXYtUkMzbGlVcjlZTTdubXhYTWFrZG05bU9fSWh5aVFLVGdtT2piLUxwbjdLZ3VudDVvTTdYZGNHOEdIWlhRZWktNjMxZHVwY0gyX20wSGhGNVE?oc=5",
-"source": "TechNews 科技新報",
-"summary": "",
-"image": "",
-"time": 1796087864
-},
-{
-"title": "影／新莊建案重大工安意外釀3死 磚牆倒塌3工人遭活埋驚悚畫面曝光",
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81bDF3OUhucnFHZENGWDZfREs5NzQxSlo0ZnFWd1NFUmxYRlZoRDMxOVpBb2pIcFQ0MFJJMzRuVUFNa1JEZ3IxbVprSll2MFR40gFWQVVfeXFMTUxvdDZyOUk4V3JHanNIc3M1UHBLVFN3OFVVbXF2eGd3ZDBXMm1Ja3o2MmpObXlwTFhXUzNmNk5aN1VjVGVvYWlrQ1FBUXFObkxNcUFpTXc?oc=5",
-"source": "UDN",
-"summary": "",
-"image": "",
-"time": 1796086348
-},
-{
-"title": "遭質疑縣府介入雲林選務 張麗善深夜駁斥：不能做、也不會做",
-"url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOdTQtY2lFTWFYNmphVFQ1eXp4clRvQW01dS1vWXZySXNvSmFmTzFPcW9fajB5OUZ6NjZRTjQtY01LSHhiQmJzTHJmOS1HZUhSSU5KYjVVcGJXVHFpRTd5dWh5Y1F0dUZQZmFyTGtCYkFZdUpuMmJETWtheXk0UUtDMXFEZHpnanhmNDZfLWQxTlYxQmtCaXN2ZXd1eWF5NGYxLXA5ZldyYk9La1ozTVB5S0JBcDMxSTBWbnlQZlk3TzhqZ3lFZUhaMmZ4Q0JvSDNPd0U1VzB6bXJUMF9XbFkta2l2bzFnSmdYV1UwS0RkOWhpOS0tM0ZDekRTTEo0dU5iTFhqeVJoeVBNamw1UzhFTDNJNHdEYy14QW1QZC1DU09FVnU5N0ZURU1Nb3JSU2Z1U2FncWw2aUk3WDBERklURXZmdi1yUUcxVUhxYjh1WFZMX2JhMEI3dFhrWHVzWGsteEdsYjdhUUtUQzk5bDM5aVlGMjVJMXlCU3V5T2EyaXZtWWc?oc=5",
-"source": "Yahoo新聞",
-"summary": "",
-"image": "",
-"time": 1796082882
-},
-{
-"title": "台股大漲！郭哲榮「點名2檔」看好年底ETF甩尾行情",
-"url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPbi1jdWdSbVNITGpnOVhLZHNFT2FRV250Q1l0UkdIejRTVWNMSi1HdlM5bUlrSVNmU09GQXJVdm9ranFMWXhaUVZza2pBYUl5enlvcklUVnpYR3hwSHVObk1yc25sRHFDeVp0ZzlkWUVpcDE3QjFUaTVEcW1WTjBIbVpuS2NtUkJFV214dm1pRFExTnU5UTRFS0FpZXhOSS1iWFFDTFZ3eTBjRXRxd1l5elR3VVYzZzZsbkZaYkI4QmhTRXVQTGs1Y0NRTE5ZUnBnc1pGQVlFVmtWUEJfSU5pM2JBUDJTUzF3VTdfdWUtd3VHaEx3QUc2NVp4SnhwZkd4aTdUZVdpc1QtcGpIU0NRZFlGYnNVZVRoWGIzSnhMWjNIZm5ZQlBEY0k5WjQzUVo3Z1VwMjBvaEtzeXll?oc=5",
+"title": "黃仁勳赴國會約談！輝達股價仍狂飆4% 美股四大指數走揚、台積電ADR勁揚2.5%",
+"url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQX0pJUnQ3VHdINU56Vkg4UXN5SXVrRk1fdkg0WlF5QzJqWlE0VXZjdmxpTU9XcktIZ3dJSG45bVRMN3d6aHg2LWFGck1tcFZ4NFFJa3FBbzFhNmF5Qlh6d0tzRmF6OTJzTzNMUmYxbV9RakY4dHkzeWFhUFNXYVBlcTJ3UkJXcGJlTG1wSDdvWlc0UHd2SmpEa3JFNS1MYVpCZHlPYjV4UGo5R0NRS2pCcW8zT1BJN1d6SGtKRkkxZ01JWmhIbmxaSEVyVXA4ZlhXQ1JOeUVBbUsxeUxxZ21heXdmZjJFYlpBMk9EVFJ0VXBUSHEtRkhkdGlVQjdrbWhhdHBQRXppcmVfbmVMWFFFcElaNjZ0OGhSM0hra0Y4TmtBNFNLd2hoSzFWUGhiRUdLMlN4b0tObl9ZODhRbTZXV2lWS2YwOGJnUXJLZFBiTUl4ZFZCR2RQQWZwNzZadUF4ODdWQ0NNLVRHRFdyQlZ6LXNXcWxPTzR4WW5UZWdPUlA2S0hwQVpKYkR3QW1VeFRWUWVfTUVQZ2FUNnBuQmxTOUs1SUlxdGxYM1NUaFpHZF9BSXBZNlJCRA?oc=5",
 "source": "Yahoo股市",
 "summary": "",
 "image": "",
-"time": 1796082300
+"time": 1796137800
 },
 {
-"title": "一天能吃幾顆蛋？營養師曝各年齡層吃法 4類人先問醫師",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xc2R6WkQ4Zzl5UzBjWS1FZG5oV21iRXllaGc5SmtMWXlKWGlmTzl5dGlLWHJQeXgtQlU4dlNqVUNfTXoyRFZTTE5TZFp1VTRnVVFra19WVm9NV0kzU3JwRWZIcmFXZG5OdnRTMG1n?oc=5",
-"source": "中時新聞網",
+"title": "疲倦、頭暈別只當過勞！骨髓纖維化恐致貧血醫談治療選擇",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yNDVyalRKLS05UjhRMVp6QjJuTFVqaEpaZllOb0wtVW40b2RTLVVZWTZFaXNpTzY2RGN5Z0JFcDB0NDh0Zk9hUGllSXlqZXY3dUxwaGdlSFV5RVBDMkxQQllTajVidzg?oc=5",
+"source": "Mobile01",
 "summary": "",
 "image": "",
-"time": 1796081782
+"time": 1796136893
 },
 {
-"title": "96歲巴菲特憂子女年事已高 決定提前移轉千億美元資產",
-"url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPdVZQY2xqQTJPSkpqT0EtYkUwSjlHdkcwY245QWtCSG9sUG5oaEo1RXNNY0pGQnJoSG1hUVlUYkdMcWJORmFoUTVQTk5oR29HeVFuX1hwTEpuMzhjUThPck52M3FvenNyRlgyTVYxMEJHU2dKb0FGblVHbHRCX0cyX0hab0tLeTZJZHZxWTQ2WEtFOGtxdF9qLUl6TnZUb0NKRXhjbU1kVmJJcGlrTVpOazFIbkxpZU52WGVZYWJvX2FOTTdnc0NmNloyTkF5SWpXM2U1cDZyeWZpUEJLNE5XZm82TUJoN2RISVp2cm5zRFQyS2hsNUh3RWI1aGRnaXc2Qk5hWDNZMURrYmJYemhYN3hKOGwxUWIwTWlGVXhvbnctOXJENmxpQUlxanM1T0lMMjhVQ2F6YUtodFhyVzJybTJjTWVFSzJiYUZpV3VaUzBaWXl1aU5jRWlKdmZMS2hrNlR2Y015bXdLaWc?oc=5",
+"title": "驚悚！台北林森北路晚間爆砍人案 40歲男倒臥血泊",
+"url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNUnN3R09GajdkU3cxV3dSNlRiU2YwTk5ON2d2QXQzMzhDSks3eDdCejRkcWZ4eG9YWi12LXkwemdJRmxUajFBNFFERzZmS3RrRVpsc0pTV25tS09TNDI5bDMzZlp1VWZuVnZXUzZ6WTd6al8tRE1TVklyTGxnd244ZGhGNE8tWFdFb3c3LVBfV1d2X3VEMlZJampKM1YyRkgwdlNQR0Q4SmJPR2tMZWlRSzYxYzNXcXBvb1lNNFJQVFluUUlOWWtKTGNCOVQ2TTJ5eWVtd2hfRmVER21lRUNkWU5GN1U4eXNaZWdWbWRTQ3Rvc2JQYS1SRms2MExqSGV0eFpRX2RFSS0zb1EtcUdleW5HUVRaVnJ4dzMwMTdxZFF0cG5DUHU0WGV1dVNYUE5fWXhWM1gzTVlNV1ZTNU5kcHJwU1hZRlAzLVF3SDE4a2d4Y2xfOC05d3QtUzdhWWNac3c?oc=5",
 "source": "Yahoo新聞",
 "summary": "",
 "image": "",
-"time": 1796081297
+"time": 1796135925
 },
 {
-"title": "《要塞英雄》下一個時代定名 Fortnite Infinite 第 1 賽季 12 月 6 日開跑",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ya3FhZEc1MGRGZVZxWjRZWDU2aUVLaGVMaTRvanAwWndOTXFiVGliaTRiR3Ixck1XRzZHYlpvLWFQaW96QzdyUDNMQnQ0a1VoXzEwV2RvNXBqc19hTTJzeC1lck1PUFY2R296UVd0cw?oc=5",
-"source": "Ludens Media",
+"title": "Insta360 Ace Pro 3 首款支援「AF」運動相機｜可換鏡頭+可變光圈，街拍 / Vlog 通吃！",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDa2p2QnVkeFlCSWlUdS1zWHNxYXg1c3gzc1dFNWdOUTNlWXFTQnNwVDVJQlhDQWhsMTZ4YWtpckdQSldXemp1dnpnWXRxbTJUQTQzTnJ3ak9XMUJlVTNBU09aaWJTRnpR?oc=5",
+"source": "Mobile01",
 "summary": "",
 "image": "",
-"time": 1796078460
+"time": 1796126400
 },
 {
-"title": "王耀慶驚爆離婚／52歲王耀慶離婚了！身邊好友說漏嘴 25年夫妻「熟年離婚」",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cTJBQ2JyVFo0TWk2U1VoajFnMWhDZkZrSFBCb3ExcVlXbEx3OVpWanRBdjVfX3ZndTlwNnR6Y2Q4YzBhMEhzTGRMQnFzQXhDMloxUE5GcFdYaFk?oc=5",
-"source": "鏡週刊Mirror Media",
+"title": "未來一週高溫飆33度！粉專示警「日夜溫差大」：最低溫下探10度",
+"url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQdzNlTnpuMjY0bC05aHMzUmNtYktkcnU5RTJfT2VyblVkZTNheUdHNzdwOGtuckVmbEJKM0dwQ0JoUXBXZ1ZXMlJNWG1wcXRHdkZkaWtGdlp0X3dTTWc3QzNOS2JRT21mWHVpMnEwTFo5bEI3TE96NzYzNHk0RjZxUWFsM2wxaDdSUWliY194bUJ3ekZTZjZLUmNzd1ZXV2tIWUVQRV82V0VQNzNxYnNNdUJJZnZaX2JMQWQ2c0pmU2huUFViMG9aN0NFN1lQSkltdmtYcXNQbmM2WkFIZXhVR0w4Q3NHbzR3Rnk2eXpOS013YUdKazBxRnc5VmVtRk5HZmRIekJ2R09XbDVNNDFUalh6Snk5VkgzdV9nV0xqaW9WaHo5N0hJS2NsYnpYQUlxTDJaOVRkRnVrNTV0UlBJRmh2YmRJdFFRUWNPd2F5aVZGWEFDdjRJZnBZdjZvMFN2ZHVwSGhn?oc=5",
+"source": "Yahoo新聞",
 "summary": "",
 "image": "",
-"time": 1796077739
+"time": 1796124960
+},
+{
+"title": "不知發票中獎！4幸運兒接警來電才知成千萬富翁 他激動喊：一定赴澎湖致謝",
+"url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPaDhmU2xtZkhNV0lZMF84ZFAtWUlHbjY5cEd2d0dvQWlNaFItZ2l5cUFEckJDWmZnenlPNGhQby1VbUsteGJCcUhYQTR2clRsbWo5T3RGbEdjcmYySzhCak9KM1ZSYU1mSlNFUE9EVlk5UHR3RWcteEJBaEpldFRKUUVIRjRINDlvb1F3RndJbGlXSGsxME5LTFZ4cDd2dDdENnFtRGMzcUJqTnZOMFp5YzZ2UWRlUll1c0RvRUpOQTd5U1BudmNGYnJwazl4LWcxQURHOU52RzdVLW53WjdpUmpzM3JLQmd4TWpDZDdWZktGZHg4Q2gxLUJSNGtHMzF5UnRDR2t1Y1VrZ2p3S3d0MGhhM1NRa1ZPV0UwbnI2UkxfUEF5N2QtM01WdFBSU0dCZGJDMmt5RG5JZndnTHVsWUc4NE5kbUlld0syb1otT2tiSHZncnhtR3BKYlJKY0E0NFJad0dZR1diSnBvN0xPRjRtQWxhQzhVbjBxd3RXa2ZOZHh1QXhacnRCOTQxdWpyRGd3U1NFY0NjY0Fsd1JGQ1NjQTE4YlJ0bEpUSjdtQVltc2V3M0V1ZTJzWEVBbXMw?oc=5",
+"source": "Yahoo新聞",
+"summary": "",
+"image": "",
+"time": 1796123580
+},
+{
+"title": "《GTA6》玩過頭？美國男子自稱「傑森杜瓦」犯下肇逃、行搶與劫車等罪行",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vOElOQ0JiOVJETUx5elF3WENqSVRWcjFxeFpoVFhiSERXYmhPNVFERUs4Q0psY0JyYUt1M0lrZk1GbHZvYUt1U3dDMk1KRVdHM1Q4TTNHNU9Qd0U?oc=5",
+"source": "上報Up Media",
+"summary": "",
+"image": "",
+"time": 1796120400
+},
+{
+"title": "動作冒險遊戲《Hela：鼠鼠奇旅》今日發售 踏上一段關於善意與陪伴的奇幻旅程",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9TSzFhbnlia0RSVkpWb0locnh6SEtGWDFGczRaQnZwbEh1bWJSa2U5U29ramhMQS1RdkVpM0t1SjBUQUVaR21VTjRrTE9ROFZMdjVIYmhQYUk?oc=5",
+"source": "GNN 新聞網",
+"summary": "",
+"image": "",
+"time": 1796120322
+},
+{
+"title": "蔣萬安親致電道謝陳沂曝對話內容水庫阿姨也接到- 生活",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FaEJtVy1vMlFUQ2VnM0xuVVdmYi1qWERlSnhaZ18xamtsVW9la09heUlfOVgyT2FVY3U1WDZkdUFkalNXbUxSRzZuSE1sbUU1TEZkbnBPLUN4T3BLaWxMOXFEejI0M1JmTlFzbXh3?oc=5",
+"source": "中時新聞網",
+"summary": "",
+"image": "",
+"time": 1796119411
+},
+{
+"title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LMUlHRkxtNVdQdFJVZEQwWGo0SFJzUzRCODNkdTdXTmExNkV5WXJ2VVZnNTBaVW53bG82RHYzUGNHY21VV0RUX2pabjZYS3lnZWswSkRmMVd3Vk1VTnF1VS1LZ0Iwd0XSAWxBVV95cUxPaVZQUURWaC1ZNmY1anJfZnJnZFRINW1uSUI1QXMxX1BwYzJNRmpVZmJ2dENwYmRaQ1Zld0JMd3lfd0I0QVdPZDVnR0dhVThnSGJXMkpJcjBwV2Y1QVBGRW0tLW1ZQjRHQ0U1UHE?oc=5",
+"source": "BBC",
+"summary": "",
+"image": "",
+"time": 1796118423
+},
+{
+"title": "傳黃仁勳擬「棄車保帥」平息高層內鬨 將撤換女財務長、限期騰空辦公室",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yaU1iakNLc2dtUk1xRE55blQyZndfQWt5bHpoTU5vSnFYRHVVT2hDUDR0T0ZKYjh3ZFdodGVvaWZYU0Y1UWs4QTM0dTVaQ1EyRm1YLWEyZkN1ZGRYdmFz0gFkQVVfeXFMTnM3MnIxeEJGUXlNYXhwU3dYdlc3MnFwR0FPc2sybGhESmJmTnF5VTg5TUQzVlVkVWxfdUpGS25wUFZmcE1FaTRYdFdHTTd1SFNMRWRxVDBVcXlOcHoxSFdLbVlyWQ?oc=5",
+"source": "自由財經",
+"summary": "",
+"image": "",
+"time": 1796118000
 }
 ]
 },
@@ -935,124 +935,52 @@
 "images": true,
 "items": [
 {
-"title": "喜歡你時故意保持距離，你一離開卻急著追回來的星座TOP4：水瓶愛自由，「這星座」越捉摸不定越讓人上癮",
-"url": "https://tw.news.yahoo.com/%E5%96%9C%E6%AD%A1%E4%BD%A0%E6%99%82%E6%95%85%E6%84%8F%E4%BF%9D%E6%8C%81%E8%B7%9D%E9%9B%A2%EF%BC%8C%E4%BD%A0%E4%B8%80%E9%9B%A2%E9%96%8B%E5%8D%BB%E6%80%A5%E8%91%97%E8%BF%BD%E5%9B%9E%E4%BE%86%E7%9A%84%E6%98%9F%E5%BA%A7top4%EF%BC%9A%E6%B0%B4%E7%93%B6%E6%84%9B%E8%87%AA%E7%94%B1%EF%BC%8C%E3%80%8C%E9%80%99%E6%98%9F%E5%BA%A7%E3%80%8D%E8%B6%8A%E6%8D%89%E6%91%B8%E4%B8%8D%E5%AE%9A%E8%B6%8A%E8%AE%93%E4%BA%BA%E4%B8%8A%E7%99%AE-020000318.html",
+"title": "「4生肖」年底大翻身！神明賜上上籤 民俗專家全說了",
+"url": "https://www.ettoday.net/news/20261202/3281801.htm",
+"source": "ETtoday 生活新聞",
+"summary": "2026年進入最後一個月，不少人期待能在年底迎來好運，為今年畫下完美句點。民俗專家「興趣使然的解籤師」近日在臉書公布12月十二生肖運勢，歷經1小時32分鐘的求籤過程，其中生肖龍、馬、猴、雞等4大生肖抽中「上上籤」，有望迎",
+"image": "https://cdn2.ettoday.net/images/2914/c2914110.jpg",
+"time": 1796144760
+},
+{
+"title": "快訊／黃仁勳駁轉運晶片給中國！AI買盤強勢回歸、輝達勁揚 台指期飆漲",
+"url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A7%81%E8%BD%89%E9%81%8B%E6%99%B6%E7%89%87%E7%B5%A6%E4%B8%AD%E5%9C%8B-ai%E8%B2%B7%E7%9B%A4%E5%BC%B7%E5%8B%A2%E5%9B%9E%E6%AD%B8-%E8%BC%9D%E9%81%94%E5%8B%81%E6%8F%9A-%E5%8F%B0%E6%8C%87%E6%9C%9F%E9%A3%86%E6%BC%B2-170100859.html",
 "source": "Yahoo奇摩新聞",
-"summary": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/1_4823.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/af1373ca7a6a2675211ab85bc6e607a7348e69eee48a1eab0dd252e630921cc8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F1_4823.jpg",
+"summary": "https://media.zenfs.com/en/setn.com.tw/052800f6179834467e4f8a034b402359.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/ba093a33c675d864b21b609bcf0cba719bcd2d0dc0aedf231c3213c4d119f17f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsetn.com.tw%2F052800f6179834467e4f8a034b402359.jpg_up.jpg",
+"time": 1796144460
+},
+{
+"title": "黃仁勳否認晶片轉運 輝達強調守法",
+"url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%90%A6%E8%AA%8D%E6%99%B6%E7%89%87%E8%BD%89%E9%81%8B-%E8%BC%9D%E9%81%94%E5%BC%B7%E8%AA%BF%E5%AE%88%E6%B3%95-160900597.html",
+"source": "Yahoo奇摩新聞",
+"summary": "https://media.zenfs.com/no/shotnews_tw_274/e02b306557e324061b13f8365b3f833d.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/d979702508e8f233ab624d1143989af6262931ec0abf5ba097d476acbab251cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fno%2Fshotnews_tw_274%2Fe02b306557e324061b13f8365b3f833d.jpg_up.jpg",
+"time": 1796141340
+},
+{
+"title": "藍營南部少輸為贏？媒體人預言2028：可能複製2012年的局",
+"url": "https://tw.news.yahoo.com/%E8%97%8D%E7%87%9F%E5%8D%97%E9%83%A8%E5%B0%91%E8%BC%B8%E7%82%BA%E8%B4%8F-%E5%AA%92%E9%AB%94%E4%BA%BA%E9%A0%90%E8%A8%802028-%E5%8F%AF%E8%83%BD%E8%A4%87%E8%A3%BD2012%E5%B9%B4%E7%9A%84%E5%B1%80-160730644.html",
+"source": "Yahoo奇摩新聞",
+"summary": "https://media.zenfs.com/ko/chinatimes.com.tw/1fcbe5a8542a8507d3f3d7024ca18fd4.jpg_up.jpg",
+"image": "https://s.yimg.com/lo/mysterio/api/fb7876d7721d46590b7a7b43197389db4109a5111189b9e850f3a35ba3573f2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fchinatimes.com.tw%2F1fcbe5a8542a8507d3f3d7024ca18fd4.jpg_up.jpg",
+"time": 1796141250
+},
+{
+"title": "梵克雅寶Van Cleef & Arpels如何打破高級珠寶的菁英高牆？2026「de Mains en mains」手手相傳計畫前進里昂",
+"url": "https://www.vogue.com.tw/article/梵克雅寶-van-cleef-and-arpels-de-mains-en-mains-手手相傳計畫",
+"source": "Vogue Taiwan",
+"summary": "從梵克雅寶Van Cleef & Arpels「de Mains en mains」看高級珠寶產業的人才傳承。",
+"image": "https://media.vogue.com.tw/photos/6b0e7751e6d61d2873c755f4/master/pass/ERS_2873.jpg",
+"time": 1796110840
+},
+{
+"title": "預言蔣萬安贏！巫師現身「台北算命街一幕」 網驚：快頂到天花板",
+"url": "https://www.ettoday.net/news/20261201/3281093.htm",
+"source": "ETtoday 生活新聞",
+"summary": "韓國人氣巫師尹大滿曾預言蔣萬安勝算較大，巧合的是，一名網友在選舉當天早上才滑到預測影片，沒想到隔沒多久，就在行天宮地下街巧遇尹大滿帶著團隊前來取景。側拍影片曝光後，尹大滿187公分的高挑身形意外成為亮點，讓網友驚呼，「都",
+"image": "https://cdn2.ettoday.net/images/9039/c9039846.jpg",
 "time": 1796090400
-},
-{
-"title": "小孟老師運勢／財神爺敲門！「1星座」盈收創新高",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRbGpUcjFhNWs3TXhUMXEwRmtjZXRQbXRPa1pObzhhU0VHRkttSDd6VFF2ZTVaVldJM2lFOUFodlc4MEtMZlhfejR0YkpOLVVSdWxUWlBqSC12WkNfMzh2Nw?oc=5",
-"source": "民視新聞網",
-"summary": "",
-"image": "",
-"time": 1796083200
-},
-{
-"title": "小孟老師運勢／恭喜炸出貴人運！「2星座」職場遇神隊友…這類人當心小人攪局來了",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LR3dpZ2I3ZUxMb3F1dzNaVzRXa0NoQmNXM19yOXRGM0YzQmNuTVotTnRUMXBvTUtPZ2l2YVl0bS1abUFlSFRUdHRyU1NKMWs0SVhjMUNwcjBEek1LcUU4Rw?oc=5",
-"source": "民視新聞網",
-"summary": "",
-"image": "",
-"time": 1796083200
-},
-{
-"title": "【火象星座運勢】12/1 牡羊座抱持工作紀律、獅子座事業被人誇讚、射手座維繫重要客戶 | 太報",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNDhvTVhnT2NmeDNYMV9pSEdqLTM0MDl4NS1GVUNZZHhDckFVc1kzREJrWUZjN29NX2lXdFhfeUotX1ZoRURUbll2OWVhdTI0aFBSSXR3?oc=5",
-"source": "LINE TODAY",
-"summary": "",
-"image": "",
-"time": 1796082085
-},
-{
-"title": "【水象星座運勢】12/1 巨蟹座默默努力付出、天蠍座與人分享喜樂、雙魚座得到各方讚賞| 星座",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12WXFacUxGVEg1UlY0dEVfYlVuYXhjYkRsRUpXWENhZ0FRczVCS1d1VTZteUp0YkxzaEdISERiTzF2SGZqN21PdkJtdHlmdHI5eHBnVnRQanFsLUxSYlE?oc=5",
-"source": "太報 TaiSounds",
-"summary": "",
-"image": "",
-"time": 1796081430
-},
-{
-"title": "明年將出現「超人類」？傳盲眼龍婆2026預言「5中2」 未應驗一項關於普京",
-"url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPa3F3N3BSTFpYUUp6Qi1Sa1hMRjdvaVlsT0pHQThFeXlHTXdPbVV1Y0ZFdG1ocDhXWkV1ZUZlZGdqX1BtcG1FWDQzRnpRZFh1WmlsQU13THhRR0NiVVdJUzZST00zcUZ5aU04dGZ4bDhVajUtZEtzQWRDek1fUWdrM1JmODl3TFNDM1lnRGZ4Y1RnbGRsblpnR2lYYWpfVElHVE1NbmFJUjctVVc5Ni05WnJiLUotWEFKWDJPNnVFMEhqWFJsa3RGMnAwekk0dEYzRkRYSldpWHNXWlVUVkgwX2FDOThFZXlDeUhVWVcySUFWNlk2NC1PWDNUMXlHVlQwLU5kcGxOU2doRVpJclV4YmdBMDZYT2pOLXhBcVdWMEZYWHE1WU9GR3oxbjl0a1B2Q1M4X3F5NHpBQmlXWG9WcFpacnNKNlgzWXNBZVJ1SlJBTlRvaGZpVnhFU2djSEZKaUZ2dFF0NzRGUWpzZTUxTkJVdlU5QTNmLV9yU3lOZkExRHZvVE5WYzcwZk94dTJmRUE?oc=5",
-"source": "星島頭條",
-"summary": "",
-"image": "",
-"time": 1796077706
-},
-{
-"title": "水潤金生！12月「最賺5生肖」出爐 第1名財權雙收、第2名雙線進財",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pVldVX1VtOGRpOENEY2pqWjVjM2lpMlZOTVFYbjE1MzZNdEc5UWRZQjlQeVFQOFo1SkFIY25rbXBoU3VOenpnUEVlUFZhR0RIZUxYdFEwMktUT29X?oc=5",
-"source": "自由娛樂",
-"summary": "",
-"image": "",
-"time": 1796075700
-},
-{
-"title": "12/01每日星座運勢-處女座 | 科技紫微網每日星座",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaOTVNSldWQVQ5N3dCQWpkaFBPWnFkNGh0ajdCNHIwYzlSQ0FNUW5fMk5DX1JrWExvbU4zMW9xY3EtbjlYOXh1a3dNTWlwajVvMERHQVpR?oc=5",
-"source": "LINE TODAY",
-"summary": "",
-"image": "",
-"time": 1796066385
-},
-{
-"title": "12/01每日星座運勢-摩羯座 | 科技紫微網每日星座",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41Z2M0dklMaUhvZ2E3MVVfN0NaSkszeE1heDFLNFZWQklhOS1iUFcwMDEzbE9OS3JTcmxvMGg2eHVlQ3RsTVU2UUw4SkxsNnBzVHZ2NVhB?oc=5",
-"source": "LINE TODAY",
-"summary": "",
-"image": "",
-"time": 1796062775
-},
-{
-"title": "紫微月運｜命格中有這幾顆星，農曆十一月宜收斂鋒芒，穩住年底勝局！",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WSzRoZElLT1dJQnhhcFllUElmOTdKcWdUQzNsVnRjcFRZclA5ejE4X1ZUSmN0cENOdXl1U2FyX2Z2bUNXdUxEcVlSaFkxWnpRa1dfVlpuQS1hdnJ5UWc?oc=5",
-"source": "發燒文章",
-"summary": "",
-"image": "",
-"time": 1796057375
-},
-{
-"title": "2027年12星座財運排行榜！摩羯債務壓力大，「這星座」正財偏財皆旺盛",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xa0xVa2NJa0xId24tRHBhMGMwdFdLTXJZakpkLWJfZVFzYTVfZUJveTBQTXlvVF9OR0RqQjJ6aXo3eU40czh2X3NaTGY2c2VOR1N0QVVZSGQ?oc=5",
-"source": "TVBS 女人我最大",
-"summary": "",
-"image": "",
-"time": 1796054400
-},
-{
-"title": "2026年12月星座運勢看過來！雙子職場大受歡迎，「這星座」工作量大負荷不來",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHelNIbHNHekp4eVYyMWlBSHdYbkRsU0ZubG1FYTVJaUZjSEtQb3FtS1p4VlhybmlsME95eUMybTJIU01ha2dIbS1NcFpXNzdMZVV5UXE4SWY?oc=5",
-"source": "TVBS 女人我最大",
-"summary": "",
-"image": "",
-"time": 1796054400
-},
-{
-"title": "2027年星座運勢搶先看！摩羯座：逆風前行的考驗之年，穩住腳步走出低潮",
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFByS2U5THBZdm5kRkRMbTN3dHdPQWNjUFoweG0xZVhFSUdWUlRJTXBCZEI3eDA5VFNIak9tTkxjRTF6cFhVYmZ0eVQtdDFzYURjeDdtNmU5TkM?oc=5",
-"source": "TVBS 女人我最大",
-"summary": "",
-"image": "",
-"time": 1796054400
-},
-{
-"title": "新聞挖挖哇-算命到底信不信？1130",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KWlpJem56amUyUG9RT18yTDR5Mjk1bDJWSUlRLTRtbEVGZjNhVE9JVTFObzdaenhEV0l3OEFUV2s1RndqeUY4QVlXSWt4bVV6MTludEg4TEJnWWtJVEhEanIwVWN4akFZb25fUlRPLUFMcl9MVUc4?oc=5",
-"source": "美洲台灣日報",
-"summary": "",
-"image": "",
-"time": 1796049401
-},
-{
-"title": "預言2027光明已贏 「牢門」正爲人類打開！(視頻)",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkQUV4dGdoaVQ2ZjcxSlNvamlTSHRiakdQWF9mOEtrRXFpMnV1dzVaQ21rcjNiLS1kVEhrZmU4LTgtbFJMak0wanc1ZnloSWpyQnpwWVpiZVZXMFFzb0tIMzNqZjQ4Sjk3TV9paA?oc=5",
-"source": "看中国网",
-"summary": "",
-"image": "",
-"time": 1796047420
 },
 {
 "title": "塔羅週報｜11/30-12/6：年底前最後一波好運爆發！天秤迎來實質進帳、雙魚站上事業高光舞台",
@@ -1063,20 +991,12 @@
 "time": 1796038510
 },
 {
-"title": "網傳盲眼龍婆預言普廷下台 2027新傳說再起",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CVmtEcTVlbXlzQU54T1dYTm5fMGRPaE5RV0d6dk1WOVNiLUx2SWkzcm9Ld0hjR3IwazB6dDVVNGFROUw0eENhZXVoMHUyOVhkRUQ4QnM0d2gzRHRKYThNRU04MUdhZ9IBa0FVX3lxTE9MSEtvUkFlX3ZKWXFneEdfMmptMzhicjVzd1NnajdQdnBCS2JDZHBuV0JWSkpnTkZabEFzNS1Sam9yandwSmhXSnZHeW9qUzNDamdkajFtWjBSV3ZpSmFpckg3a2FMVUZJN0ZF?oc=5",
-"source": "自由時報",
-"summary": "",
-"image": "",
-"time": 1796038175
-},
-{
-"title": "網傳盲眼龍婆預言普廷下台2027新傳說再起- 尋夢新聞",
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PQzVPcjg4UDgtcUk3ZUNlRjA2OGxNaFl1VXVQTlNBQWwwWkM5YV9SVkFmaThXUFlCM2RYN094OXNTQUZaRDRoSHR5bTdrQ2xTRFNuNFhiVUpFdw?oc=5",
-"source": "尋夢園聊天室",
-"summary": "",
-"image": "",
-"time": 1796038175
+"title": "【唐綺陽星座運勢週報11/30-12/6】天蠍有職場桃花運，牡羊工作備受肯定",
+"url": "https://www.elle.com/tw/lovelife/horoscopes/g74555966/jessetang11-horoscopes-weekly-2026-1130/",
+"source": "Latest Content - ELLE",
+"summary": "唐綺陽｜大慕影藝提供",
+"image": "https://hips.hearstapps.com/hmg-prod/images/%E5%94%90%E7%B6%BA%E9%99%BD-%E5%A4%A7%E6%85%95%E5%BD%B1%E8%97%9D%E6%8F%90%E4%BE%9B-68fcedbc01c29.jpg",
+"time": 1795968900
 }
 ]
 },
@@ -1086,148 +1006,148 @@
 "images": false,
 "items": [
 {
-"title": "台北台中台南生活風格活動！臺北大巨蛋拾光祭音樂市集、恆隆行《電氣時態》、森/CASA京都百年工藝展",
-"url": "https://www.elle.com/tw/life/style/g74531540/2026-12-lifestyle-activities/",
-"source": "Latest Content - ELLE",
-"summary": "dr",
-"image": "https://hips.hearstapps.com/hmg-prod/images/9556ec62-b887-4e9b-9904-a0b67afb34b3.jpg",
-"time": 1796087160
-},
-{
-"title": "老屋翻修電線重拉最高12萬元！裝潢預算50萬恐吃掉近1/4 5大用電警訊曝光- 房產新聞",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0FieGE0YW91SVpOamtBSzhVYlhIYXJMWFREakhnWV8zWWFyeW5NNl9fTjVUVnZDejNQVGt1bXdtYTBUdThvNGhKVy1TbGt6TF8zMEhQRG44aDc4UFlEYllXc3JNczBlR1RVVTh4RUd2bm1vSDlEaDBRNmlscWZwc1VMOHRFZklwQVJaRUxn?oc=5",
-"source": "PChome Online 新聞",
-"summary": "",
-"image": "",
-"time": 1796083200
-},
-{
-"title": "現代風｜臥室（圖4）｜麗寶國際館・王品優居",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XSXFTdTlXZ3pHcG9kNlZhVkgtQjQ4X1N4VVhWMm5hU0xocHJxODhMQ2xjbDRmelZHUmJYeklSVi1uaFdzT0JHNmpwZld2UHR0YXVud1dYV1N4WVNiNFc4QkVCMV9kQkl3aHB3?oc=5",
-"source": "100室內設計",
-"summary": "",
-"image": "",
-"time": 1796070502
-},
-{
-"title": "北歐風｜玄關（圖1）｜鳥語花香・逸硯室內設計",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42NDd6UFdvZEZZbGNoNnhETElNZXNXbmNDcEVnaktuakc0UHR2NTRnQmFlclhWNFVpeDd6TGJLSlhKckdyU2VDekpXVlliNEFuUXZNTzBzUl9HdENSa0VVdjFqa0ZKaTY4Z2c?oc=5",
-"source": "100室內設計",
-"summary": "",
-"image": "",
-"time": 1796064199
-},
-{
-"title": "日式風｜餐廳（圖1）｜小日子・恦品設計",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PX25GenJlZ1lSUXAxY19oZ2JqbVhOTDBRRUxDQzBYUEwxeThid1dEVlZpbWNGSzE5WW91MzhHM3lrclIwLS0ydXdIVjhvSGZ6SHkwbGhWdTF4bVNCQ0d6Mjd3X0FUVGFXWHlR?oc=5",
-"source": "100室內設計",
-"summary": "",
-"image": "",
-"time": 1796063102
-},
-{
-"title": "萬坪「智慧觀光工廠」開箱！融入當代航廈意象，歐德國際物流中心以現代風打造極致居家美學",
-"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13YnJzNkdIM2dTbjg5LWFnUkQ5QXMwdENqWVZRWUxYbFMyLTAzaHFtbndQWG1PSS1RYWhPUDlpcVd5ZHFZcVg0aDB3?oc=5",
+"title": "【TV】 低奢美拉德×法式蒙馬特 兩種時髦居家風格一次看！",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXRnRUYVdCbUs0alJiUExiMl9JYV9SdU5RZjNFcmQ0aTdIb2IxUTlKRnA3WlhvVUNfVjdHMk9jUzdSYTdfQ1h3YkZB?oc=5",
 "source": "居家王",
 "summary": "",
 "image": "",
-"time": 1796061929
+"time": 1796148031
 },
 {
-"title": "基隆市22坪3房現代風｜臥室（圖1）｜0312・灰石設計",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OUXlyMUVlMWdQV1NlNmttV3ZzUUs5ZnBhaHNHazUtVW1fdzhJdVdpRFBZcWdWcTY3cHR6ZlNWQVpPSFdkbmN2YTdoYVJVeFQyUHF2UEk5WQ?oc=5",
+"title": "【TV】台北鬧區的雲端宅邸 72坪複層把度假感留給生活",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nNjg5eTJ5dHZEcTJRWUpmcndzZUs3M3loZnZlOHB3cmdDVlZDTW5Qb2RCazExTXNfM1lMNjY5VFlUQkZEQ0FJLWxR?oc=5",
+"source": "居家王",
+"summary": "",
+"image": "",
+"time": 1796148031
+},
+{
+"title": "日式風｜臥室（圖1）｜靜謐之境・逸硯室內設計",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VWjY3TEw3U1FiSXNnb0twZTJLQVBQbklQU0VwMndEbkNDRmFWQ2JFallPaDVlQWVqajU3Tk1Cbjdma1FRRUF3OFdVdjZYNEhKNF93TGFOM0FDcWxXR3VCaE43ajJJV0t5R1Fz?oc=5",
 "source": "100室內設計",
 "summary": "",
 "image": "",
-"time": 1796060812
+"time": 1796141644
 },
 {
-"title": "從都市更新到海外建築，探索建築設計的多元可能—陳逸軒建築師",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wX3QzSDVkbkFSRHJLYVd6Um94b3o1NkpsWk1uZnFmVjI3Nk83UjllUUI5X25MNnAtaGdyMUhXN1ppSXc0Tk1DbzZ4UXJ4ZkhielpqZFhDdUwxb0xoeWNFSw?oc=5",
-"source": "Rti 中央廣播電臺",
-"summary": "",
-"image": "",
-"time": 1796059622
-},
-{
-"title": "加州爆款巴斯克品牌「BASUKU」創辦人台北打造「Kismet」：白日原味呈現北加州風格早午餐，夜晚規劃國際主廚快閃餐桌",
-"url": "https://www.vogue.com.tw/article/kismet-taipei-brunch-bakery-restaurant",
-"source": "Vogue Taiwan",
-"summary": "加州爆款巴斯克「BASUKU」創辦人Charles帶著全新餐飲空間「Kismet」深耕台灣市場，這次除了招牌巴斯克蛋糕，更將帶來原汁原味的北加州風格早午餐，晚餐時段也將規劃一系列快閃活動、主題菜單、特別企劃。",
-"image": "https://media.vogue.com.tw/photos/6b0d2e2e2732b8faaad0ecf8/master/pass/kismet0007.png",
-"time": 1796056200
-},
-{
-"title": "澳門奢華設計飯店推薦！摩珀斯住進未來感藝術品",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LOUJTeTF0RDctNVJQeDB3Q0NrSzJYcE9Ed2dkdjkybFpkanVNN2djTWo0aEZfSXFtenlhSDdvU3pVVHFfZ1BLRlkwa0Z4ZWpxZ0hmTEZKYw?oc=5",
-"source": "造咖",
-"summary": "",
-"image": "",
-"time": 1796055120
-},
-{
-"title": "台北28坪3房北歐風｜玄關（圖1）｜沐光微閱・執享設計",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zQTdMMDhULWpSVkZ1XzJaNTZPRmhJZHZrRmpwOHlqQlotb3FySC1wRFhXTk16TmZOX3E4ZU85dGNRMmozMGlRQUlEWWM2UTROd0ZEZ0dTaw?oc=5",
+"title": "混搭風｜玄關（圖1）｜住進南洋光影裡 ｜Ylang Ylang・時雨空間設計",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6NTJZRVZFS3pYQU16aURabWlqdDg3Y1k1NkliOGFEb1pIQ09FUmxXZEdzcTZlQUxXZVRVVXEwb3cxUHNScEZ0cjFwMTh6WURUWTRqRmVXaUdMUXNyUVlzVVR0UG9JSFNRR1dZ?oc=5",
 "source": "100室內設計",
 "summary": "",
 "image": "",
-"time": 1796054097
+"time": 1796135839
 },
 {
-"title": "新竹市60坪4房現代風｜玄關（圖1）｜芯華・谷田設計",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XamhaZGFFUV8wQ2VDZUxNTHFLVmc5NTBQMlRjQ29LTGZBTHhJQXBnM0Y5R2c4RmFGUC1VSl9YUHlCMnJwYnRVb0R3d1AzTll4b0xkczNaRQ?oc=5",
+"title": "現代風｜臥室（圖1）｜靜暖・森活館設計",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yVFFCekhJSEpHai1aN3JwMUdnV1dGeGFhUWpMeHhaMnJ3dlM3c1JES2FHZjhTRmNZd01KS1dRekh4Wlcyc21CM0RFdFNnSTU5WExpQ1g3NUdaZkJqcHh6LUhRUTRsRlNpdDM4?oc=5",
 "source": "100室內設計",
 "summary": "",
 "image": "",
-"time": 1796054096
+"time": 1796135830
 },
 {
-"title": "台東富岡漁港閒置空間活化設海基地 推動南島航海教育",
-"url": "https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1%E5%AF%8C%E5%B2%A1%E6%BC%81%E6%B8%AF%E9%96%92%E7%BD%AE%E7%A9%BA%E9%96%93%E6%B4%BB%E5%8C%96%E8%A8%AD%E6%B5%B7%E5%9F%BA%E5%9C%B0-%E6%8E%A8%E5%8B%95%E5%8D%97%E5%B3%B6%E8%88%AA%E6%B5%B7%E6%95%99%E8%82%B2-234022206.html",
-"source": "生活新聞 - Yahoo奇摩新聞",
-"summary": "https://media.zenfs.com/ko/libertytimes_786/dd574aa6838a29f9de61f91a51357d79.jpg_up.jpg",
-"image": "https://s.yimg.com/lo/mysterio/api/f9d80eb05f29a6597028278d0aa81b80addc9f4ccf0bbd9293039cee849bbc3a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Flibertytimes_786%2Fdd574aa6838a29f9de61f91a51357d79.jpg_up.jpg",
-"time": 1796053222
+"title": "混搭風｜衛浴（圖1）｜森間 Slow Living・八寶空間美學",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2d0kxcVhuUnpHMTYyMHREX21yYW9ZRTBxRGVnbTlON0p5akJyX3ZHQmV2UjdNdFJEWld3TE1DbGhVLU1MTlg5Yl9NS1Jlc3hYRmtPOWV3aUUzVEZIUmt2ZTVZYmd1eGs3VEMw?oc=5",
+"source": "100室內設計",
+"summary": "",
+"image": "",
+"time": 1796135812
 },
 {
-"title": "盤中速報 - 三圓(4416)股價拉至漲停，漲停價12.15元，成交1,227張",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pV0pwRkdvSzV2VEFhVU5IdVlzRWVld00wMkhYR05LQnZTSldobmRFRVpnMWtpSUNDS1pRQTRNaEYxM0ZIZklrME05emdpeGJFMnNHVDE2THNnYVFuT0NxeUZYRFI?oc=5",
+"title": "美式風｜客廳（圖6）｜敲敲門・逸硯室內設計",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tMHJMUE9STGo2ODVWV3prZEtzV3pyU0tPbmhMWFNFWGhvcG1STGo3Qk15LXQ0dnNHSXdYLTFHc2NtQXRFUURnc0lhN3BIZzd5NlJjSUNjZkc4Rms2elk2OTBvbnV3eVdyZEE?oc=5",
+"source": "100室內設計",
+"summary": "",
+"image": "",
+"time": 1796135723
+},
+{
+"title": "現代風｜玄關（圖1）｜Lume・築一設計",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qM2hOdllSV2l1cVhWaVBXck9jVkpqX0VTS05PYWZtYndudmw1QkpPRHlUVk00a2prdXhTU1F4OWEza091S1ZmOG5DbWNLNEVGNUxqVFFNMngwLUd4Z3JTeVhB?oc=5",
+"source": "100室內設計",
+"summary": "",
+"image": "",
+"time": 1796135705
+},
+{
+"title": "空間設計重現五分車文化魅力 崑山科大王姿淩獲得西班牙AMA獎銀獎",
+"url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOMFZmWGh1NkZQaWRQWGJsNk9FV2ZIcTN4bGdOSjVtVmZlSDNfLU1mOF82RFBydUE1ZkVMUDVrSjl4ZDMwTDNVa3FfcmU0VkxEWU9xeUF4U180STNzUFh5dGtYMEtDS2NLb1NTcm5QLTA1QWt2a05uTnhMdGRDQ21vUUREem4tWmNYNVoyNFI2U0hhdE5zRVFSeHZJRzFwTFVhRVB1QVJzQlpSc2ctaEdaczNITWw4N1M5QmI3bTVjaEdGXzRPclFQeHlSVDNvc1I2T1RUcWhrY3FPN0dZY3FNd0U4alVodmxRaFlvQVZkMk04aTkyYzRUaXBTTnY3dFBGTVVEREVTQm5KZzdYN19xdTRyeWFsMl8zeHM3QWRBakZJMS0tU2xxWUUxU2NUczExM19IMXZWUFl6RjNsLW1vNnJHODdkLVF4WVU5NWhlS2dnUTZxQWVoRWVOOFUwaVJJcEZvZ1ZJMGtVWktZUk9TakZPNTh2YmlfbTZBMlIxUWpOeFJFNzBMWUZHLUViZ3lFR2kzbzVYUUhpWDdhNGdXd2xQeHZoUQ?oc=5",
+"source": "台灣好新聞",
+"summary": "",
+"image": "",
+"time": 1796131307
+},
+{
+"title": "投書／可負擔住宅，桃園如何兼顧三重價值？",
+"url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mcFhtelFUMzY1dnh0MVVOcGltRlhOcjFjeVhSaktQWUtKamlHVjlUM1RMQ1VIdDNucXBkSm80V0R1NGlvaXlBcUdueE0?oc=5",
+"source": "桃園電子報",
+"summary": "",
+"image": "",
+"time": 1796125467
+},
+{
+"title": "thibault drutel on staying still in a place built for movement",
+"url": "https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/",
+"source": "interiors archives | designboo",
+"summary": "thibault drutel finds symmetry in underground stations I can spend thirty or forty-five minutes on a metro pla",
+"image": "https://www.designboom.com/wp-content/uploads/2026/11/thibault-drutel-place-movement-photography-guest-essay-designboom-700-500x400-22b08q85r081.jpg",
+"time": 1796123726
+},
+{
+"title": "Design Hotels揭曉2027新作，從瑞士葡萄園到希臘梅黛奧拉！",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vLW5kS2NhSEoxWTBNWmJWTXgwWjFxZ3p3RGpmWGRwamVjVkVIOTJ6VWh4VEFIWTUwWGtGMDc5dlMwXzVTeDVvSE9OTQ?oc=5",
+"source": "Niusnews 妞新聞",
+"summary": "",
+"image": "",
+"time": 1796123400
+},
+{
+"title": "歲末換新迎好運！CAESAR凱撒衛浴限時優惠開跑",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdHRmb3BYS1VQNnhTbkNqSVhtaVZMV19HMEd6b2w5TkVRdGVOcmNna2lyYV9jSVVPNGktbzdvV1BOcDV4dzRUM0NULTVieXRZNHo2bjJTYkpXZw?oc=5",
+"source": "中央社 CNA",
+"summary": "",
+"image": "",
+"time": 1796120205
+},
+{
+"title": "營收速報 - 永信建(5508)11月營收4.09億元年增率高達55.87％",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RkVMUEZJSEs2VG1keXJIdXhkTTltOWJPZUxudlNuakJoaGtpWGxmWU9Tb1p6UHVHc010RkloZG1IWGhuNmRkV1hONVJXNnFCeGNwMEEwWFpobUJEcjNmNWdOeWg?oc=5",
 "source": "TradingView",
 "summary": "",
 "image": "",
-"time": 1796051885
+"time": 1796118614
 },
 {
-"title": "studio Mc+G uncovers the forgotten architecture of miami beach’s iconic delano hotel",
-"url": "https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/",
-"source": "interiors archives | designboo",
-"summary": "rediscovering the original delano in miami beach Nearly eighty years after the Delano first opened along Colli",
-"image": "https://www.designboom.com/wp-content/uploads/2026/11/delano-miami-restoration-miami-studio-mcg-architects-designboom-700-500x400-22b08q85r028.jpg",
-"time": 1796047638
+"title": "74歲婦浴室跌倒後背痛「以為只是拉傷」 竟是腰椎壓迫性骨折",
+"url": "https://www.ettoday.net/news/20261201/3281677.htm",
+"source": "ETtoday 生活新聞",
+"summary": "74歲林姓阿嬤在家中浴室滑倒後，背部劇烈疼痛，連翻身、下床都困難，經檢查才發現是第一腰椎壓迫性骨折。仁愛長庚合作聯盟醫院（大里仁愛醫院）脊椎骨科醫師林元培評估後，安排微創脊椎骨水泥灌注手術，術後疼痛明顯減輕，阿嬤也能穿著",
+"image": "https://cdn2.ettoday.net/images/9040/c9040835.jpg",
+"time": 1796118480
 },
 {
-"title": "光復室設石艾玄、陳姿妘 技藝競賽大放異彩",
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oY2RlRWZQMndJNzkwZmNUaXM1R1RZZEk0VHpXVVlQYjRjUmdpcUFublg0c3FPYmhKZERFQnRwdjlJUDUxMEJhRjZwaVNBTU5YVC1jbQ?oc=5",
-"source": "新頭條",
+"title": "Dalston's compact Café Ballet is wrapped in mirrors and LED screens",
+"url": "https://www.dezeen.com/2026/12/01/cafe-ballet-bar-dalston-london-studio-popelo/",
+"source": "Interior design | Dezeen",
+"summary": "London-based Studio Popelo has created a reflective interior for the Café Ballet bar , which is lined with a b",
+"image": "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_sq2-1024x1024.jpg",
+"time": 1796115600
+},
+{
+"title": "不想被家具定義的客廳！走進O.OO設計師盧奕樺Pip 的50年老屋，看一場二手設計物的流動實驗",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oTmZQaHpzZ0RnZHpCb0daS1FvU3dGR2ZyMm54MjFOZktCOVQwT1pxdTdvVzJhY1paV1p2WVdxM1ZVTzVJVW1TZlJhX3d0V1EwWWdqeWtPY1ZOaUN2ejJka2FKVQ?oc=5",
+"source": "Marie Claire 美麗佳人",
 "summary": "",
 "image": "",
-"time": 1796035845
+"time": 1796114100
 },
 {
-"title": "地震裂縫不賠！住宅保險4大真相 專家：颱風淹水基本補償僅9千",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMlE5Vm1JVEJXcEYtam1kV183a1h6R21kV2RuTGpkQWJZb3NjaGFqWm51bkNOdEJscDljdXlQZDVVU2lLU1ZENXJJaktOTlJ5WjVuSmttOGtEMkhiVHBJNlYyaU9RVk5nWVptWXdKdTBpSEs4eEVpcVhYVTl6czJGZUxlVlN3T096?oc=5",
+"title": "佛山紀行3／大灣區製造業重鎮機器人、新材料與工業設計齊頭並進- 旅遊新聞",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWURnUjJrVENibGJYNlFCMVFCcDc2SXBlNVk0eEpRb2hsRHVBdTMxMDB2WU9LQnBCUl9KaFBINDJDV2FMQ3RYUHp6cmF4M3JkRG8xQTJKM1VyUVNTZzNrMzNRTUR3SVVscjBYNWNGR3duUlVBWVRSYmc5VG9mcHpoVlpWMW80cmFP?oc=5",
 "source": "PChome Online 新聞",
 "summary": "",
 "image": "",
-"time": 1796027793
-},
-{
-"title": "台北樂齡世代宅如何規劃？恆岳談無障礙裝潢",
-"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPUkNFQkVKNzkzeXJhc1FtZC1KUHk4b0hWQzV3QUpXVUk3X0hmRXZIdE9oa3NZc216cWdNR1Q1LUEwNDNRaVZldmp2VGppeEJONHFtREluX19SVmEtTnppQzUxOTdWZFBGcGNIZktRNll5UUVaNGdnc2ZpNFpLOXVkRnoxb2dUTFQ1SDBYR2Q3NGpwWVlRblFScEpVLUVtSjFTZkFDMzNRWkY2anpfLWFTSHdBdkRkUndHQUozNDBwNjF4YUdRSWV2ZmF4R1JDaFc3eERDM0tORTZPTEZPemZSNmRBWTAxcnlvdlZCZzZQZUV5dHkyV1JoRTduZHVxTnNGeTFJRHRjQ3pjRVVmU00yaDBBa2Nra0hDaWxtcVpsbm1FZ0sxWnhrNTUwU2tuTHpXWV9NY0IyaFRPYmRJSHJWS2hIVQ?oc=5",
-"source": "Yahoo新聞",
-"summary": "",
-"image": "",
-"time": 1796027547
+"time": 1796112000
 }
 ]
 },
@@ -1237,148 +1157,148 @@
 "images": false,
 "items": [
 {
-"title": "​跟著郵輪玩港都！高雄海洋局整合逾百間友善店家 打造海陸雙享假期",
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lQnNfeHVja3B1eWFtQ0ZVN2t0VFJZRmVtQmhwRUVUT1V5QUFiOVg0YWhzdVR1UmlNck9MY1hGVWVnTlRmenBVWjA4dlNSdFgweEN0bFB0OA?oc=5",
-"source": "焦點時報",
+"title": "冠德奪高雄捷運聯開案",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HbjNELVZwRlEwdWZFSlR6TEhFXzh2LWhhT29rY3FDVVktT2pDNmR0dm1BMVVxSmxsZW5UakN6MTlwdENwaHk3TTFBZkZ5d2Ja0gFWQVVfeXFMTzB6ME0wWEZMZFBKYXFqWF9icFZPdlU1SUMzYlF1TDBpdms4N3M3bTlnMDJ2RE04Z0RIWmFVeHNiSnBaVUphQ19hcEtvblo1emVCSGhUOEE?oc=5",
+"source": "UDN",
 "summary": "",
 "image": "",
-"time": 1796091148
+"time": 1796149417
 },
 {
-"title": "高雄秀傳開院2週年 放射腫瘤科治療突破1萬人次",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JUjVuZFN3TTVfUGJHekNaNHdobmVGTXZmNDFTcnlpd2dhZTREdHBzRHZWcEVfanVCN2Y5N1FZdjRzdFlKMjBVb29RQXJSdHlmOXpLeS1ZcU9FLV9aRUFvSXBzM2Y?oc=5",
-"source": "自由健康網",
+"title": "再戰下屆高雄市長？柯志恩：敗選像失戀 不能馬上談下一段",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qeG1wMnNLdWtKeTlETnM1WHhlWWdrVmhUbklRZ0FWdnJjTUVIaFNoc0RnYUZOekZrTVlwX2dCbzdXLU5wSUhCTWkzN0JzdlNHank00gFYQVVfeXFMTlE1dnQtbEVLM2FWTG9ZZjNUNHd0YTBHYkdEZE1ZSEhrTVlCeDdDNU1Hd3FGS21TT0JSS2R5UHhQQjhvSC1yUHBlSUxtbnV0elZvSGh2UTBDdg?oc=5",
+"source": "UDN",
 "summary": "",
 "image": "",
-"time": 1796090760
+"time": 1796147943
 },
 {
-"title": "高市動保處X高雄榮總首推「毛孩處方箋」 樂陪犬助醫護舒緩職場壓力",
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LLWtsbzB3Y05BUF9OdVk2TnZMbVc4TEdlVEJ4N1pHZnpLWWJTcE5fdURYZWdDWEp3bGU0Z1NCQ0V0VjBITDAyM25UbVhGWV9XVWdR?oc=5",
-"source": "台灣好報",
+"title": "高雄綠營啟動交接！賴瑞隆接棒陳其邁喊留優秀政務官| 百里侯選戰焦點| 要聞",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSZkZzNURGUEh5eWZGX0Z4WGpaRlFZV1c5UjRyT2J0Z1cxMTZUZE1uaHI4MEx4WngxeGZ3Y1VJaEtuQ0pZd2dsSUhQSzREY0ZkT3NJ?oc=5",
+"source": "UDN",
 "summary": "",
 "image": "",
-"time": 1796090192
+"time": 1796147884
 },
 {
-"title": "汽車直撞等紅燈機車逃逸 高雄警：被民眾攔停辯「誤踩油門」",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xa1ZzTXJodWRaa01iV0VoZ3l5emp2RHN4ZGVoQmpDSVNXcGxoNTd1TncwNlh1bENKUEhXaGQ1RjlxeWlfSEFsc3lzX1AxcldET0RERnRRRDZfMHZuVTQ0YlRLTUZCcmx20gFuQVVfeXFMTUtLN3JBYWlwRkRxQl96aFloWmZaQVVfN09yTjNIc19xR1IxMW82U254MG9XMFptY1NaYTRjZk9EOVZqNG5sY25Zb1UxXzI4ZXF3S0NKNGxfYjliYW5sajFtZ1B4eUVSWjNydGNNLUE?oc=5",
-"source": "自由時報",
-"summary": "",
-"image": "",
-"time": 1796089974
-},
-{
-"title": "快訊／「陳水扁御醫」陳順勝癌逝享壽82歲 高雄長庚：後事從簡不公祭",
-"url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOdUJPTnJhWUNoY1VUMFRsVl8wb3pVRUF2cTlJdk0tMl9PVXN1OEhMM2Zyb1M0YnZVRTBHYWJCX0FRaTRRVGlsZ21FN3Qyek9rU0ZTTVd2dFNHZlpYbG16TjdLMHFJa3J0VzIxdnZ3aWNWOGx2U3h4NDhEeGZFTVIxVU5BWTdkcDhfdU11TUVFRnU3M2NEblJtZ0tkdEdKU3M3TEFQWGFaS29vYk9fVE5JRjdQWkU0bEg3RVVYNEFSWDdfNzBJWjRRYkxJdFdTZ2UycGl3TmFhZkl6cWdER3o3SFJ2OHVXWS1qelB3S0tMUG53Z2FqZjc2ZjkwQ0p6Y2p3VVZtQjBlZWZzRVQxX0NsTnY3QlA4dmRLaElBeFRQdWtqX3p2UEpzNkhFdFFVd25hRXhhNEltNVNWSDZHTlp0RHZGa3lMTjhrZGdSaGczSTc3SWU2ZkVidjZHRm5Db0UybFBNbThkbS0zaTk5WVVtOWEydnFETDNSVEVYamtkUi1icmZzWXlZNUN5RTg2UnFMUFUw?oc=5",
+"title": "高雄三民區驚傳摔車意外！女騎士閃避救護車倒地受傷",
+"url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOa29uX1VfWlNIdml6SzIyRVFEQWZZRHNzSkNub1p6SzNDMEZ2UE1uREJuNGgtejBUOEhnbEN4RHd5bXZseHg1M0ROUDNxTXJGdFhZRFU4b2s4MC1hSEhoX2xicGg5aGU3QnN1Rk9LM3FzY0w2LURSS1NyYkNUVHVkSndRel91bWJKZ2kwcGpfTWg1WjRZMHhjb3NmNlg2X3Zpc3lOT0R3T1ZacXE1d29pUUxBZkk5SEFnZzBaRnA0RFFVZHBxV1FrYTZTUlcyNE1ub2Fzb3JFblh5R2lxUkNjeU4yZFVYTXQxbjlpM1V0ODRrZzZSdlBNYUJQYm1iNTZBcDNOTHRKQ1FHWXFFem9YZUl1d2dOMVJBMTFGTlBrcktDaGRJcERwb0U5YUZrVDdYdFp5NjdLTDhYcGFQUXNmXzZNUEQ4R2F6MDF0NGViQUl5ejVXUlVhTGcxS1hla1djY0lLRWlEck8?oc=5",
 "source": "Yahoo新聞",
 "summary": "",
 "image": "",
-"time": 1796089687
+"time": 1796145686
 },
 {
-"title": "【高雄限定✨未來兩週持續溫暖，幾乎無雨】 從歐洲模式最新系集預報來看 未來兩週高雄大致維持溫暖天氣 尤其１２月５日～８日前後 白天高溫將突破３０度，陽光下有點熱！ 󠀠 １２月９日之後 氣溫有稍微下降的趨勢 但幅度不大，白天仍然溫暖 早晚則會",
-"url": "https://news.google.com/rss/articles/CBMiigdBVV95cUxOUVhMU1dCQ1dxejRwVkpyOXhmQWV1RUV2T0hQRW5KSkUxYkpuREtjcW5TQzljZzBfQUk3WjYtbHlfQ0tvRGh2QlliRVRBSlZGU3RJM2R1YlNlOGxjX0pIbE1XQUlxYXdpcnRxRGl6UV9wSy1SYjVuVjV3SUMySnB4cEhpelkxbFV3SkJQNUJRbC1nVnpwbkZWWlVWbGxOMmxEbHVoamRsSGtCbVZiOEY0T0lodUw4ZVFOc0RsZlVaRExkUGV1ZkRBclFaa1dQbzZ0THJvQnlBRG1ibU9zWFZtd1IzWmZfczRHU2pJRUYtUnNxU2ctelZ6dGRKTnFMcldpMFJKTXBNQ0tLamVrNk9jMkNaV3dTSTZvdElUMWx6QUYtR0VOZFRKWXg3NEtrWFNwd1lvMEp0SDVFTDVVd2h0TEI0UHI0ZC1EWHVnRER6Mm0tU2UzLTRRRXljbTZfMGV6dTRFTkVnRFVGeUN4T3VUREFRZjFKWWlrR3FEOVNSeGg3NVBhOTVVOFpfNUVUNERuZVJPZ3Nhb2h3eWtVLV9ud01FZmN5ZDVWNjJ5cC1XdVVpc2V0aUc3UWpGVmVHVWVsQmJGekRtR3dPUksxaEpESEF4WkdqLXpYaXNvTU12WUs1SVNCTHJFR2pfbjdoLTl4VUEtb0lfVXFiTlZ1TE9RVGdoZlJfTWI4UTZXVHN3NjB0S3Zqdklfc3pHYUY4RE1QTGNJX3NQdGw3NEdNSm9VVllabFdFaEpubTFVaTNEelVpaHl1elYxUWsxM3JVbGdDOUZYRFV4WTFKSTZ6U2tILWVLbDFBU3RyalJCZzRUdTAtakpmeXdLZnFnSTJmNEJDZTBXeG5GWGtrbDdhLVlTbDlVczhmeVc2WVFDbDcwWHVzb3VRbzJ5SlBWemM3MmpKb01WSkVjLVRpOHEzdzliV25kalkxeVpiZHR6cy1seHlVQjI0Z3N2dEpacjlTTmVsd3NQVnJ5N1dsRzZRcERXNkJ3V1FuelFGY1ZBYmxLY2R5Z2NZX0JKNS10NjRId1hJSWV3UENiYlVVZ19yaHBfMmNiazE2YkNvT2RLTmp2VWtaYmFMbXc4VWhBenB0Ui1ZUnJ1M3R0eEU1V1ZYT29jazgyaldYby1wWHg3N0YteVF1akhqVWY0MzE5UjZ3SXVOLW1XcE1qUnA2M0k1S3RHcHhHN1ZoX2ROT3c?oc=5",
+"title": "民進黨高雄議會首度跨越過半門檻 賴瑞隆市長勝選、藍綠版圖逆轉 高雄政壇進入新權力時代",
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90Vm9oeGhQUEFXRU8wTWRwWlR6T1FaMEZkVThmR2p4SHRTelZBWW5PbFdMajY5eDExX2prQk9Od1NqQjh0VzJXMmZmd0xhbS02MmxyaEhuNA?oc=5",
+"source": "https://chtime.ikh.tw/",
+"summary": "",
+"image": "",
+"time": 1796142560
+},
+{
+"title": "35元鮮奶茶竟要自己調！高雄60年紅茶老店，玻璃瓶鮮奶想倒多少自己決定",
+"url": "https://news.google.com/rss/articles/CBMizANBVV95cUxNeEotdktPUjlmWDgzdGl1NzNkcmVfYlBkOXJseXdJQXJILVNyRGxtaEk5ZUU2bDVFNmZPbGFkeXpmNk1ob3ozajFDOVR4WjBkVmNGZUNyREV2TmltMlEyXzN6VVdrMFQyanpoVk9tWnVBV1dCTzQ3RFp4SV9RX3NabTFYRkNseFRIWHZsVnh6cms5dFhNNm5rU1J2YUxfWVJuOTgxUFU0aFZPX2VGeWE4NGptYlpGY2RKNlpMOW5TRXRFRWpOTFpQVGJoRzVIanFyMC1FWlhXLTlCcmdieTJyVVZwTWlMdG9JbDNDcXpDSVhTY01oTGVGZjBiRHlfY2V2eEstM3lEd3FZb01WOTdEMWp6WGo5RXFDS2pTam5GMlVRV2hZa2dQSlJpQmpEbFpjd1FlcGpCbHNTMDRJblpMeE5tdWlxM2ZKdUdJcW5KZFZUdnlPemd2U2RTSEd5aDBPTy0yX3VUUDIxN1dRbGVhRzlpWlk2b2RyZWdJRWo1em10V1RnRkFUWEJ2MGFkMzNoNWFsLVdjVGtwRlhFaDNTb1dFeWxZXy1IOWFyWVJUNU5MR2hDejJCQUo3RlBpVlVhaHZXVHZIMWJHeXht?oc=5",
+"source": "Yahoo新聞",
+"summary": "",
+"image": "",
+"time": 1796141192
+},
+{
+"title": "高雄石化業寒冬 大連化工大發廠將裁18人",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UWS1Qbkl5Q1lyRmdMSGVDMmJ2SElCZkhaUWhwOVJuUnJGTjlyODVOclpWbjI5eWlSWHEwS1I5cGUwY2Y0NmFRNl9hVEFSandE0gFWQVVfeXFMTmlCTVBkSldzVWw2ZVdjdVJUc2gzZE0za1hUUmNDVVJGYzFWQkJQNkJRNTdJS0RUWDRvenZsSXlWc1BxY2NiVk5paVFlWWVVQVh4RkRULUE?oc=5",
+"source": "UDN",
+"summary": "",
+"image": "",
+"time": 1796140800
+},
+{
+"title": "廣角鏡／消除愛滋歧視 高雄輕軌披上「紅絲帶」",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQS1Q2MGJUcjY2Z3pFV0V2S3FmeVMzbkhZN0ZfUnBydGJUMV9JX2d5ZlhOVG5yaXQwVzRKOTA2SHlURC1KcDRPSzJBcXc2SEtD0gFWQVVfeXFMTU03d0dYaGZwX0lhWnRMX1ZIRVhKZmxBdzVNSWI2LUNTN094dkhQNklHYTh1YjFESUFQOXFvalkydi1sSm9QdktPQXN0VGI3UlFMNEtGQlE?oc=5",
+"source": "UDN",
+"summary": "",
+"image": "",
+"time": 1796140800
+},
+{
+"title": "子瑜回台主持AAA！高雄連辦兩天 韓星大咖陣容曝光",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EOVpSLVh6UDRsaFNHdGJ3cFRvOWtyUVg2cDduQWNRcUZua0xhTUsxeTltUzM2UmpfR21FdEJoakx5Z19TcnpEMzBsdmpVMklWalRxRg?oc=5",
+"source": "新頭條",
+"summary": "",
+"image": "",
+"time": 1796140800
+},
+{
+"title": "【高雄市場拆遷爆鼠患「多到貓被嚇跑」 里民轟市府忙選舉踢皮球】 市場拆遷卻爆出鼠患！ （#01J）",
+"url": "https://news.google.com/rss/articles/CBMilARBVV95cUxNQU9vVDFYRWI4THpFOFZXYmI5dE5tV0hvTHdBSVllR05RNVlHOWJIRU9lSklDTThoWnhaY0psalZXdzE3WnoySHRmaVNpR0FDbjF5OFYtbktsQXpwOEkwSXdXSjhGUTQ5eV9sQVNvLS1oQ1lzd2hjY0VWS0QxTGVXbXNXZmJuQUZvMDJrNDBuYk10RFVEN3V3aWViSm9tWTl4TW1rdU00MGoxdmtzWWFQMmdkN19EQ0dhMkZSM3VrWUdDdDZBSWNwRDRNMTE5bmh2dEVLR2l0TF9HSC1DSHJwcUFvOFFzSlpJY3dCMlhWVWQxSnlocllaQmtVdkZrUmZVT2doT2VHc3B5eUk5Ym9ObEIzc2FCUzM0N1ZDcEdmUER0QnRIVGpPcnpLU2NGN2xycUpzSkVDZ0hpcUtLWm9zMGotTVBzbHFEZWJIZEFLYWgxRFhOUjhIZHBHeE5CQU5PTTBvd3FvSWdvWlNCcWl4TmEwMnQ0NjhzZzdHMkNFYjBUZFFMOUw3akJXSWxLN3RoT3k1V25pTXljMHgydm4wcElBanpQQWNzUDY1TmRoM0pWbk5EZUlhdVRlZUhmbGtVUU5WSWxnM0tNVUVVY2RTQXFQR1V4ODFJYTVfUjdxSUVMOURTakkxV0NXS29GaUdMV0VwdVBsMW9GUEVHeHoyYlcxYkdLR0liYWdMY2JrcVRBSlp4?oc=5",
 "source": "Facebook",
 "summary": "",
 "image": "",
-"time": 1796089596
+"time": 1796137940
 },
 {
-"title": "陳水扁御醫陳順勝癌逝！高雄長庚悲痛證實 家屬遵遺願不辦公祭",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DekdlalY0OUlVS1ZHSmdCWlJfdE9EdUt2ZnVmYlB4b1gtNDdJNFNnRG52YXdOdkMtNjVwQ3drbnREanh2cVktZlpDbTBhRjZGYmwybkMzZy1xU05RcXfSAUtBVV95cUxNWkdQcjJXMWEzSF9aQTB3bDdYZkZtTFRfcDVSTUxEcS15T056UjZsWFd1c3IyV2Y2QXNRM2otdnAwb1h5ODA2dUc4Yzg?oc=5",
-"source": "ETtoday新聞雲",
-"summary": "",
-"image": "",
-"time": 1796089200
-},
-{
-"title": "臺灣豫劇團高雄中山堂賀歲公演負心漢遇上母老虎！喜劇武戲雙管齊下師徒雙演經典角色展新貌",
-"url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBveVZRVGZHNFV0NzFHLXBOMWFHSldCUVpKc1VoWGdmYy1RNU1oZno1djZvRUFzNmFYc2c?oc=5",
-"source": "ENN台灣電報",
-"summary": "",
-"image": "",
-"time": 1796089190
-},
-{
-"title": "多圖／高雄「最美選務員」身分曝光⋯屏大校花現身！她捏鼻自清：沒整形",
-"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNNlI5VFNWbWd6aE9XZGZYSVBqMVJJTEMyU0FwajVKMzlxcVVUd1VVSXk0Mjg5c3Bud29NazVNd2h0bkJpakp0QkxR0gFfQVVfeXFMUGRiUEpfLTA2TEdXTDMyODlLVmowR3ZNb1NlX2hkR2hlODBQaHd6VllDdEczWDVaM1FqX1JnMVBsSl9COEEwbmJyYk5qckROdk13RzN0Mkx3MHF3dXIyNkk?oc=5",
-"source": "娛樂星聞",
-"summary": "",
-"image": "",
-"time": 1796087786
-},
-{
-"title": "他首度當選高雄市議員 宣布捐出選舉補助款曝用途",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MTA0YXFIQ1Q1SnVqZVFEdUR0dUFOdDZKYldKeXBnb2RUYkZZekNOVG9rS25qSGJtU1lBUGVxZWFDZDlqNHp3Wi1HRHFVSEJMTWJoanU3WnBtSjF4Q1JFZ3QyYXkzdlBEWUHSAW9BVV95cUxPaW1hT1RyV1VhUWVZZG5qR3J4enBVNTBKbnlJYjAxVWdQdGppaFZDN3NIUWJ1MFJUbEh2Uks2THhzR0FKLU9UcXRBX0E4QzMxZDJ5VzB6dnFtOElDVU8tRmN5Y3M0aUZIY3N2RHYzbDA?oc=5",
+"title": "頂級建模！高雄超正選務人員意外爆紅 身分起底感情狀態曝光",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xbHVKbFkzYjJ4b1FXUGF4U18yb0lMcEZ5ZU45U0tRSlRfLVg3NkQwUGNzdkJlUHNQZXZkWnlyVmNjTjNqMWRKVkNDMF9ZZWN2cnVDVHRfOUw3aWdzMWJqVU10YUQtWjY4SEHSAW9BVV95cUxNWVdaaHJtUmI4OTFPREtGcGZzRmV5UjFDeXR2WmVZR3NFMGNlVXZpOVV1OTB3QjNEZDIxQVRJTXQ0cm5MNVRCajRSa0RkdXR2RkZacGxNNHRiSXJpMmh0QXo2R21Ddk4zbGtTQ2hrU0U?oc=5",
 "source": "自由時報",
 "summary": "",
 "image": "",
-"time": 1796087749
+"time": 1796137049
 },
 {
-"title": "綠守台南高雄！ 派系磨合待考驗",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Pc0hzNG0tc1lYeXBicG94LXhqQ1pOTkVLajN2cS1PM2QyMUhtd1cxUmJzcHYzbmxrM0czT1BNUXBvM29Ybi1TWnBmQlZKZnd6SGtPYnJBZm5xbk90amc?oc=5",
-"source": "ETtoday新聞雲",
+"title": "高雄育兒租金補貼3.0 首批1萬33戶12月1日起撥款",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNjdJUnI5Y3BPV2hmaHlfMjVSSG5xcFI2RWJ5S3llb3VBM2cxenFiMmprQ28wT2hsaHZ3ZUZydV9xUndxVThCMktrSmRiOFRLWnZUcWRsa2ktUGtlcWxPbk45cUVWYmM0NHkwYS1wTXQ0SDhjUW1tYjZKT25hRDFDdDdaM0xMUHpVamJ0QjZJbnJDOWhUUDV1bHVkUFB3WlJqMHBYWWw4TlZ6bDhhTm91S1Ftd2ZWZ3VDNUNMUDlFWnRxX2lPenJINWhUbUFCNVZFZjgyZTlwRWk0TGNvSDZBUFYxMzhhQXlJVy1QQ0FWTk8zb1A1ZlhvR243SzI2YWZ2bnJweTNISlFJZGpfdXdPRmo4dDVOUGdVbU9GYXh3aHNmcVotSTk0Q0t5SDNtZ2VpTzNjbTRucGx3OUFteW1acEIzSQ?oc=5",
+"source": "報新聞 Mega News",
 "summary": "",
 "image": "",
-"time": 1796087340
+"time": 1796135562
 },
 {
-"title": "米奇猖狂！ 高雄百戶因老鼠跳電 台電緊急搶修| 華視新聞",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xd2o0YzR3bGJ2cF9hcTVvcUJmaVljVlpkQ3dLTHNLM0lpTnZpTE1zWlNjNlNIbWlZSm9pdG9xY2M3UnlLTFk2MkhCbmhTVkUzOHVNOU13?oc=5",
-"source": "LINE TODAY",
+"title": "高雄青年局攜手威易共享辦公室 座談數位遊牧與青創空間",
+"url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOVkFXQUIyRGxGc2oyOFRTc3dNZE1TcFFnTDRvWXRlS0lCUDItOGpqSGJYemVhZ09fd3p1NlVQc3ctbDR4YTdJclAxZi1IQlZsekc2Y29uWFphcXpITkp6cExBbzJ2VlBqUTRZWFkzWFN2S0xDQkNJN3V4bTZ1d0U2MWJnenhTem5xQWpINWNubHlQV3ctM3Exd2laU2tyam85QURQeXY1SFBRLTJ0NUt2bkdEUjVKTF92a05KdzMtbk9QZXByTGZrTVFmMmQtSWRlZFFrSDlRVjlKMElteU16a3IxWTZUcktNZmZBUjdGakpRWDNNQVhZUVY5RkJwY28yNGVlMnRpMmNrMXllaU9ESVVNN2g4bElseUh1NERIOEZ0R1UtREF2TkdWRm94VHZoQ2RDelQwbl95ODYyc05GYlpLWjZOeW00LVBVZTFyU3hGWHFzREhpeEp1NzA3WndQbVVsc1ZtYw?oc=5",
+"source": "報新聞 Mega News",
 "summary": "",
 "image": "",
-"time": 1796086573
+"time": 1796135541
 },
 {
-"title": "七大殿堂接力開光安座！高雄東照山關帝廟盛大啟用人潮滿滿 財神招寶、月老賜緣、文昌祈智慧",
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYWhPV0ZwVFNHS2ZMbHB5WGRHYXc3RkdZSVpWLWpxTF9EX0dNS1UzM25UOEV6bkQ5cjlZRUstcWxyRHk1ZnBUWkw5UXhILTJOYjdZ?oc=5",
-"source": "台灣好報",
+"title": "高市動保處首開先例 攜手高雄榮總開立員工「毛孩處方箋」 跨界導入「樂陪犬」創新服務模式",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BWFhMdWRNcnVRZC1GbVE2S19MbWRxZF9XWHpleDRzckM1Y095Z1hZeHJmWm5vTWk0dnJTR0dEclhDWmNyRWc4cng1b2x1alJZYVHSAVJBVV95cUxOQVhYTHVkTXJ1UWQtRm1RNktfTG1kcWRfV1h6ZXg0c3JDNWNPeWdYWXhyZlpub01pNHZyU0dHRHJYQ1pjckVnOHJ4NW9sdWpSWWFR?oc=5",
+"source": "今傳媒 JNEWS",
 "summary": "",
 "image": "",
-"time": 1796086310
+"time": 1796135127
 },
 {
-"title": "米奇猖狂！ 高雄百戶因老鼠跳電 台電緊急搶修- 綜合",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hejgzeUQ3emVzLV9sZmY0MXZEZGZPdWl2c2lDVm9xWWZjbDhROFhUY0NvUjlSbEozTHhrXzJTSHh4aG9scTNhdDdZQlo5ZTNFZFpNeXpBbXZOdFUwV3RRQ0dSRGZyVU9RUl9xUi1GWDg?oc=5",
-"source": "華視新聞網",
+"title": "萬海斥資150億打造高雄79-81號碼頭 全面營運、規模翻倍",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RMTFHZ1JXOFg4MHg2ellMOXliYnRHbU54OVNCeml2ZGpRUEZfa1BabVZqajQ3c0dGUEhMOGZRN3IyQi1JcjZBYUs5UEZZZWU3bUHSAVBBVV95cUxQQzVib0VOSFZRSlZQUDJkUTRWX3FfazdKTHlnU1BCQWtiQ1lHb0VHQmJWaHZmM0stQTBSOUxyU0NLalBUdFExOFhfRi1hWWJmXw?oc=5",
+"source": "ETtoday財經雲",
 "summary": "",
 "image": "",
-"time": 1796086200
+"time": 1796134980
 },
 {
-"title": "12月生日優惠50家餐廳總整理！台中、台北、高雄燒肉火鍋吃到飽當月壽星優惠一次看！",
-"url": "https://news.google.com/rss/articles/CBMilARBVV95cUxQOFF3cXJla0lRY0w2aTI0bzFHSGNuVFgtb05KRnFjME9tQlRublRXaThybEM1WlpPRkVVbVRtWUVWRmtPNWlodFBjVG5FX3doSmF2ZUR2WV8yVjdFX3QyZ2dmRW9WcjNHenEteWFCc1VyamhWcmtyVXItamVvREI2a3lXZFZfNll5UzU3VnBTeW9CYlRoZllBQndaMGRmWEpBRW5OTXJOVTl2Z1QwNGllZU1OSUd4X3FLcHdQcC1jRGF4UXhocjZVOHVyZW5YeWF1NEVYSDQ2TlJsNjlER3VJelAxUnJNaGNIclpmWjFSODVfOWhOaVJMMjFieEx6Qlp5S0ZGSWozam8wWEMwNDB4QWMyREJKRWsyQjUzV1JpbzZ0Rk9yakRRWkh2MFV0UGtRdExYR0pGbzBoWHFLN2l1amFFZWtCdmw5TndGVjVSdHFNTGVYNURDMExiZDFnamlEeXRTcnhDQm5wR3RfV0VfYktkZEZteVJ2U25JSUNKeFpQQTZYa0FnLXhRMGlQdUtoTzlmcElPaU40Ti1obkYxSGRydEMwS2xUY3Y2NzM5VEhlUU9BUTNnOUxyeElRWUtUUndZYjJ6Y3prVEl0X2xQV0M1U1FDMWFPV0FCa3dxalI0NWRxaUFuV1pyM2FJTUhybVNtRzl5ZzRiNjZ5Q3h6ZVpTUEU4ZkljSEdINVM4LWlTU0ZH?oc=5",
-"source": "Yahoo新聞",
+"title": "高雄百貨年終回饋再升級 大立攜手大樂推出跨店優惠 掀起歲末購物熱潮",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SNXdhaVFLU2FVRGExbU51YlhrT0REVW5HcENkUjg2Ujd3WnNFMmhYZktuZWdaeVllMnQ4YUpqMzR5bnhHalpCSlhVVkZTVzgxUHc?oc=5",
+"source": "蕃新聞",
 "summary": "",
 "image": "",
-"time": 1796084373
+"time": 1796134505
 },
 {
-"title": "高雄電桿避雷器竄火光停電 竟是「牠」惹禍｜民視新聞｜",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCTWJYUmZxdjJvdE9CcmcxV1NZZW9ObFNSUlR2dnZIMXpWR1ZzZFVBZ3ZqdDlGVVJQX0VoMmZ5bUEwSzgxZGZJQjZuZEJOdk5QY0VZU3JLQlRwR3VxVURvLTZBMmpFQm8?oc=5",
-"source": "民視新聞網",
+"title": "高雄長庚柳易揚醫師完成千例經皮腎鏡手術 累積複雜結石微創治療成果",
+"url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQaE9ZMXJHSGdJU1dfYW0wZWZ5UkZkaFJPZVBHZWxhWWNwaWJJMVBUTjNOVWpHYUlTLU5iZ3ExcWRLR0czNDV4MXRidzNmeVlJMG0xazRMaGN4MXJlRTRZVENXUFNWSHl3bXpLNUdET2tXejdwZXB6ZC13RG0yMW8zOEhiUHpWZjY1UDZyNTVtalNORFN4ZmhfTHBzdmw1WGR5VExBM09CVmwtRTROZ3VUVjhGd3NnRjltLS1yc1gyRjFldFI5MnVHaGVDREY1OTlFTUpWQU5PQVdZbHo2c01aWG9KV0o5WUh4VzE0N1ZKbmo2SzZKcE1vaFk2cV92YkpkdnBxVjJJWV90bERiT1N1TV9vdEtOVWxOQkxwTjE2WWVON2xDNF9pVXpDRlJxM2xTQmpsa05HdV9mRGlDNXJQRlZBcw?oc=5",
+"source": "銳傳媒",
 "summary": "",
 "image": "",
-"time": 1796082837
+"time": 1796134044
 },
 {
-"title": "全市唯一！高雄最小里40年來第一戰 「兩位數」得票勝選",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wUlBPcGZFZXZLSjBUNmRYcWZvVnNacFVieUJFS0U2UnVwOXpxUV9qY0NXNHBPa3J2Zmdtd0wwbDFHbWRRYm1IMzdZdnRKcUF0ek5FRVVNUWkwQzEtWTdWZXlsM1NGNkhqckHSAW9BVV95cUxNdm55dXdiRFBjUW9leS1fNXpIN0JFX1ExcWlkUWlUVi1uN25vdXJHYzBfVy13dFVXQ0l0OUg5dGY0b1R1QnlaTy1kajFNRXA0VS1Jc3JpTFk2bEpYUGR2S2pOVEU4NGltaldZSjMtcjg?oc=5",
-"source": "自由時報",
+"title": "高雄「樂陪犬」與歌手到社區 給長輩音樂療癒體驗|新創臺灣",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9USndELU5hZVRnZDVaQzBiZjZia0VFSG5JWFNXYklCZU1GTDZ6ckR3dk0xVHJyaWI2VC1feGJDbjVBRFhENFVSUWxxQQ?oc=5",
+"source": "僑新聞",
 "summary": "",
 "image": "",
-"time": 1796082313
-},
-{
-"title": "老鼠誤觸避雷器釀爆炸高雄大社路口一片漆黑－民視新聞- 民視新聞網",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00UndSdzh4T1pKQ0V3Q25Mbkk3QktXbXR5a0h1dV8ta1BqZnV2Z1Y5enAxLTVBWGpvelRLVkJ3TTV6aW01QUM3WEJ0bGVfanFPZjdUdXZVMndWai1XampvTlNoUXdVWmM?oc=5",
-"source": "民視新聞網",
-"summary": "",
-"image": "",
-"time": 1796082259
+"time": 1796133600
 }
 ]
 },
@@ -1388,76 +1308,108 @@
 "images": true,
 "items": [
 {
-"title": "ワークマン、1週間で18万枚売れた「5000円以下防寒アウター」。急な冷え込みでプロ機能に需要、主力3モデル",
-"url": "https://travel.watch.impress.co.jp/docs/news/2160712.html",
+"title": "Sing along to Japan’s top 10 karaoke songs of 2026",
+"url": "https://soranews24.com/2026/12/02/sing-along-to-japans-top-10-karaoke-songs-of-2026/",
+"source": "SoraNews24 —Japan News—",
+"summary": "If we had to sum up the top five results in one line: “I’m so in love with the iris song of monsters that I co",
+"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/karaoke-e1795838908428.png",
+"time": 1796146225
+},
+{
+"title": "Hello Kitty bids farewell to the Doctor Yellow Shinkansen with a new Seiko watch in Japan",
+"url": "https://soranews24.com/2026/12/02/hello-kitty-bids-farewell-to-the-doctor-yellow-shinkansen-with-a-new-seiko-watch-in-japan/",
+"source": "SoraNews24 —Japan News—",
+"summary": "Japan’s “Happy Yellow Shinkansen” will soon be disappearing forever, but Hello Kitty and Seiko aim to keep its",
+"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/Hello-Kitty-Doctor-Yellow-Shinkansen-Seiko-wrist-watch-chronograph-Sanrio-Japan-bullet-train-railway-trainspotting-collectibles-Premico-1.jpg",
+"time": 1796137207
+},
+{
+"title": "Take a snowy retreat to two of Hokkaido’s frozen lakes and surrounding hot springs this winter",
+"url": "https://soranews24.com/2026/12/01/take-a-snowy-retreat-to-two-of-hokkaidos-frozen-lakes-and-surrounding-hot-springs-this-winter/",
+"source": "SoraNews24 —Japan News—",
+"summary": "The town of Teshikaga boasts unparalleled winter vistas, fauna, and snowy adventuring alongside numerous natur",
+"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/2_c83106-e1795964045443.jpg",
+"time": 1796130006
+},
+{
+"title": "旅行支援「九州ふっこう応援割」まとめ。熊本は第2弾の予約スタート、予約サイト別の受付状況を確認しよう【12月版】",
+"url": "https://travel.watch.impress.co.jp/docs/news/2161003.html",
 "source": "トラベル Watch",
-"summary": "ワークマンは12月1日、通勤や街着、レジャーまで着回せる主力防寒アウター3モデルを発表した。",
-"image": "https://travel.watch.impress.co.jp/img/trw/list/2160/712/01.jpg",
-"time": 1796090188
+"summary": "九州全域を対象とした旅行支援策「九州ふっこう応援割」が、10月1日宿泊分から九州7県で実施されています。熊本県は12月1日から、2027年1月～2月の宿泊を対象とする第2弾の予約受付を順次開始しました。",
+"image": "https://travel.watch.impress.co.jp/img/trw/list/2161/003/01.jpg",
+"time": 1796124600
 },
 {
-"title": "駅で死亡女性 先頭に並んでいたか",
-"url": "https://news.yahoo.co.jp/pickup/6604649?source=rss",
-"source": "Yahoo!ニュース・トピックス - 地域",
-"summary": "",
-"image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/1/e932df1262e9c8f6905e9ebecfcf56d4e645329afd9610144f21a572dcd88dea.jpg",
-"time": 1796088177
-},
-{
-"title": "Kyoto’s plan to raise bus fares for tourists officially submitted to city council",
-"url": "https://soranews24.com/2026/12/01/kyotos-plan-to-raise-bus-fares-for-tourists-officially-submitted-to-city-council/",
-"source": "SoraNews24 —Japan News—",
-"summary": "Proposal would raise price of bus rides in the city for tourists by over 50 percent, but won’t do anything to ",
-"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/2_056a64.jpg",
-"time": 1796086855
-},
-{
-"title": "【2026-2027】九州の冬観光14選！イルミネーション・温泉・絶景スポット",
-"url": "https://matcha-jp.com/jp/22862",
-"source": "MATCHA - 訪日外国人観光客向けWebマガジン",
-"summary": "九州の冬観光！イルミネーションや温泉、絶景を楽しもう 冬の九州には、イルミネーションやクリスマスマーケット、温泉、スキーなど、この季節ならではの楽しみ方がたくさんあります。 比較的温暖なイメージがある九州ですが、阿蘇・く",
-"image": "https://resources.matcha-jp.com/resize/720x2000/2024/11/22-211532.webp",
-"time": 1796086058
-},
-{
-"title": "名古屋駅の構内図・乗り換えガイド！7路線の違いと出口・移動方法を解説",
-"url": "https://matcha-jp.com/jp/7303",
-"source": "MATCHA - 訪日外国人観光客向けWebマガジン",
-"summary": "名古屋駅は、東海道新幹線やJR在来線、名鉄、近鉄、地下鉄など、複数の鉄道路線が集まる中部地方最大級のターミナル駅です。 東京・大阪方面から新幹線で訪れる人はもちろん、伊勢神宮や犬山城、ジブリパークなどへの観光拠点としても",
-"image": "https://resources.matcha-jp.com/resize/720x2000/2019/04/15-75091.webp",
-"time": 1796083972
-},
-{
-"title": "じゃらん、福岡県の「九州ふっこう応援割」本日10時予約再開。宿泊＋航空券が最大3万円引き",
-"url": "https://travel.watch.impress.co.jp/docs/news/2160652.html",
+"title": "ANA、佐賀の「九州ふっこう応援割」2日14時予約再開。福岡も受付中、航空券＋ホテルが最大3万円引き",
+"url": "https://travel.watch.impress.co.jp/docs/news/2160986.html",
 "source": "トラベル Watch",
-"summary": "じゃらんnetは、旅行支援「九州ふっこう応援割」について、福岡県の予約受付を12月1日10時に再開する。",
-"image": "https://travel.watch.impress.co.jp/img/trw/list/2160/652/01.jpg",
-"time": 1796072400
+"summary": "ANAは、旅行支援「九州ふっこう応援割」佐賀県の予約申し込みを12月2日14時から専用Webページで受付再開する。",
+"image": "https://travel.watch.impress.co.jp/img/trw/list/2160/986/01.jpg",
+"time": 1796119590
 },
 {
-"title": "Japan might be growing a little thanks to volcano near Iwo Jima",
-"url": "https://soranews24.com/2026/12/01/japan-might-be-growing-a-little-thanks-to-volcano-near-iwo-jima/",
-"source": "SoraNews24 —Japan News—",
-"summary": "Those islands grow up so fast. Of all Japan’s roughly 14,000 islands, one of the most notorious is Iwo Jima , ",
-"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/iwojima_oli2_20261111-2-e1795850952194.jpg",
-"time": 1796059846
+"title": "‘Rikuryu’ Skates to the Top of Japan’s 2026 Buzzword List",
+"url": "https://www.tokyoweekender.com/japan-life/japanese-language/rikuryu-japan-2026-buzzword-list/",
+"source": "Tokyo Weekender",
+"summary": "“Rikuryu,” the collective name for popular figure skating duo Riku Miura and Ryuichi Kihara, has been named Ja",
+"image": "https://www.tokyoweekender.com/wp-content/uploads/2026/08/riku-ryu-japanese-figure-skating-engagement.jpg",
+"time": 1796115879
 },
 {
-"title": "Starbucks Japan unveils new festive Frappuccino for the holiday season",
-"url": "https://soranews24.com/2026/12/01/starbucks-japan-unveils-new-festive-frappuccino-for-the-holiday-season/",
-"source": "SoraNews24 —Japan News—",
-"summary": "Limited-edition dessert drink is a decadent drinking experience . The end of the year is a great time to gift ",
-"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/Starbucks-Japan-Frappuccino-Strawberry-Rouge-Christmas-2026-limited-edition-exclusive-holiday-drink-menu-news-.jpg",
-"time": 1796050800
+"title": "Introducing Tokyo Weekender Vol. 4, 2026",
+"url": "https://www.tokyoweekender.com/japan-life/introducing-tokyo-weekender-vol-4-2026/",
+"source": "Tokyo Weekender",
+"summary": "Winter in Tokyo has a way of sharpening the senses. As the temperature drops, the city’s creative energy pulls",
+"image": "https://www.tokyoweekender.com/wp-content/uploads/2026/11/TW_Vol.4.jpg",
+"time": 1796106002
 },
 {
-"title": "Statue of East Japan Railway’s Suica Penguin to be removed from Tokyo",
-"url": "https://soranews24.com/2026/11/30/statue-of-east-japan-railways-suica-penguin-to-be-removed-from-tokyo/",
+"title": "【2026-2027日本演唱會時間表】12～2月熱門公演、飯店漲價日期整理",
+"url": "https://matcha-jp.com/tw/27963",
+"source": "MATCHA - 日本線上旅遊觀光雜誌",
+"summary": "計畫在2026年12月～2027年2月前往日本旅遊嗎？ 這段期間除了聖誕節、跨年，還有YOASOBI、藤井風、Snow Man、BIGBANG、Bruno Mars 等人氣藝人舉辦大型演唱會！ 即使沒有要看演唱會，也要特",
+"image": "https://resources.matcha-jp.com/resize/720x2000/2026/12/01-275863.webp",
+"time": 1796103862
+},
+{
+"title": "Woman killed in Tokyo after being pushed onto train tacks by Japanese language school student",
+"url": "https://soranews24.com/2026/12/01/woman-killed-in-tokyo-after-being-pushed-onto-train-tacks-by-japanese-language-school-student/",
 "source": "SoraNews24 —Japan News—",
-"summary": "The harsh reality of the Suica Penguin’s “graduation” is going to start being felt soon . Roughly one year ago",
-"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/11/sp-1.jpg",
-"time": 1796043636
+"summary": "20-year-old man arrested for rush hour murder . At approximately 6:40 p.m. on the evening of November 30, a yo",
+"image": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/2.jpg",
+"time": 1796101233
+},
+{
+"title": "Japan’s First Native English-Speaking Teacher: The Incredible Story of Ranald MacDonald",
+"url": "https://www.tokyoweekender.com/art_and_culture/history/ranald-macdonald-japans-first-native-english-teacher/",
+"source": "Tokyo Weekender",
+"summary": "While the country’s immigration rules have recently gotten tougher, teaching English is still one of the easie",
+"image": "https://www.tokyoweekender.com/wp-content/uploads/2026/11/ranald-macdonald-001-feature.jpg",
+"time": 1796094883
+},
+{
+"title": "2026年12月1日：讓我們一起來欣賞沖繩傳統的Eisa舞蹈！了解沖繩全島及週邊地區的Eisa舞蹈資訊。",
+"url": "https://matcha-jp.com/tw/22860",
+"source": "MATCHA - 日本線上旅遊觀光雜誌",
+"summary": "沖繩東方飯店渡假村及水療中心為您介紹推薦的傳統文化！ 沖繩東方飯店及水療中心交通便利，可輕鬆前往沖繩沖繩和山原國立公園，是飯店沖繩的理想下榻之所。飯店設有泳池和水療中心、兒童遊樂區和兒童泳池以及通用客房，能夠滿足各個年齡",
+"image": "https://resources.matcha-jp.com/resize/720x2000/2026/07/30-268076.webp",
+"time": 1796093270
+},
+{
+"title": "2026/12/1 2026沖縄伝統エイサーを見よう！全島エイサーや地域の情報",
+"url": "https://matcha-jp.com/jp/22860",
+"source": "MATCHA - 訪日外国人観光客向けWebマガジン",
+"summary": "「オリエンタルホテル 沖縄リゾート＆スパ」がおすすめの伝統文化をご紹介！ ジャングリア沖縄や、やんばる国立公園へのアクセスも良く、沖縄旅行の観光拠点としてもおすすめの「オリエンタルホテル 沖縄リゾート&スパ」。ホテル内の",
+"image": "https://resources.matcha-jp.com/resize/720x2000/2026/07/30-268076.webp",
+"time": 1796093270
+},
+{
+"title": "2026年12月1日：體驗精彩絕倫、技藝精湛的鬥牛表演！沖繩鬥牛錦標賽日程表訊息",
+"url": "https://matcha-jp.com/tw/22858",
+"source": "MATCHA - 日本線上旅遊觀光雜誌",
+"summary": "目次 隆重介紹沖繩東方飯店渡假村及水療中心的推薦體驗！ 沖繩能看到的「鬥牛」是什麼？ 【將於2026年舉辦】旅遊鬥牛 隆重介紹沖繩東方飯店渡假村及水療中心的推薦體驗！ 沖繩東方飯店及水療中心交通便利，可輕鬆前往沖繩沖繩和",
+"image": "https://resources.matcha-jp.com/resize/720x2000/2025/02/10-223594.webp",
+"time": 1796091758
 },
 {
 "title": "The Best Things To Do in Tokyo This December",
@@ -1474,54 +1426,6 @@
 "summary": "目次 歡迎來到松阪，一個至今仍保留著豐富飲食文化和富商歷史的城鎮。 松阪牛肉為何如此特別？ 「松阪牛肉」和「神戶牛肉」有什麼不同？ 和牛隻中的極品：極為罕見的「特級松阪牛肉」究竟是什麼？ 盡情享用正宗松阪牛肉料理。 在松",
 "image": "https://resources.matcha-jp.com/resize/720x2000/2026/11/30/275706-7fe54affd73e796fbbcff6dbef0282ce.webp",
 "time": 1796027367
-},
-{
-"title": "三重縣特輯松阪市市必嚐的壽喜燒餐廳！",
-"url": "https://matcha-jp.com/tw/25294",
-"source": "MATCHA - 日本線上旅遊觀光雜誌",
-"summary": "品嚐松阪牛肉，日本三大和牛品牌之一！推薦6家壽喜燒餐廳。 松阪牛肉是三重縣松阪市的特產。 松阪牛肉的特色是大理石紋理細膩、口感嫩滑、脂肪含量健康，被認為是日本三大頂級和牛品牌之一。 品嚐松阪牛肉最具代表性的菜餚之一是“壽",
-"image": "https://resources.matcha-jp.com/resize/720x2000/2025/07/01-237795.webp",
-"time": 1796026912
-},
-{
-"title": "松阪牛平價吃！三重松阪4家名店推薦｜迴轉燒肉每盤350日圓起、牛銀直營烏龍麵",
-"url": "https://matcha-jp.com/tw/22432",
-"source": "MATCHA - 日本線上旅遊觀光雜誌",
-"summary": "1. 迴轉燒肉 一升瓶 宮町店｜A5松阪牛每盤350日圓起，大人小孩都愛 在松阪，可以用各種不同的方式品嚐松阪牛。這次要介紹的是「迴轉燒肉 一升瓶（Isshobin）宮町店」。一升瓶是1962年創業的老字號燒肉店，而本次",
-"image": "https://resources.matcha-jp.com/resize/720x2000/2024/11/28-212459.webp",
-"time": 1796026066
-},
-{
-"title": "A Step Back in Time: How To Experience Dazaifu Like a True Local",
-"url": "https://www.tokyoweekender.com/tw-collabs/experience-dazaifu-like-a-true-local/",
-"source": "Tokyo Weekender",
-"summary": "Just south of Fukuoka city, among the emerald peaks of the Sangun mountain range, sits the sacred city of Daza",
-"image": "https://www.tokyoweekender.com/wp-content/uploads/2026/11/太宰府天満宮6.jpg",
-"time": 1796002244
-},
-{
-"title": "仙台半日遊｜仙台車站出發一日券搭巴士、散步嚐美食都好玩！",
-"url": "https://matcha-jp.com/tw/27960",
-"source": "MATCHA - 日本線上旅遊觀光雜誌",
-"summary": "在仙台轉車、入住前或離開前只剩半天，從 JR 仙台車站 出發，不租車也能安排一趟市區小旅行。第一次到仙台，推薦搭觀光巴士去瑞鳳殿和仙台城跡；想吃點在地美食、又怕趕不上車，就走仙台朝市和 AER 展望露台。兩條路線都從仙台",
-"image": "https://resources.matcha-jp.com/resize/720x2000/2026/11/30-275689.webp",
-"time": 1796002116
-},
-{
-"title": "Tenga Launches Anonymous Online Consultations for Men’s Sexual Health in Japan",
-"url": "https://www.tokyoweekender.com/health-and-beauty/tenga-healthcare-online-consultation/",
-"source": "Tokyo Weekender",
-"summary": "Tenga was founded in 2005 with the admittedly ambitious goal of getting sex toys – or “pleasure items,” as the",
-"image": "https://www.tokyoweekender.com/wp-content/uploads/2026/11/tenga-healthcare-feature.jpg",
-"time": 1795914053
-},
-{
-"title": "Japan Once Banned Western Ink: Inside the Bizarre Laws of the Meiji Era",
-"url": "https://www.tokyoweekender.com/art_and_culture/history/weird-meiji-era-laws-japan/",
-"source": "Tokyo Weekender",
-"summary": "After the Tokugawa shogunate was abolished during the Meiji Restoration of 1868, Japan tried to shed its suppo",
-"image": "https://www.tokyoweekender.com/wp-content/uploads/2026/11/strange-meiji-laws-feature.jpg",
-"time": 1795773664
 }
 ]
 }
