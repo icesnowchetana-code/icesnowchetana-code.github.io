@@ -162,6 +162,24 @@ body{font-size:19px}
 .line.pic img{width:132px;height:90px;object-fit:cover;border-radius:6px;background:#222}
 @media(max-width:1000px){.mag{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.mag{gap:14px}.mag a.big{min-height:340px}.mag a.big .tx b{font-size:24px}.mag .tx{padding:10px 12px 14px}.mag .tx b{font-size:18px}.line.pic{grid-template-columns:minmax(0,1fr) 104px}.line.pic img{width:104px;height:72px}}
+/* Mumu 海巡重點：讀 mumu.json（晨報 09:17、夜間歸檔 21:45 寫入，墨線先分析過才放） */
+#mumu{padding-top:clamp(56px,7vw,96px)}
+#mumu h2{color:#F1E3C4}
+.mumu-lead{padding:0 var(--gutter) 26px}
+.mumu-lead h3{margin:8px 0 4px;font:300 clamp(24px,2.3vw,32px)/1.45 var(--serif);text-wrap:balance}
+.mumu-lead span{color:var(--ash);font-size:17px}
+.mumu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(24px,3vw,48px);padding:0 var(--gutter)}
+.mumu .col>b{display:block;color:var(--brass);font-size:18px;letter-spacing:.12em;padding-bottom:4px}
+.mumu .col>small{display:block;color:var(--ash);font-size:15px;padding-bottom:8px}
+.mumu .col>p{margin:0;padding:16px 0;border-top:1px solid var(--rule);color:var(--ash);font-size:17px}
+.mumu .it{display:block;padding:16px 0 18px;border-top:1px solid var(--rule)}
+.mumu .it b{display:block;font:400 21px/1.55 var(--serif)}
+.mumu a.it:hover b{color:var(--brass)}
+.mumu .it p{margin:6px 0 0;color:#C9C5BC;font-size:18px;line-height:1.7}
+.mumu .it .why{color:#E3CF9E}
+.mumu .it small{display:block;margin-top:6px;color:var(--ash);font-size:15px}
+@media(max-width:1000px){.mumu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.mumu{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -177,7 +195,7 @@ body{font-size:19px}
 <footer class="foot" id="foot">新聞每小時自動更新，內容與圖片屬各媒體所有，點開會前往原網站。</footer>
 <script>
 (function(){
-var BUILD='b20261120v';
+var BUILD='b20261211m';
 try{fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){if(t.indexOf("BUILD='"+BUILD+"'")<0){var k='reloaded',n=0;try{n=+sessionStorage.getItem(k)||0;sessionStorage.setItem(k,n+1)}catch(e){}if(n<1)location.replace(location.pathname+'?v='+Date.now()+location.hash)}}).catch(function(){})}catch(e){}
 var DIR=[
 ['工作',[['公司網站','https://icesnowchetana-code.github.io/yiju/','亦','#3DD6C6'],['我的今日','https://claude.ai/artifact/6f5ETdZzxzoSQWmuPCrXjD','今','#FFD166'],['Notion','https://www.notion.so','N','#FFFFFF'],['Gmail','https://mail.google.com','G','#FF8A80'],['行事曆','https://calendar.google.com','曆','#8AB4F8'],['Drive','https://drive.google.com','D','#7BD88F'],['GitHub','https://github.com/icesnowchetana-code','Gh','#C9D1D9']]],
@@ -259,7 +277,7 @@ function render(data){
     if(s.id==='pick'){r.append(mag(s));rows.append(r);return}
     var rich=s.id==='mingli'||s.images&&s.items.filter(function(i){return safe(i.image)}).length>=s.items.length/2,box=el('div',rich?'rail':'list');s.items.slice(0,rich?8:6).forEach(function(i,n){box.append(rich?card(i,s,n===0):line(i))});r.append(box);rows.append(r);if(rich)arrows(hd,box,s.title)});
   (data.markets||[]).forEach(function(m){var c=el('div','chip');c.append(el('small',null,m.name));var b=el('b',null,Number(m.price).toLocaleString('zh-TW',{maximumFractionDigits:2}));if(m.change!=null){var e=el('em',m.change>=0?'rise':'fall',(m.change>=0?'+':'')+m.change+'%');b.append(e)}c.append(b);$('ticker').append(c)});
-  newsReady=true;placeSocial();placeWeekly();
+  newsReady=true;placeSocial();placeWeekly();placeMumu();
   if(data.updated)$('foot').textContent='新聞更新於 '+new Date(data.updated*1000).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false})+'。內容與圖片屬各媒體所有，點開會前往原網站。'
 }
 // AI 自動化社群觀察：讀 social/data.json，放在「AI 與科技」後面
@@ -295,6 +313,29 @@ function placeWeekly(){
   var tab=el('a',null,'本週情勢');tab.href='#weekly';var tabs=$('tabs'),tw=tabs.querySelector('a[href="#taiwan"]');
   if(tw)tabs.insertBefore(tab,tw);else tabs.insertBefore(tab,tabs.lastChild);
 }
+// Mumu 海巡重點：讀 mumu.json，放在所有新聞區塊最上面
+var mumu=null;
+function placeMumu(){
+  if(!mumu||!newsReady||$('mumu'))return;
+  var r=el('section','row');r.id='mumu';r.setAttribute('aria-labelledby','h-mumu');
+  var hd=el('div','head'),h=el('h2',null,'今日海巡重點');h.id='h-mumu';hd.append(h);r.append(hd);
+  var lead=el('div','mumu-lead');lead.append(el('span',null,(mumu.date?md(mumu.date)+'・':'')+'Mumu 巡邏、墨線查證後挑出的重點'+(mumu.updatedLabel?'・'+mumu.updatedLabel:'')));
+  if(mumu.headline)lead.append(el('h3',null,mumu.headline));r.append(lead);
+  var g=el('div','mumu'),any=false;
+  (mumu.groups||[]).forEach(function(gr){
+    var c=el('div','col');c.append(el('b',null,gr.name));if(gr.when)c.append(el('small',null,gr.when));
+    var pts=(gr.points||[]).filter(function(p){return p&&p.title&&p.cred!=='❌'}).slice(0,3);
+    if(!pts.length)c.append(el('p',null,gr.empty||'這一場沒有值得看的'));
+    pts.forEach(function(p){any=true;var d=safe(p.url)?link('it',p.url):el('div','it');
+      d.append(el('b',null,(p.cred?p.cred+' ':'')+p.title));if(p.text)d.append(el('p',null,p.text));if(p.why)d.append(el('p','why','對妳：'+p.why));
+      var m=[p.platform,safe(p.url)?'看原文':''].filter(Boolean).join('・');if(m)d.append(el('small',null,m));c.append(d)});
+    g.append(c)});
+  r.append(g);
+  var rows=$('rows');rows.prepend(r);
+  var tab=el('a',null,'海巡重點');tab.href='#mumu';var tabs=$('tabs'),mine=tabs.querySelector('a.mine');
+  if(mine&&mine.nextSibling)tabs.insertBefore(tab,mine.nextSibling);else tabs.append(tab);
+}
+fetch('mumu.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){mumu=d;placeMumu()}).catch(function(){});
 fetch('weekly.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){weekly=d;placeWeekly()}).catch(function(){});
 fetch('social/data.json?t='+Math.floor(Date.now()/600000),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){social=d;placeSocial()}).catch(function(){});
 function chip(k,v,after){var c=el('div','chip');c.append(el('small',null,k),el('b',null,v));after?$('ticker').append(c):$('ticker').prepend(c)}

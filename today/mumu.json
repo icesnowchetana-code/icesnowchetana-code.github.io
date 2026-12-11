@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-11",
+  "updated": "2026-12-11T09:40+08:00",
+  "updatedLabel": "等今晚第一封信",
+  "headline": "Mumu 今晚 21:00 寄出第一封巡邏信，墨線查證後重點會出現在這裡",
+  "groups": [
+    {"id": "ai", "section": "0.0", "name": "AI 工具與協作", "when": "每晚 21:45 更新", "empty": "今晚第一次整理", "points": []},
+    {"id": "omen", "section": "0.1", "name": "預言預警", "when": "每晚 21:45 更新", "empty": "今晚第一次整理", "points": []},
+    {"id": "money", "section": "0.2", "name": "財經與國際", "when": "每早 09:17 更新", "empty": "明早第一次整理", "points": []},
+    {"id": "design", "section": "0.3", "name": "室內設計", "when": "每早 09:17 更新", "empty": "明早第一次整理", "points": []}
+  ]
+}
