@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3152">
+<meta name="apple-mobile-web-app-title" content="英日文">
+<title>英日文</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@700&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;background:linear-gradient(165deg,#1f3152,#0e141e 65%) fixed;color:#eef1f6;font:18px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;display:grid;place-items:center;padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}
+main{width:min(720px,100%);display:grid;gap:18px}
+header{display:flex;align-items:center;gap:18px;margin-bottom:10px}
+header img{width:78px;height:78px;border-radius:18px}
+h1,b{font-family:"Noto Serif TC","Songti TC",serif;line-height:1.25}h1{margin:0;font-size:36px}
+nav{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+nav a{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:190px;padding:24px;border-radius:16px;text-decoration:none}
+nav a:active{transform:scale(.985)}a:focus-visible{outline:3px solid #e3bd72;outline-offset:3px}
+b{font-size:31px;display:block}
+.s{background:#f5ede0;color:#4a2f14}.r{background:#ff7b5c;color:#25100a}
+footer{color:#a9b4c4;font-size:16px}
+@media(prefers-reduced-motion:reduce){nav a:active{transform:none}}
+</style>
+</head>
+<body><main>
+<header><img src="icon-192.png" alt=""><h1>英日文</h1></header>
+<nav>
+<a class="r" href="https://claude.ai/artifact/Ei8DMBYuMPkGms6sozzuGN"><b>溫習打卡</b><span>字卡、口說、文法、短文</span></a>
+<a class="s" href="/vocab-app/"><b>霸總追劇</b><span>看故事認識新單字</span></a>
+</nav>
+<footer id="f">放到桌面：按「分享」，再選「加入主畫面」。</footer>
+</main>
+<script>if(navigator.standalone||matchMedia('(display-mode: standalone)').matches)document.getElementById('f').remove()</script>
+</body></html>
